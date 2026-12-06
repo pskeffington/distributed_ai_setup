@@ -1,0 +1,14 @@
+DAI-04.02 | observed CPU fixture
+Python 3.13.5
+Command (from fixture directory): OMP_NUM_THREADS=1 python -m torch.distributed.run --standalone --nproc-per-node=2 ddp_fixture.py
+Exit: 0
+Source SHA-256: f5f1f474dd3c6f852efae6f760f6c767b4d49e3658b42e7e9b25487a18351ad2
+Observed combined output (concurrent Gloo lines interleaved):
+
+[Gloo] Rank [Gloo] Rank 0 is connected to 11 is connected to  peer ranks. 1Expected number of connected peer ranks is :  peer ranks. 1Expected number of connected peer ranks is : 1
+
+torch=2.10.0+cpu backend=gloo ranks=2
+ddp_gradient=15.333333333333 reference=15.333333333333
+PASS: unequal shard sizes; sample-weighted gradient equivalence
+
+No GPU, model-scale, multi-host, Docker or Kubernetes evidence.

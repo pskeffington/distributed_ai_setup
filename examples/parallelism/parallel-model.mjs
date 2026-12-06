@@ -1,0 +1,7 @@
+function pipeline(stages,micro,seconds){if(!Number.isSafeInteger(stages)||!Number.isSafeInteger(micro)||stages<1||micro<1||stages>1024||micro>100000||!Number.isFinite(seconds)||seconds<=0)throw Error("invalid pipeline");const slots=micro+stages-1;return {slots,seconds:slots*seconds,utilization:micro/slots,bubble:(stages-1)/slots};}
+
+function ring(ranks,bytes,gbps,alpha){if(!Number.isSafeInteger(ranks)||ranks<1||!Number.isSafeInteger(bytes)||bytes<0||bytes%ranks!==0||!Number.isFinite(gbps)||gbps<=0||!Number.isFinite(alpha)||alpha<0)throw Error("invalid ring");const rounds=2*(ranks-1),sent=rounds*(bytes/ranks);return {rounds,sent,seconds:rounds*alpha+sent/(gbps*1e9/8)};}
+
+function check(){let n=0;const eq=(a,b)=>{if(Math.abs(a-b)>1e-9)throw Error(a+" != "+b);n++};eq(pipeline(1,8,.01).utilization,1);eq(pipeline(4,1,.01).utilization,.25);eq(pipeline(4,4,.01).slots,7);eq(pipeline(4,16,.01).bubble,3/19);eq(pipeline(4,16,.01).seconds,.19);eq(ring(1,1024,1,.0001).seconds,0);eq(ring(4,1e9,1,.0001).seconds,12.0006);eq(ring(4,1e9,10,.0001).seconds,1.2006);eq(ring(2,1024,1,0).sent,1024);eq(ring(4,8388608,1,.0001).sent,12582912);
+for(const fn of [()=>pipeline(0,4,1),()=>pipeline(4,0,1),()=>ring(3,1024,1,0),()=>ring(2,1024,0,0)]){let bad=false;try{fn()}catch{bad=true}eq(Number(bad),1)}return {assertions:n,pipeline:[1,2,4,8,16,32,64].map(m=>({stages:4,micro:m,...pipeline(4,m,.01)})),tensor:[1,10,100].map(gbps=>({gbps,collectives:64,bytes_per_collective:8388608,seconds:64*ring(4,8388608,gbps,.0001).seconds}))};}
+console.log(JSON.stringify(check(),null,2));

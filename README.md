@@ -15,7 +15,7 @@ A literature-backed engineering guide to designing and deploying heterogeneous d
 | 07 | [Messaging, task scheduling and durable job state](chapters/07-messaging-job-scheduling.md) |
 | 08 | [Heterogeneous macOS/Linux/ARM execution](chapters/08-heterogeneous-workers.md) |
 | 09 | [Distributed inference and model serving](chapters/09-distributed-inference.md) |
-| 10 | Data, tensor and pipeline parallelism |
+| 10 | [Data, tensor and pipeline parallelism](chapters/10-parallelism.md) |
 | 11 | Federated learning |
 | 12 | AI agents and MCP |
 | 13 | Storage, provenance and data locality |
@@ -29,7 +29,7 @@ Start with [literature matrix](literature/matrix.md), [research roadmap](ROADMAP
 
 ## Graphical deployment schemas
 
-[Deployment schema atlas](diagrams/README.md) — 19 editable Mermaid diagrams and one analytical SVG spanning physical deployment, networking, orchestration, job lifecycle, AI parallelism and acceptance. All are synthetic planned architecture.
+[Deployment schema atlas](diagrams/README.md) — 19 editable Mermaid diagrams, one analytical SVG and one additional analytical schedule spanning physical deployment, networking, orchestration, job lifecycle, AI parallelism and acceptance. All are synthetic planned architecture.
 
 [Chapter-to-literature register](planning/chapter-register.md) — research gaps, figure mapping, pass ownership and acceptance criteria for all 18 chapters.
 
@@ -48,3 +48,5 @@ Start with [literature matrix](literature/matrix.md), [research roadmap](ROADMAP
 [Worker protocol fixture](examples/worker/README.md) | [Worker acceptance](validation/worker-acceptance.md) | [Worker evidence crosswalk](literature/worker-crosswalk.md).
 
 [Inference crosswalk](literature/inference-crosswalk.md) | [Analytical fixture and serving preparation](examples/inference/README.md) | [Inference acceptance](validation/inference-acceptance.md).
+
+[Parallelism crosswalk](literature/parallelism-crosswalk.md) | [CPU and analytical fixtures](examples/parallelism/README.md) | [Parallelism acceptance](validation/parallelism-acceptance.md).

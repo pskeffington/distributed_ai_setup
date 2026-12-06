@@ -13,7 +13,7 @@ IDs below abbreviate LIT-xxx. Existing and newly queued sources are not automati
 | 07 | Task scheduling | 001,010,012; DOC-022–032; runtime and integration pending | 05,06,07,17,18 | DAI-03 | Durable job contract and failure injection |
 | 08 | Heterogeneous compute | 001,004; STD-003–004, DOC-039–043; runtime pins pending | 01,06,19 | DAI-03/04 | Native Mac/Linux tests; capability registry and resource bounds |
 | 09 | Inference serving | 004,011 (preprint pages 4–7),015–017; DOC-044–046 | 08,20 | DAI-04 | Latency, throughput, memory and model correctness baseline |
-| 10 | Model parallelism | 003,008,009 | 08 | DAI-04 | Communication equations, compatible hardware, measured synchronization |
+| 10 | Model parallelism | 003 (PDF pp.4–5),008,009,018–019; DOC-047–051 | 08,21 | DAI-04 | Communication equations, compatible hardware, measured synchronization |
 | 11 | Federated learning | 002; privacy and non-IID research pending | 09 | DAI-04 | Aggregation method, threat boundaries and controlled data partitions |
 | 12 | Agents and MCP | 005; versioned MCP spec and SDK pending | 06,11 | DAI-05 | Protocol negotiation, identity and bounded tool calls |
 | 13 | Storage and provenance | 010; durability and storage docs pending | 10 | DAI-05 | Hash verification, scoped artifact API and restore |
@@ -38,3 +38,5 @@ For every chapter: verify publication identity and source type, exact claim loca
 [Worker crosswalk](../literature/worker-crosswalk.md) and [worker acceptance](../validation/worker-acceptance.md) define DAI-03.03. Seven isolated fixture cases passed; full integration and target-specific acceptance remain open.
 
 [Inference crosswalk](../literature/inference-crosswalk.md) and [inference acceptance](../validation/inference-acceptance.md) define DAI-04.01.
+
+[Parallelism crosswalk](../literature/parallelism-crosswalk.md) and [parallelism acceptance](../validation/parallelism-acceptance.md) define DAI-04.02.

@@ -1,0 +1,82 @@
+{
+  "environment": "JavaScript evaluation; CLI not executed",
+  "assertions": 14,
+  "pipeline": [
+    {
+      "stages": 4,
+      "micro": 1,
+      "slots": 4,
+      "seconds": 0.04,
+      "utilization": 0.25,
+      "bubble": 0.75
+    },
+    {
+      "stages": 4,
+      "micro": 2,
+      "slots": 5,
+      "seconds": 0.05,
+      "utilization": 0.4,
+      "bubble": 0.6
+    },
+    {
+      "stages": 4,
+      "micro": 4,
+      "slots": 7,
+      "seconds": 0.07,
+      "utilization": 0.5714285714285714,
+      "bubble": 0.42857142857142855
+    },
+    {
+      "stages": 4,
+      "micro": 8,
+      "slots": 11,
+      "seconds": 0.11,
+      "utilization": 0.7272727272727273,
+      "bubble": 0.2727272727272727
+    },
+    {
+      "stages": 4,
+      "micro": 16,
+      "slots": 19,
+      "seconds": 0.19,
+      "utilization": 0.8421052631578947,
+      "bubble": 0.15789473684210525
+    },
+    {
+      "stages": 4,
+      "micro": 32,
+      "slots": 35,
+      "seconds": 0.35000000000000003,
+      "utilization": 0.9142857142857143,
+      "bubble": 0.08571428571428572
+    },
+    {
+      "stages": 4,
+      "micro": 64,
+      "slots": 67,
+      "seconds": 0.67,
+      "utilization": 0.9552238805970149,
+      "bubble": 0.04477611940298507
+    }
+  ],
+  "tensor": [
+    {
+      "gbps": 1,
+      "collectives": 64,
+      "bytes_per_collective": 8388608,
+      "seconds": 6.480850944
+    },
+    {
+      "gbps": 10,
+      "collectives": 64,
+      "bytes_per_collective": 8388608,
+      "seconds": 0.6826450944
+    },
+    {
+      "gbps": 100,
+      "collectives": 64,
+      "bytes_per_collective": 8388608,
+      "seconds": 0.10282450944
+    }
+  ]
+}

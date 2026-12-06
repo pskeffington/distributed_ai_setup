@@ -39,3 +39,5 @@ See the [visual capture register](../walkthrough/README.md). Schematics are not 
 | 19 | [Worker identity and heterogeneous execution](19.md) | 08,14,17 |
 
 | 20 | [Ideal sequence capacity and memory budget](20.md) | 09,15 |
+
+| 21 | [Pipeline schedule and communication budget](21.md) | 10,15 |
