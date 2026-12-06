@@ -99,3 +99,7 @@ See [orchestration crosswalk](orchestration-crosswalk.md): LIT-014 (Borg abstrac
 ## DAI-06.02 reference build sources
 
 [Reference integration crosswalk](reference-build-crosswalk.md) adds DOC-081–082 and rechecks DOC-016. No new scientific papers or runtime conformance claims.
+
+## DAI-08.01 operations sources
+
+[Operations crosswalk](operations-crosswalk.md) adds STD-012–014 and DOC-083. Scoped inventory reconciled 118 baseline source IDs plus four new records: 23 LIT, 83 DOC, 14 STD and two VIS, totaling 122. Independent identity, correction and exact locator review remains open.

@@ -1,14 +1,14 @@
 # Distributed AI Setup
 
-A literature-backed engineering guide to designing and deploying heterogeneous distributed AI across segmented networks. Examples use synthetic topologies and workloads. Draft, 2026-12-06.
+A literature-backed engineering guide to designing and deploying heterogeneous distributed AI across segmented networks. Examples use synthetic topologies and workloads. Complete chapter draft, 2026-12-06. Editorial and deployment acceptance remain open.
 
 ## Reading sequence
 
 | Chapter | Subject |
 |---|---|
-| 01 | Mathematical foundations: speedup, scaling, communication cost |
-| 02 | Graphs, topology, latency, bandwidth and network measurement |
-| 03 | Distributed systems: scheduling, consistency, fault tolerance |
+| 01 | [Mathematical foundations: speedup, scaling, communication cost](chapters/01-foundations.md) |
+| 02 | [Graphs, topology, latency, bandwidth and network measurement](chapters/02-network-communication.md) |
+| 03 | [Distributed systems: scheduling, consistency, fault tolerance](chapters/03-distributed-systems.md) |
 | 04 | [Reference infrastructure and segmentation](chapters/04-network-infrastructure.md) |
 | 05 | [Private overlays: WireGuard, Tailscale, Headscale](chapters/05-private-overlays.md) |
 | 06 | [Kubernetes and K3s orchestration](chapters/06-kubernetes-k3s.md) |
@@ -23,13 +23,13 @@ A literature-backed engineering guide to designing and deploying heterogeneous d
 | 15 | [Performance and communication optimization](chapters/15-performance.md) |
 | 16 | [Multi-site deployment and recovery](chapters/16-multisite-recovery.md) |
 | 17 | [Reproducible reference implementations](chapters/17-reference-implementations.md) |
-| 18 | Operational acceptance and maintenance |
+| 18 | [Operational acceptance and maintenance](chapters/18-operations-maintenance.md) |
 
 Start with [literature matrix](literature/matrix.md), [research roadmap](ROADMAP.md), and [chapter 1 draft](chapters/01-foundations.md).
 
 ## Graphical deployment schemas
 
-[Deployment schema atlas](diagrams/README.md) — 26 editable Mermaid diagrams, two analytical SVG figures and one additional analytical schedule spanning physical deployment, networking, orchestration, job lifecycle, AI parallelism and acceptance. All are synthetic planned architecture.
+[Deployment schema atlas](diagrams/README.md) — 30 indexed figures spanning physical deployment, networking, orchestration, job lifecycle, AI parallelism and acceptance. Figures distinguish conceptual designs, analytical illustrations and observed same-host IPC measurements. No as-built deployment is claimed.
 
 [Chapter-to-literature register](planning/chapter-register.md) — research gaps, figure mapping, pass ownership and acceptance criteria for all 18 chapters.
 
@@ -68,3 +68,7 @@ Start with [literature matrix](literature/matrix.md), [research roadmap](ROADMAP
 ## Start the reference build
 
 [Staged reference runbook](examples/reference/README.md) | [Dependency register](planning/dependency-register.md) | [Build readiness and blockers](planning/build-readiness.json) | [Integration acceptance](validation/reference-acceptance.md). Deployment remains blocked.
+
+## Maintenance and release
+
+[Operational register](operations/README.md) | [Release acceptance](validation/release-acceptance.md) | [Scoped editorial audit](validation/evidence/editorial-audit.json) | [Implementation backlog](planning/implementation-backlog.md). All eighteen chapters drafted; independent review, integrated runtime and release approval remain open.

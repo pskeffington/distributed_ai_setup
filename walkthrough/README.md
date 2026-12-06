@@ -88,3 +88,7 @@ Use the [canonical management register](../security/README.md) and [access accep
 ## N. Consolidated reference build
 
 Start with [staged reference runbook](../examples/reference/README.md), [dependency register](../planning/dependency-register.md) and [build readiness](../planning/build-readiness.json). CAP-39: actual Compose configuration/service/SQL screens; CAP-40: actual K3s readiness/policy/job screens; CAP-41: integrated authenticated job/result/audit; CAP-42: isolated recovery and stale-attempt denial. All pending. Use the existing publisher-hosted visual references in sections A–M; no fabricated screenshots. The static [preflight evidence](../validation/evidence/reference-preflight.json) is not a deployed system capture.
+
+## O. Edition evidence review
+
+All 42 capture checkpoints remain pending. Before formal release, verify authentic captures in approved disposable environments, record exact command/version/result and redact credentials and private identifiers. Review source permissions for external imagery, accessibility and rendering. [Release acceptance](../validation/release-acceptance.md) distinguishes capture evidence from schematics and test transcripts.

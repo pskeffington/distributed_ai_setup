@@ -1,0 +1,16 @@
+# Edition and operational release acceptance
+
+| Gate | Evidence | State |
+|---|---|---|
+| ED01 | Eighteen chapter drafts and direct reader navigation | PASS, static author-side |
+| ED02 | Baseline chapter/literature relative links and unique source-record inventory | PASS, scoped static audit |
+| ED03 | Consolidated 30-figure atlas and accurate evidence classification | PASS, static source inspection |
+| ED04 | Independent primary-source, DOI, correction and mathematical audit | OPEN |
+| ED05 | Complete link/anchor sweep, external references and rendered typography/figures | OPEN |
+| ED06 | Authentic deployment captures, rights, redaction and accessibility | OPEN (42 planned captures) |
+| ED07 | Clean fixture rerun, immutable dependency inventory, all applicable integrated acceptance tests | OPEN |
+| ED08 | Independent security and operational review, actual recovery rehearsal | OPEN |
+| ED09 | Formal editorial release approval | NOT AUTHORIZED |
+| ED10 | Live deployment approval | NOT AUTHORIZED |
+
+[Scoped editorial audit](evidence/editorial-audit.json). The 13-stage [build readiness register](../planning/build-readiness.json) remains unaccepted. Draft completion does not imply publication readiness. Do not mark independent acceptance from this author-side audit. A formal guide edition may describe untested work only if reviewers explicitly approve the scope and labels. Live deployment has separate technical and authorization gates.

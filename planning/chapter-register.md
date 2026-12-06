@@ -21,7 +21,7 @@ IDs below abbreviate LIT-xxx. Existing and newly queued sources are not automati
 | 15 | Performance | 006,007,008,009,011; STD-009–010,DOC-075–077 | 14,26 | DAI-06 | Repeatable benchmark harness, uncertainty and baseline |
 | 16 | Multi-site recovery | 004,005,010,012,023; STD-011,DOC-078–080 | 03,07,12,27,28 | DAI-07 | Disposable site partition and revocation tests |
 | 17 | Reference implementations | All applicable sources; DOC-081–082; unresolved pins in dependency register | 01,05,06,12,29 | DAI-06 | Reproduce from clean environment; no live apply |
-| 18 | Operations and acceptance | 005,010; release and recovery guidance pending | 12 | DAI-08 | Independent source, graphical, build and security review |
+| 18 | Operations and acceptance | 005,010; STD-012–014,DOC-083 | 12,30 | DAI-08 | Independent source, graphical, build and security review |
 
 ## Acceptance checklist
 
@@ -54,3 +54,5 @@ For every chapter: verify publication identity and source type, exact claim loca
 [Recovery crosswalk](../literature/recovery-crosswalk.md) and [recovery acceptance](../validation/recovery-acceptance.md) define DAI-07.01.
 
 [Reference build readiness](build-readiness.json), [dependency register](dependency-register.md) and [integration acceptance](../validation/reference-acceptance.md) define DAI-06.02.
+
+[Operations crosswalk](../literature/operations-crosswalk.md), [operational register](../operations/README.md), [release acceptance](../validation/release-acceptance.md) and [implementation backlog](implementation-backlog.md) define the transition from drafting to verification.
