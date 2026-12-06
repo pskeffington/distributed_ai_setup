@@ -7,9 +7,9 @@ IDs below abbreviate LIT-xxx. Existing and newly queued sources are not automati
 | 01 | Scaling and computation | 006,007,008 | 14 | DAI-01 | Derive assumptions and limits; reproduce analytical curves |
 | 02 | Topology and communication | 008,009; network measurement standards pending | 01,03,04,13,15 | DAI-01/02 | Measure latency, throughput, MTU and contention; distinguish model from observation |
 | 03 | Distributed systems | 001,010 (page-verified),012 (extended-version section 8); scheduling sources pending | 06,07,16 | DAI-01/03 | Specify ordering, retry, deduplication and failure semantics |
-| 04 | UniFi infrastructure | 005; vendor compatibility documentation pending | 01,02,04,13 | DAI-02 | Version-specific network design; synthetic allow/deny verification |
-| 05 | Private overlays | 005; WireGuard paper and current overlay docs pending | 03,04 | DAI-02 | Compare direct/relay, routes, identity and egress |
-| 06 | Kubernetes | 001; Borg and official K3s/Kubernetes docs pending | 05,13 | DAI-03 | Pinned manifests, disposable cluster, DNS and policy evidence |
+| 04 | UniFi infrastructure | 005; STD-001–002, DOC-001–003, DOC-011; release pins pending | 01,02,04,13 | DAI-02 | Version-specific network design; synthetic allow/deny verification |
+| 05 | Private overlays | 005,013; DOC-004–010, DOC-012; full paper and release pins pending | 03,04 | DAI-02 | Compare direct/relay, routes, identity and egress |
+| 06 | Kubernetes | 001; DOC-011; Borg and version-specific Kubernetes docs pending | 05,13 | DAI-03 | Pinned manifests, disposable cluster, DNS and policy evidence |
 | 07 | Task scheduling | 001,010,012; broker and database docs pending | 05,06,07 | DAI-03 | Durable job contract and failure injection |
 | 08 | Heterogeneous compute | 001,004; runtime support docs pending | 01,06 | DAI-03/04 | Native Mac/Linux tests; capability registry and resource bounds |
 | 09 | Inference serving | 004,011; contemporary serving studies pending | 08 | DAI-04 | Latency, throughput, memory and model correctness baseline |
@@ -28,3 +28,5 @@ IDs below abbreviate LIT-xxx. Existing and newly queued sources are not automati
 For every chapter: verify publication identity and source type, exact claim locators, equations and assumptions; cite primary evidence separately from vendor version docs; specify reproducible lab and negative tests where relevant; render figures and check labels/contrast; record remaining limitations. For software: pin versions and run tests in authorized disposable environments. For live deployment: operator approval, inventory, independent security/recovery verification and rollback. VPN bypass or IPv6 egress leakage must be resolved before external connectivity is accepted.
 
 [DAI-LIT-XW-01 claim-to-source ledger](../literature/crosswalk.md) is the current evidence-depth register; page inspection does not satisfy implementation acceptance.
+
+[Network source crosswalk](../literature/network-crosswalk.md) and [acceptance protocol](../validation/network-acceptance.md) define DAI-02.01 scope.

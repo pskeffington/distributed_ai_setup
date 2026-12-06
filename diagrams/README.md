@@ -26,3 +26,5 @@ Future figures: switch port/cable inventory, measured scaling plots, accelerator
 
 | 15 | [Logical ring and communication budget](15.md) | 02,10,15 |
 | 16 | [Logical clocks and causal edges](16.md) | 03 |
+
+Figures 02–04 revised for DAI-02.01; see [network acceptance](../validation/network-acceptance.md). Rendering and actual flow enforcement remain unverified.

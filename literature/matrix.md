@@ -47,3 +47,7 @@ These four records are candidates for chapter-level claim verification; no indep
 ## DAI-LIT-XW-01 reconciliation
 
 See [current claim-to-source crosswalk](crosswalk.md) for per-record verification status, page locators and chapter mapping. LIT-003 v4 dated 2020-03-13; LIT-004 proceedings lists DOI 10.52202/075280-0540 (independent registry pending); LIT-009 Lemma 4 p.119/PDF 3 visually checked; LIT-012 extended version section 8 p.13/PDF 13 visually checked, distinct from USENIX proceedings pagination. Earlier queue labels are historical, not current status. Correction/retraction checks remain open.
+
+## DAI-02.01 network sources
+
+See [network standards and implementation crosswalk](network-crosswalk.md) for LIT-013, STD-001–002 and DOC-001–012. Research abstract, RFCs and implementation documentation are separately classified. Release-specific validation pending.

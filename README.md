@@ -9,8 +9,8 @@ A literature-backed engineering guide to designing and deploying heterogeneous d
 | 01 | Mathematical foundations: speedup, scaling, communication cost |
 | 02 | Graphs, topology, latency, bandwidth and network measurement |
 | 03 | Distributed systems: scheduling, consistency, fault tolerance |
-| 04 | UniFi reference infrastructure and segmentation |
-| 05 | Private overlays: WireGuard, Tailscale, Headscale |
+| 04 | [Reference infrastructure and segmentation](chapters/04-network-infrastructure.md) |
+| 05 | [Private overlays: WireGuard, Tailscale, Headscale](chapters/05-private-overlays.md) |
 | 06 | Kubernetes and K3s |
 | 07 | Messaging, task scheduling and durable job state |
 | 08 | Heterogeneous macOS/Linux/ARM execution |
@@ -38,3 +38,5 @@ Start with [literature matrix](literature/matrix.md), [research roadmap](ROADMAP
 [Chapter 3 — Distributed ordering and failure semantics](chapters/03-distributed-systems.md) | [Figure 16 — Logical clocks](diagrams/16.md).
 
 [Claim-to-source crosswalk — DAI-LIT-XW-01](literature/crosswalk.md): current evidence depth, chapter claims, equations and open validation gates.
+
+[Network standards and implementation crosswalk](literature/network-crosswalk.md) | [Network acceptance protocol](validation/network-acceptance.md).
