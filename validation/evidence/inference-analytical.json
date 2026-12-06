@@ -1,0 +1,88 @@
+{
+  "environment": "JavaScript evaluation environment, not Node CLI",
+  "status": "PASS",
+  "checks": 14,
+  "scenarios": [
+    {
+      "bits": 4,
+      "tokens": 2048,
+      "weight": 4000000000,
+      "perToken": 131072,
+      "slots": 2048,
+      "cache": 268435456,
+      "fit": 73
+    },
+    {
+      "bits": 4,
+      "tokens": 4096,
+      "weight": 4000000000,
+      "perToken": 131072,
+      "slots": 4096,
+      "cache": 536870912,
+      "fit": 36
+    },
+    {
+      "bits": 4,
+      "tokens": 8192,
+      "weight": 4000000000,
+      "perToken": 131072,
+      "slots": 8192,
+      "cache": 1073741824,
+      "fit": 18
+    },
+    {
+      "bits": 8,
+      "tokens": 2048,
+      "weight": 8000000000,
+      "perToken": 131072,
+      "slots": 2048,
+      "cache": 268435456,
+      "fit": 58
+    },
+    {
+      "bits": 8,
+      "tokens": 4096,
+      "weight": 8000000000,
+      "perToken": 131072,
+      "slots": 4096,
+      "cache": 536870912,
+      "fit": 29
+    },
+    {
+      "bits": 8,
+      "tokens": 8192,
+      "weight": 8000000000,
+      "perToken": 131072,
+      "slots": 8192,
+      "cache": 1073741824,
+      "fit": 14
+    },
+    {
+      "bits": 16,
+      "tokens": 2048,
+      "weight": 16000000000,
+      "perToken": 131072,
+      "slots": 2048,
+      "cache": 268435456,
+      "fit": 28
+    },
+    {
+      "bits": 16,
+      "tokens": 4096,
+      "weight": 16000000000,
+      "perToken": 131072,
+      "slots": 4096,
+      "cache": 536870912,
+      "fit": 14
+    },
+    {
+      "bits": 16,
+      "tokens": 8192,
+      "weight": 16000000000,
+      "perToken": 131072,
+      "slots": 8192,
+      "cache": 1073741824,
+      "fit": 7
+    }
+  ]
+}

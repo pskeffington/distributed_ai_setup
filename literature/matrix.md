@@ -63,3 +63,7 @@ See [orchestration crosswalk](orchestration-crosswalk.md): LIT-014 (Borg abstrac
 ## DAI-03.03 worker and identity sources
 
 [Worker crosswalk](worker-crosswalk.md): STD-003–004 and DOC-039–043. Two RFCs and five implementation references. Distinguish standards, candidate runtime documentation and observed offline fixture results.
+
+## DAI-04.01 inference sources
+
+[Inference evidence crosswalk](inference-crosswalk.md) upgrades LIT-011 to inspected preprint pp.4–7, adds LIT-015–017 and DOC-044–046. The preprint and proceedings identifiers are retained separately. No published benchmark is represented as reproduced.

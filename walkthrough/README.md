@@ -52,3 +52,7 @@ Store future project-owned redacted PNGs under walkthrough/captures/ with a stab
 ## E. Worker verification checkpoint
 
 [Worker fixture procedure](../examples/worker/README.md): run `python3 examples/worker/worker_fixture.py` on the intended authorized development host. CAP-13 — actual TLS/notification/capability test transcript is [available](../validation/evidence/worker-fixture.txt) (seven passing offline tests). A project-owned terminal screenshot is not available. Capture the actual output window when a graphical test environment is available; retain source hash, toolchain and exit evidence. CAP-14 — authenticated broker/worker startup and durable synthetic result remains pending. No image mockup is substituted for runtime evidence.
+
+## F. Inference serving and benchmarking
+
+Follow [serving preparation](../examples/inference/README.md). Use [official vLLM Docker instructions](https://docs.vllm.ai/en/stable/deployment/docker/) and [upstream performance dashboard](https://docs.vllm.ai/en/stable/benchmarking/dashboard/) as publisher-hosted visual/procedural references. CAP-15 — approved runtime image/model identity and actual readiness screen; CAP-16 — bounded request and resource measurements; CAP-17 — benchmark dashboard with raw run IDs and errors. All three captures pending. The [analytical fixture output](../validation/evidence/inference-analytical.json) is text evidence, not a model-serving screenshot.

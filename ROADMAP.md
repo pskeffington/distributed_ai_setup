@@ -6,7 +6,7 @@
 | DAI-01 | Foundations and primary literature | Verify titles, authors, original versions, equations, exact locators and assumptions | IN PROGRESS |
 | DAI-02 | Network and UniFi engineering chapters | Versioned official docs and standards, synthetic diagrams, no private site data | REVIEW |
 | DAI-03 | Cluster and scheduling chapters | Pinned dependencies and reproducible synthetic examples | IN PROGRESS |
-| DAI-04 | Inference, parallelism and federated learning | Primary-source methods and benchmark boundaries | NOT STARTED |
+| DAI-04 | Inference, parallelism and federated learning | Primary-source methods and benchmark boundaries | IN PROGRESS |
 | DAI-05 | Storage, MCP, identity and security | Claim-to-source ledger, independent review | NOT STARTED |
 | DAI-06 | Benchmark harness and reference implementations | Repeated comparable tests; observed logs and hashes | NOT STARTED |
 | DAI-07 | Cross-site and recovery guide | Disposable lab tests, explicit authorization before live deployment | DEFERRED |
@@ -41,7 +41,7 @@ Chapter mapping and evidence gates: [chapter register](planning/chapter-register
 - DAI-01.03 REVIEW: trace distributed ordering literature, distinguish causal ordering from physical timestamps; update job-state figure and failure semantics.
 - DAI-02.01 REVIEW: verify UniFi, WireGuard, Tailscale/Headscale and K3s versioned documentation, standards, network measurement assumptions; separate vendor statements from measured behavior.
 - DAI-03.01 REVIEW: review scheduling and orchestration primary research, then pin disposable manifest dependencies.
-- DAI-04.01 NOT STARTED: review serving, parallelism and federation methods; add source-linked illustrations and workload-specific benchmark design.
+- DAI-04.01 REVIEW: review serving, parallelism and federation methods; add source-linked illustrations and workload-specific benchmark design.
 
 Rollback for each pass: preserve prior accepted content, revert scoped revision or record discrepancy; never mark a missing test passed. Evidence: exact source URI/version, claim ID and locator, commit, commands, exits, artifact hashes and independent reviewer decision. Review gates require identity, locator, mathematical/method validity, reproducibility and graphical accessibility. No fabricated graphs or unverified performance numbers.
 
@@ -58,3 +58,5 @@ DAI-03.01: Chapter 06, Borg abstract and nine implementation references, nine cl
 DAI-03.02 REVIEW: Chapter 07, 17 implementation sources and two visual references, seven claim groups, isolated Compose bootstrap, SQL ledger and sequential smoke fixture, Figures 17–18, 12 runtime acceptance cases and 12 capture checkpoints. No Docker, Kubernetes, PostgreSQL or NATS runtime available during authoring; image digests and actual captures pending. Source references are not screenshots of this project. Next DAI-03.03: authenticated worker/API contract and integration implementation, digest resolution and disposable tests/captures.
 
 DAI-03.03 REVIEW: Chapter 08, seven source records and six claim groups, worker/API contract, heterogeneous placement and identity design, Figure 19 and 15 acceptance cases. Seven offline TLS/parser/capability cases passed (Python 3.13.5/OpenSSL 3.5.5); transcript and exact source hash retained. Generation-aware SQL claim and stale-generation test amended, not run. Full authenticated NATS/PostgreSQL integration, image and runtime/model pins, target-platform tests, actual deployment screenshots and independent review remain open. Next DAI-04.01: Chapter 09 inference-serving literature and benchmark methodology; retain DAI-03 integration as a prerequisite to deployment rather than blocking theoretical authoring.
+
+DAI-04.01 REVIEW: Chapter 09, LIT-011 page-level upgrade (arXiv v1 pp.4–7), three new research abstracts and three implementation references; seven claims, Figure 20 and 14 analytical assertions passed in JavaScript. Twelve acceptance cases (three analytical groups passed, nine runtime cases untested). No model serving or accelerator evidence. Next DAI-04.02: Chapter 10, tensor/pipeline/data parallelism, primary-source method crosswalk, communication and pipeline utilization models. Runtime release pins, actual screenshots and previous integration gates remain open.

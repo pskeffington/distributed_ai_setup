@@ -37,3 +37,5 @@ Figure 05 distinguishes future platform service placement from the initial dispo
 See the [visual capture register](../walkthrough/README.md). Schematics are not screenshots.
 
 | 19 | [Worker identity and heterogeneous execution](19.md) | 08,14,17 |
+
+| 20 | [Ideal sequence capacity and memory budget](20.md) | 09,15 |
