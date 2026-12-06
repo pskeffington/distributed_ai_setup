@@ -71,3 +71,7 @@ See [orchestration crosswalk](orchestration-crosswalk.md): LIT-014 (Borg abstrac
 ## DAI-04.02 parallelism sources
 
 [Parallelism crosswalk](parallelism-crosswalk.md) upgrades LIT-003 to arXiv v4 PDF pages 4–5, adds LIT-018 (GPipe original pp.3–4), LIT-019 (publisher identity/abstract, DOI and DBLP), and DOC-047–051. No paper benchmark reproduced.
+
+## DAI-04.03 federated sources
+
+[Federated crosswalk](federated-crosswalk.md) upgrades LIT-002 to inspected source pages, adds LIT-020–022, STD-005 and DOC-052. Records unresolved abstract/PDF discrepancy and distinctions between source algorithms and the guide's accepted-cohort fixture.

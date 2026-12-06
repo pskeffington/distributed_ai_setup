@@ -41,3 +41,5 @@ See the [visual capture register](../walkthrough/README.md). Schematics are not 
 | 20 | [Ideal sequence capacity and memory budget](20.md) | 09,15 |
 
 | 21 | [Pipeline schedule and communication budget](21.md) | 10,15 |
+
+| 22 | [Synthetic federated objective trajectories](22.md) | 11,15 |
