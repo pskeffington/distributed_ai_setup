@@ -15,3 +15,5 @@ Static design preflight: 11 checks passed; 13 stage gates unaccepted and five ex
 Use [machine-readable register](../planning/build-readiness.json) for dependencies and blockers. No self-acceptance or automatic production promotion. If a gate fails, stop that stage, preserve evidence, and restore the reviewed isolated baseline without resurrecting revoked grants. Real deployment requires separate authorization.
 
 IMP-01 follow-up: REF02 remains incomplete. See [actual eleven-program regression](imp-01-regression.md). No clean checkout or independent acceptance.
+
+IMP-01b: 13 tree-mode self-tests passed; unresolved lock and malformed/missing inventory controls tested. REF02 remains incomplete. [Evidence](imp-01b-preflight.md).

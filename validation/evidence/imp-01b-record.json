@@ -1,0 +1,57 @@
+{
+  "pass": "IMP-01b",
+  "baseline": "7facab8125236fa371865868738c7b2dcb28c4506b06b9b5f71dff026135598a",
+  "date": "2026-12-06",
+  "node": "22.16.0",
+  "scope": "Four exact baseline blobs reconstructed; 12 unique evidence paths fetched via connector and matched to tree IDs. New preflight source exercised with explicit tree-inventory mode; not a clean checkout.",
+  "source_git_blob": "7434675c2845dab44f430200d06d5352d8e663f294364b3b0106581b8940b2e8",
+  "source_sha256": "177c13ae1cecb49e753fe827e0dc631af7e9bd4ffee1f11bfec1de1c776b9b6a",
+  "prior_log_hash_matches": 11,
+  "defect_reproduced": "Original selfTest required 18 blockers; with one synthetic resolved digest there were 17 and selfTest threw baseline remains blocked.",
+  "executions": [
+    {
+      "case": "tree self-test",
+      "exit": 0,
+      "checks": 13,
+      "blockers": 18,
+      "stdout_sha256": "8ba080c461c9a4272a3fbcc46090ae0ca60b5cb44f29bc5672ac720b45c921d1"
+    },
+    {
+      "case": "tree normal",
+      "exit": 2,
+      "blockers": 18,
+      "stdout_sha256": "f46856d5c6f72c5a2a5f9df6046dc18a0f0452752b04076c97b2053a5f555674"
+    },
+    {
+      "case": "incomplete local filesystem",
+      "exit": 1,
+      "stdout_sha256": "57e65e37140139581759f44ac220f341ba260ea08659014af60bae6875f4826f"
+    },
+    {
+      "case": "modified lock bytes against baseline inventory",
+      "exit": 1,
+      "stderr_sha256": "ba7999f1dce1ec46fd9e62646522805d5c75d7fe633675c3ffbc0af96acd975f"
+    },
+    {
+      "case": "synthetic resolved lock with updated synthetic inventory",
+      "exit": 0,
+      "checks": 13,
+      "blockers": 17,
+      "stdout_sha256": "b7611af4b68959183e443c16337fe710aaf5ae29ce2cf023b883fc8da3107bfa"
+    },
+    {
+      "case": "missing evidence entry",
+      "exit": 1,
+      "stdout_sha256": "c3a464291734d6de0e106c9b7dfdc42d72ad8188a1dd1e4ebaccd388124332b9"
+    },
+    {
+      "case": "malformed inventory revision",
+      "exit": 1,
+      "stderr_sha256": "a4494ba91321ff2d255d9079d1e7fd965c81aca8d00b5bea4d8a50d2d512b4f0"
+    }
+  ],
+  "gates_accepted": 0,
+  "lock_blockers": 5,
+  "clean_checkout": false,
+  "independent_review": false
+}

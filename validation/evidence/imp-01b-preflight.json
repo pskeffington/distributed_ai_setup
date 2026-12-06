@@ -1,0 +1,88 @@
+{
+  "results": [
+    {
+      "name": "baseline structural validity",
+      "status": "PASS"
+    },
+    {
+      "name": "baseline never authorizes deployment",
+      "status": "PASS"
+    },
+    {
+      "name": "synthetic unresolved locks and gates reported",
+      "status": "PASS"
+    },
+    {
+      "name": "duplicate gate rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "dependency cycle rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "unknown dependency rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "premature acceptance rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "missing evidence rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "missing final gate rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "malformed hash rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "unresolved digest explicitly reported",
+      "status": "PASS"
+    },
+    {
+      "name": "unresolved workload explicitly reported",
+      "status": "PASS"
+    },
+    {
+      "name": "synthetic resolved locks remove only lock blockers",
+      "status": "PASS"
+    }
+  ],
+  "baseline": {
+    "valid": true,
+    "issues": [],
+    "blocking": [
+      "G00: IMP-01: 11/12 hash-verified fixture programs passed, six historical outputs matched. Fresh complete checkout, preflight CLI and independent clean-environment review outstanding",
+      "G01: Authorized test network and real dual-stack controls not validated",
+      "G02: Actual downloads, OCI digests, OS and complete dependency/license/advisory locks missing",
+      "G03: Engine/Compose pins, approved image digests and SQL execution pending",
+      "G04: Verified binary/archive, compatible Linux VM, workload digest and actual policy tests pending",
+      "G05: Issuer, grant authority, real RBAC, revocation and audit controls not implemented",
+      "G06: Publisher leases, reconciliation, authenticated API, concurrent admission and epoch-aware transitions not implemented",
+      "G07: Scoped backend, durability, real DB/artifact restore and recovery epoch unverified",
+      "G08: SDK/OAuth, atomic approval consumption, object authorization and transport interoperability absent",
+      "G09: Runtime/model digests, quality and target accelerator tests pending",
+      "G10: Integrated manifests, RBAC, storage, device allocation and end-to-end job test absent",
+      "G11: Measured network/model performance, real former-writer fencing, RPO/RTO and failback absent",
+      "G12: Independent review, target environment and explicit deployment authorization outstanding",
+      "unresolved OCI digest postgres",
+      "unresolved OCI digest nats",
+      "unresolved version docker_engine",
+      "unresolved version compose_plugin",
+      "unresolved K3s workload image"
+    ],
+    "ready": false,
+    "notice": "Static preflight only; even an accepted register is not proof of runtime security or permission to deploy."
+  },
+  "evidenceMode": {
+    "mode": "connector-tree-inventory",
+    "revision": "7facab8125236fa371865868738c7b2dcb28c4506b06b9b5f71dff026135598a",
+    "tree": "c379ac5dc604556d2a71f64dca310ad7ac1738b4d376bd666ffe17b91109f65b",
+    "limitation": "Inventory membership only; not a clean checkout or evidence-content validation"
+  }
+}

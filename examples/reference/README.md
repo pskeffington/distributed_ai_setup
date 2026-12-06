@@ -55,3 +55,7 @@ Implement the unresolved interfaces in [Chapter 17](../../chapters/17-reference-
 ## IMP-01 regression follow-up
 
 [Regression report](../../validation/imp-01-regression.md): actual Python and Node CLI runs for eleven programs, six matching historical JSON outputs. The full preflight wrapper is still unrun because complete checkout is unavailable. No deployment authorization.
+
+## IMP-01b tree-inventory verification
+
+The revised preflight self-test also exercises synthetic resolved and unresolved locks. An optional `--tree-inventory=<path>` accepts SHA-256 Git tree metadata from a trusted connector at the exact input revision, verifies the three local input blobs, and checks evidence path membership only. It never establishes a clean checkout or authorization. Run both ordinary local modes on a full checkout before accepting G00. Do not reuse stale inventories. [Observed follow-up](../../validation/imp-01b-preflight.md).

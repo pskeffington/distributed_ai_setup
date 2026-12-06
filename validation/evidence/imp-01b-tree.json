@@ -1,0 +1,21 @@
+{
+  "revision": "7facab8125236fa371865868738c7b2dcb28c4506b06b9b5f71dff026135598a",
+  "tree": "c379ac5dc604556d2a71f64dca310ad7ac1738b4d376bd666ffe17b91109f65b",
+  "entries": {
+    "validation/evidence/worker-fixture.txt": "b25330fa166b951ab41f00f977c1afb3ca9d5d861364ff600fb86b4ea28cc05a",
+    "validation/network-acceptance.md": "9c8dff5a32eab02dc093329421f35aad3e939760f97659034d6ac18693597f38",
+    "examples/k3s/versions.lock.json": "546e9d8e56b833f9675ebe06169bbd677c819d21d5be7bdd0c49d146b42670e6",
+    "validation/job-acceptance.md": "e9279de10541d63b181359874e7250bd62a8cf53d6b4a0a2145095d30a070097",
+    "validation/cluster-acceptance.md": "23fe6a4eef50eec7167faef02c6797f7e780f710016a5b658250f6edc2643e53",
+    "validation/access-control-acceptance.md": "09a87eefaf406a74433bdcade2208f206c0e39a9e92d9e3ab86bedba4a397aa0",
+    "validation/worker-acceptance.md": "d2782308484dff003f6d7e7e43e1319443f0ee7e3d2321c882dc01f7d99ed18f",
+    "validation/storage-acceptance.md": "8188e929b39e200bf3eb7b2f813a45733c1785c945697ae24787840e555ada30",
+    "validation/mcp-acceptance.md": "e64ed0b74fe653a6e85a23c45694ed04d14f1bdb39b6356242dd2c23e745c14d",
+    "validation/inference-acceptance.md": "2db27cb8558f4b5af3702d7dc96ff2f01ce4a0842a7972fd933057fc329e398d",
+    "validation/recovery-acceptance.md": "d6cc9e5670f225e5aa603789a9db477ce08b9304716bb2362f258c5ddc424502",
+    "ROADMAP.md": "2373712b20002d7f76a690c3132ba6cd5c3e6b3c7aade3329ef29ccdf97239d2",
+    "planning/build-readiness.json": "8f7eab4254cd3b8c24db769ab2a4ecbe61399571146a714d6a7a52e00755a089",
+    "examples/compose/versions.lock.json": "200318d77a875f7de8b6f91bec884e1f85c978d3a4053f32a72391165f9c9216",
+    "examples/reference/preflight.mjs": "137832afb97582656d0186b11ffb4c540bea05ff5fa0a01cde407bf8cc44c7c5"
+  }
+}

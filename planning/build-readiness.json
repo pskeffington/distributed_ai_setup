@@ -14,7 +14,7 @@
       "requires": [],
       "state": "PARTIAL",
       "evidence": "validation/evidence/worker-fixture.txt",
-      "blocker": "IMP-01: 11/12 hash-verified fixture programs passed, six historical outputs matched. Fresh complete checkout, preflight CLI and independent clean-environment review outstanding"
+      "blocker": "IMP-01b: 11 fixture CLI runs and 13 preflight checks in explicit tree-inventory mode passed; clean checkout, local-filesystem preflight and independent reproduction outstanding"
     },
     {
       "id": "G01",
@@ -34,7 +34,7 @@
       ],
       "state": "PARTIAL",
       "evidence": "examples/k3s/versions.lock.json",
-      "blocker": "Actual downloads, OCI digests, OS and complete dependency/license/advisory locks missing"
+      "blocker": "IMP-02 acquisition procedure prepared; exact OCI digests, verified downloads, OS/runtime locks, provenance, license and advisory review missing"
     },
     {
       "id": "G03",

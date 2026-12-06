@@ -74,3 +74,5 @@ Start with [literature matrix](literature/matrix.md), [research roadmap](ROADMAP
 [Operational register](operations/README.md) | [Release acceptance](validation/release-acceptance.md) | [Scoped editorial audit](validation/evidence/editorial-audit.json) | [Implementation backlog](planning/implementation-backlog.md). All eighteen chapters drafted; independent review, integrated runtime and release approval remain open.
 
 [IMP-01 offline regression](validation/imp-01-regression.md): 11 of 12 programs passed with verified Git source hashes; full clean checkout and preflight CLI remain blocked.
+
+[IMP-01b preflight follow-up](validation/imp-01b-preflight.md) | [Dependency acquisition procedure](planning/dependency-acquisition.md). Tree-backed static validation passed; clean checkout and immutable locks remain open.

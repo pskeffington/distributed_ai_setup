@@ -19,3 +19,5 @@ Design work is not runtime acceptance. Dependencies below refer to [build readin
 All items remain open; IMP-01 is the next executable pass. Resolve editorial findings in parallel where feasible. No formal release or live pilot without explicit authorization.
 
 IMP-01 status: PARTIAL, [regression evidence](../validation/imp-01-regression.md). Eleven programs passed with exact baseline source hashes. Complete clean-checkout/preflight and independent environment review before accepting G00.
+
+IMP-01b: [tree-backed preflight](../validation/imp-01b-preflight.md) passed within declared limits; G00 remains PARTIAL. IMP-02 [acquisition preparation](dependency-acquisition.md) started, no lock approval or dependency installation. Independent verification remains required.

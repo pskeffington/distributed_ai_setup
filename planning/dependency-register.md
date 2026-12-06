@@ -19,3 +19,5 @@ Baseline: DAI-06.02; existing lock files remain authoritative for recorded candi
 | MLX / llama.cpp / vLLM / Flower | Candidate runtime documentation | Runtime, model, tokenizer, backend and dependency locks pending |
 
 Each selected component requires source URL, release/version, target platform, full digest, acquisition and verification record, license, advisory review, dependency/SBOM record and reviewer. No claim of verified source provenance from a digest alone. Recheck before use.
+
+[IMP-02 acquisition procedure](dependency-acquisition.md) distinguishes index, platform manifest and config digests. Candidate tags rechecked; existing unresolved locks remain unchanged.

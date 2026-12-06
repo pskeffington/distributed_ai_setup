@@ -39,3 +39,5 @@ Worker: 7 tests in 0.431 s, OK. Storage: 7 tests in 0.007 s, OK. CPU DDP: two Gl
 - All 13 deployment gates remain unaccepted and five explicit lock blockers unresolved. G00 remains PARTIAL; IMP-01 is not accepted. Next executable work is completion of IMP-01 clean-checkout/preflight and independent toolchain verification, then IMP-02 dependency locks.
 
 [Reference acceptance](reference-acceptance.md) | [Implementation backlog](../planning/implementation-backlog.md).
+
+Follow-up: [IMP-01b](imp-01b-preflight.md) verifies retained log hashes and runs revised preflight in explicit tree-inventory mode; local clean-checkout gate remains open.
