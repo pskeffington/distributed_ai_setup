@@ -1,0 +1,40 @@
+{
+  "pass": "ED-PASS-04",
+  "baseline": "7f8efcca877f10c49a3d7f567b96d5de16608dc5e6a72cf2791f7c76bcf652a0",
+  "date": "2026-12-06",
+  "scope": "Six of 23 LIT identifiers, selected original pages, historical locator reconciliation; author-side only",
+  "identities": [
+    "LIT-004",
+    "LIT-005",
+    "LIT-007",
+    "LIT-008",
+    "LIT-010",
+    "LIT-020"
+  ],
+  "visually_inspected_pages": {
+    "LIT-005": [
+      15,
+      16,
+      18,
+      19
+    ],
+    "LIT-020": [
+      1,
+      4
+    ]
+  },
+  "new_page_depth_upgrades": [
+    "LIT-005"
+  ],
+  "claim_ids_preserved": 22,
+  "chapter_locator_corrections": 6,
+  "relative_file_links_checked": 52,
+  "unresolved": [
+    "LIT-020 abstract accuracy discrepancy 18.8% versus 22%",
+    "Crossref requests for LIT-004 and two LIT-008 identifiers inaccessible",
+    "Independent correction/retraction verification",
+    "Remaining 17 LIT IDs and all DOC/STD/VIS identities not rechecked in this pass",
+    "Complete external-link, mathematical and visual acceptance"
+  ],
+  "gate_effect": "ED04 and ED05 remain open"
+}

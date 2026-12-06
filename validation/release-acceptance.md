@@ -22,3 +22,5 @@ IMP-01b: [preflight follow-up](imp-01b-preflight.md) does not close ED07. No cle
 ED-PASS-02: [chapter and literature navigation audit](evidence/editorial-pass-02.json) extends the static relative-file and identifier checks to all 18 chapters and 16 baseline literature files. Chapter 1 notation and navigation were corrected. ED04–ED06 remain open; no external-source or rendering acceptance is claimed.
 
 ED-PASS-03: [figure and mathematical typography audit](evidence/editorial-pass-03.json) reconciles all thirty figures and eighteen chapters, adds text alternatives and corrects diagram evidence boundaries. Selected numerical checks and reconstructed MathJax conversions passed. Mermaid rendering, browser visual QA, source locator review and independent accessibility review remain open. ED04–ED06 are unchanged.
+
+ED-PASS-04: [scoped primary-source review](../literature/primary-source-review-04.md) rechecks six LIT identities, NIST and FedProx source pages, and Chapter 01 claim locators. Independent registry/correction checks and the remaining source and rendering audits are open. ED04 and ED05 remain open.

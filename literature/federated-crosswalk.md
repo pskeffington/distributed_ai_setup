@@ -29,3 +29,5 @@ Reviewed 2026-12-06. PDF pages below are 1-based; printed numbers are not visibl
 - LIT-020 explicitly cites McMahan et al.; its Alg.2 averages sampled devices using its sampling convention. The fixture's weighted proximal variant is not a replication of that algorithm.
 - NIST SP 800-226 final publication record verified; full-text assessment, independent registry/correction checks, and secure-aggregation threat-model review pending.
 - Existing LIT-002 is upgraded from abstract-only to inspected PDF pp.3 and 5. Earlier [foundations crosswalk](crosswalk.md) is preserved as historical evidence.
+
+ED-PASS-04: PDF pp. 1 and 4 and the official HTML abstract were rechecked. The 18.8% versus 22% conflict remains unresolved. Eq. 2 and Algorithm 2 confirm the proximal objective and probability-based client sampling with equal averaging of sampled models, distinct from the guide's accepted-cohort weighted rule. [Review record](primary-source-review-04.md).

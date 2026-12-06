@@ -20,6 +20,10 @@ Use stable source identifiers throughout the book. The original [literature matr
 | 17 | [Reference build](reference-build-crosswalk.md) |
 | 18 | [Operations](operations-crosswalk.md) |
 
+## Current primary-source review
+
+[ED-PASS-04 review](primary-source-review-04.md) records rechecked publication identities, NIST and FedProx page locators, version distinctions and unresolved conflicts. Earlier crosswalks remain historical unless explicitly superseded.
+
 ## Evidence inventory
 
 At the baseline of editorial pass 02, sixteen literature files contained 122 distinct source IDs: 23 LIT, 83 DOC, 14 STD and 2 VIS. Eleven IDs recur across historical and specialist records. This counts identifiers, not independently verified publications. No source identity, version or locator was upgraded in this pass.
