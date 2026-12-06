@@ -1,1 +1,40 @@
-# distrubuted_ai_setup
+# Distributed AI Setup
+
+A literature-backed engineering guide to designing and deploying heterogeneous distributed AI across segmented networks. Examples use synthetic topologies and workloads. Draft, 2026-12-06.
+
+## Reading sequence
+
+| Chapter | Subject |
+|---|---|
+| 01 | Mathematical foundations: speedup, scaling, communication cost |
+| 02 | Graphs, topology, latency, bandwidth and network measurement |
+| 03 | Distributed systems: scheduling, consistency, fault tolerance |
+| 04 | UniFi reference infrastructure and segmentation |
+| 05 | Private overlays: WireGuard, Tailscale, Headscale |
+| 06 | Kubernetes and K3s |
+| 07 | Messaging, task scheduling and durable job state |
+| 08 | Heterogeneous macOS/Linux/ARM execution |
+| 09 | Distributed inference and model serving |
+| 10 | Data, tensor and pipeline parallelism |
+| 11 | Federated learning |
+| 12 | AI agents and MCP |
+| 13 | Storage, provenance and data locality |
+| 14 | Identity, authorization and zero trust |
+| 15 | Performance and communication optimization |
+| 16 | Multi-site deployment and recovery |
+| 17 | Reproducible reference implementations |
+| 18 | Operational acceptance and maintenance |
+
+Start with [literature matrix](literature/matrix.md), [research roadmap](ROADMAP.md), and [chapter 1 draft](chapters/01-foundations.md).
+
+## Graphical deployment schemas
+
+[Deployment schema atlas](diagrams/README.md) — 15 editable Mermaid diagrams and one analytical SVG spanning physical deployment, networking, orchestration, job lifecycle, AI parallelism and acceptance. All are synthetic planned architecture.
+
+[Chapter-to-literature register](planning/chapter-register.md) — research gaps, figure mapping, pass ownership and acceptance criteria for all 18 chapters.
+
+[Chapter 2 — Network communication mathematics](chapters/02-network-communication.md) | [Figure 15 — Logical ring](diagrams/15.md).
+
+[Chapter 3 — Distributed ordering and failure semantics](chapters/03-distributed-systems.md) | [Figure 16 — Logical clocks](diagrams/16.md).
+
+[Claim-to-source crosswalk — DAI-LIT-XW-01](literature/crosswalk.md): current evidence depth, chapter claims, equations and open validation gates.

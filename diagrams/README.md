@@ -1,0 +1,28 @@
+# Deployment schema atlas
+
+All figures are synthetic planned designs, not as-built diagrams. Solid arrows indicate intended flow, dashed arrows indicate optional/denied/annotation as labeled. Read captions for scope. Mermaid source is editable and GitHub-renderable; rendering and independent technical review pending. No private addresses, credentials or actual site topology.
+
+| Figure | Schema | Chapters |
+|---|---|---|
+| 01 | [Physical deployment](01.md) | 04,08,17 |
+| 02 | [Network zones and trust boundaries](02.md) | 04,14 |
+| 03 | [WAN underlay and private overlay](03.md) | 05,16 |
+| 04 | [IPv4 and IPv6 egress decision](04.md) | 04,05,14 |
+| 05 | [Kubernetes service placement](05.md) | 06,07,17 |
+| 06 | [MCP and job execution sequence](06.md) | 07,08,12 |
+| 07 | [Job state and recovery](07.md) | 03,07,16 |
+| 08 | [Independent inference versus model parallelism](08.md) | 09,10 |
+| 09 | [Federated learning](09.md) | 11 |
+| 10 | [Storage and provenance](10.md) | 13,14 |
+| 11 | [Identity and management planes](11.md) | 12,14 |
+| 12 | [Deployment gates and rollback](12.md) | 17,18 |
+| 13 | [DNS and service discovery](13.md) | 04,06 |
+
+Future figures: switch port/cable inventory, measured scaling plots, accelerator topology, collective algorithms and site partition recovery. Link figure IDs from each chapter as written; crosswalk scientific claims to literature matrix. No fabricated measurements. Before release render every figure and verify labels, direction, trust boundaries and accessibility.
+
+| Figure | Additional schema | Chapters |
+|---|---|---|
+| 14 | [Fixed-workload theoretical scaling](14.md) | 01,15 |
+
+| 15 | [Logical ring and communication budget](15.md) | 02,10,15 |
+| 16 | [Logical clocks and causal edges](16.md) | 03 |
