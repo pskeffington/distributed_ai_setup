@@ -36,6 +36,8 @@ The [cluster acceptance protocol](../validation/cluster-acceptance.md) requires 
 
 See the [Docker and Kubernetes visual walkthrough](../walkthrough/README.md). Publisher-hosted historical screenshots are identified by source and date. Actual K3s runtime captures remain pending; the optional Docker Desktop cluster is not equivalent to the pinned K3s profile.
 
+**Related figures:** [Figure 13](../diagrams/13.md) · [Figure 18](../diagrams/18.md)
+
 ---
 
 [Previous: 05](./05-private-overlays.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 07](./07-messaging-job-scheduling.md)

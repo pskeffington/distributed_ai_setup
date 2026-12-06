@@ -36,6 +36,8 @@ See the [visual build walkthrough](../walkthrough/README.md) and [job acceptance
 
 DAI-03.03 extends the design in [Chapter 08](08-heterogeneous-workers.md) and changes the disposable SQL claim signature to accept generation; the smoke fixture checks stale-generation denial. The example is a fresh database schema, not an in-place migration. SQL execution remains unverified.
 
+**Related figures:** [Figure 05](../diagrams/05.md) · [Figure 07](../diagrams/07.md) · [Figure 18](../diagrams/18.md)
+
 ---
 
 [Previous: 06](./06-kubernetes-k3s.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 08](./08-heterogeneous-workers.md)

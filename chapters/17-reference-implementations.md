@@ -38,6 +38,8 @@ The earlier SQL schema and worker contract do not implement the recovery incarna
 
 Follow the [walkthrough](../walkthrough/README.md) for upstream visual references and actual capture requirements. Docker Compose config --quiet validates resolved configuration but not runtime security (DOC-081). Kubernetes auth can-i checks API authorization but not admission, application or network policy (DOC-082). The build register separates each gate; [Figure 29](../diagrams/29.md) summarizes the dependency order. No Docker/K3s deployment or screenshots executed in this pass.
 
+**Related figures:** [Figure 01](../diagrams/01.md) · [Figure 05](../diagrams/05.md) · [Figure 06](../diagrams/06.md) · [Figure 12](../diagrams/12.md) · [Figure 18](../diagrams/18.md) · [Figure 19](../diagrams/19.md) · [Figure 23](../diagrams/23.md) · [Figure 24](../diagrams/24.md) · [Figure 26](../diagrams/26.md) · [Figure 27](../diagrams/27.md)
+
 ---
 
 [Previous: 16](./16-multisite-recovery.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 18](./18-operations-maintenance.md)

@@ -62,6 +62,8 @@ Run the [filesystem integrity fixture](../examples/storage/README.md) before sto
 
 See the [storage acceptance protocol](../validation/storage-acceptance.md) and [visual walkthrough](../walkthrough/README.md). Actual backend, database PITR, CSI, network, access policy and failure-domain tests remain open.
 
+**Related figures:** [Figure 10](../diagrams/10.md)
+
 ---
 
 [Previous: 12](./12-mcp-agents.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 14](./14-zero-trust-access.md)

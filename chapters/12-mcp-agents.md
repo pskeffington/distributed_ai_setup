@@ -42,6 +42,8 @@ Run the [offline tool policy fixture](../examples/mcp/README.md) before selectin
 
 See [MCP acceptance](../validation/mcp-acceptance.md) and [visual walkthrough](../walkthrough/README.md). The 18 executed JavaScript checks validate only the guide's finite policy predicate. No OAuth, protocol interoperability, actual tool effect, durable database, Docker/K3s or model inference was exercised.
 
+**Related figures:** [Figure 06](../diagrams/06.md) · [Figure 11](../diagrams/11.md) · [Figure 25](../diagrams/25.md)
+
 ---
 
 [Previous: 11](./11-federated-learning.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 13](./13-distributed-storage.md)

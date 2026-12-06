@@ -46,6 +46,8 @@ Run the observed CPU fixture first, then the analytical model. The [parallelism 
 
 [Acceptance](../validation/parallelism-acceptance.md) separates executed DDP and mathematical checks from unrun multi-node, GPU, tensor and pipeline tests. [Visual walkthrough](../walkthrough/README.md) links original paper figures and capture gates; source figures are not deployment screenshots.
 
+**Related figures:** [Figure 08](../diagrams/08.md) · [Figure 15](../diagrams/15.md)
+
 ---
 
 [Previous: 09](./09-distributed-inference.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 11](./11-federated-learning.md)

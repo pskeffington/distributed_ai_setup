@@ -54,6 +54,8 @@ Follow [access management runbook](../security/README.md) for request, approval,
 
 The [offline fixture](../examples/access-control/README.md) evaluates 27 finite cases using prevalidated synthetic attributes; it does not authenticate credentials, enforce actual network or cluster policies, issue grants, consume approvals, write audit records or query real objects. The [acceptance protocol](../validation/access-control-acceptance.md) gates any implementation. Prior network, worker, MCP and storage gates remain mandatory.
 
+**Related figures:** [Figure 02](../diagrams/02.md) · [Figure 04](../diagrams/04.md) · [Figure 10](../diagrams/10.md) · [Figure 11](../diagrams/11.md) · [Figure 19](../diagrams/19.md) · [Figure 23](../diagrams/23.md) · [Figure 24](../diagrams/24.md)
+
 ---
 
 [Previous: 13](./13-distributed-storage.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 15](./15-performance.md)

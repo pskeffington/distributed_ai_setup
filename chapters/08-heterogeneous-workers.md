@@ -48,6 +48,8 @@ Run the [offline fixture](../examples/worker/README.md) first on each intended O
 
 Proceed to service enrollment, authenticated broker/authority, synthetic job, stale generation and revocation tests, then one model correctness fixture and measured throughput comparison. Compare outputs using a predeclared tolerance appropriate to the model and backend, not a promise of identical floating-point results. [Figure 19](../diagrams/19.md), [worker acceptance](../validation/worker-acceptance.md) and the [visual walkthrough](../walkthrough/README.md) document these gates.
 
+**Related figures:** [Figure 01](../diagrams/01.md) · [Figure 06](../diagrams/06.md)
+
 ---
 
 [Previous: 07](./07-messaging-job-scheduling.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 09](./09-distributed-inference.md)

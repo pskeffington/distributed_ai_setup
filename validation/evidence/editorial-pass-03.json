@@ -1,0 +1,51 @@
+{
+  "pass": "ED-PASS-03",
+  "date": "2026-12-06",
+  "baseline": "3beb40d69523c8c59eda56130cec35773f3285723b7ae8584639f3fd57fe9774",
+  "scope": "Static figure source and chapter mapping audit; selected numerical and reconstructed display-equation checks",
+  "figure_count": 30,
+  "chapter_count": 18,
+  "chapter_figure_pairs": 76,
+  "added_chapter_figure_links": 50,
+  "text_alternatives_added": 30,
+  "changes": [
+    "Reconciled atlas and chapter-register mappings by retaining the union of existing related-reading assignments.",
+    "Classified figures as conceptual, analytical, or observed IPC with proposed follow-on stages.",
+    "Corrected Figure 05 wording: the K3s fixture was specified, not deployed.",
+    "Separated Compose and K3s smoke branches in Figure 18.",
+    "Expanded Figure 29 to the 13 named readiness gates and 26 direct dependency edges.",
+    "Added non-color line styles and consistent legend styles to Figures 14 and 22."
+  ],
+  "numerical_checks": {
+    "figure_14": {
+      "rows": 64,
+      "values": 192,
+      "max_absolute_difference": 4.935065689437579e-9,
+      "method": "Recomputed Amdahl formula from CSV serial fractions and processor counts"
+    },
+    "figure_22": {
+      "rows": 84,
+      "summary_values_matched": 12,
+      "method": "Compared rounds 0, 5 and 20 with six-decimal caption values; no independent training run"
+    },
+    "figure_26": {
+      "samples": 288,
+      "trials": 9,
+      "matched_latency_quantiles": 6,
+      "method": "Recomputed median of within-trial nearest-rank p50 and p95 from CSV; throughput not recomputed"
+    }
+  },
+  "math_check": {
+    "equations": 14,
+    "tool": "MathJax 3.2.1 / Node.js 22.16.0",
+    "errors": 0,
+    "scope": "Transcribed display TeX from connector results into a temporary script; successful SVG conversion only, not hash-verified checkout or rendered-book validation."
+  },
+  "limitations": [
+    "Mermaid CLI/library unavailable; GitHub DNS failure prevented direct checkout in the execution container.",
+    "Chromium screenshot attempt timed out; no visual QA accepted.",
+    "SVG styles checked as source edits, not rendered contrast or layout.",
+    "No new source identity or mathematical correctness certification; no new independent review, runtime test or release gate acceptance."
+  ],
+  "next": "Render Mermaid and SVG figures in a pinned toolchain; inspect typography and contrast; audit remaining external links and primary-source locators."
+}

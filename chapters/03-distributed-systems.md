@@ -53,6 +53,8 @@ See [Figure 07](../diagrams/07.md) and [Figure 16](../diagrams/16.md). No cross-
 
 [Claim-level crosswalk CW-013–017, CW-021 and CW-022](../literature/crosswalk.md). Eleven specified fault-injection cases (ORD-01 and JOB-01–10), none executed.
 
+**Related figures:** [Figure 06](../diagrams/06.md)
+
 ---
 
 [Previous: 02](./02-network-communication.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 04](./04-network-infrastructure.md)

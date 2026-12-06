@@ -32,6 +32,8 @@ LIT-008: Cornell-hosted report copy section 3 p.5, visually inspected; proceedin
 
 [Claim-level crosswalk CW-009–012 and CW-022](../literature/crosswalk.md).
 
+**Related figures:** [Figure 01](../diagrams/01.md) · [Figure 03](../diagrams/03.md) · [Figure 04](../diagrams/04.md) · [Figure 13](../diagrams/13.md)
+
 ---
 
 [Previous: 01](./01-foundations.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 03](./03-distributed-systems.md)
