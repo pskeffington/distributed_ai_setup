@@ -80,3 +80,7 @@ Use the [canonical management register](../security/README.md) and [access accep
 ## L. Performance measurement
 
 [Benchmark harness](../examples/benchmark/README.md) records actual same-host raw timings. CAP-33: authorized network path test output and route profile; CAP-34: approved Docker/K3s resource view and authenticated job trace; CAP-35: fixed-quality model and multi-worker benchmark with raw results. All screenshot captures pending. [Figure 26](../diagrams/26.md) is measured IPC data plus a planned sequence, not a deployed dashboard. No sensitive addresses, credentials or real data in published evidence.
+
+## M. Multi-site recovery
+
+[Recovery preparation](../examples/recovery/README.md). CAP-36: actual approved site-path interruption and denied remote operations; CAP-37: verified isolated restore, current identity policy and fencing evidence; CAP-38: reviewed reopening, recovery timing and restored resources. All pending. [K3s backup reference](https://docs.k3s.io/datastore/backup-restore) and [etcd disaster recovery](https://etcd.io/docs/v3.6/op-guide/recovery/) are version-sensitive procedural references, not project captures. No personal infrastructure records.

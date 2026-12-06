@@ -91,3 +91,7 @@ See [orchestration crosswalk](orchestration-crosswalk.md): LIT-014 (Borg abstrac
 ## DAI-06.01 benchmark sources
 
 [Performance crosswalk](performance-crosswalk.md) adds STD-009–010 and DOC-075–077. Same-host measurements are distinct from network and model benchmarks.
+
+## DAI-07.01 recovery sources
+
+[Recovery crosswalk](recovery-crosswalk.md): LIT-023, STD-011 and DOC-078–080. Publisher access and correction audit limits documented.

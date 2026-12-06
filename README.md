@@ -21,7 +21,7 @@ A literature-backed engineering guide to designing and deploying heterogeneous d
 | 13 | [Storage, provenance and data locality](chapters/13-distributed-storage.md) |
 | 14 | [Identity, authorization and zero trust](chapters/14-zero-trust-access.md) |
 | 15 | [Performance and communication optimization](chapters/15-performance.md) |
-| 16 | Multi-site deployment and recovery |
+| 16 | [Multi-site deployment and recovery](chapters/16-multisite-recovery.md) |
 | 17 | Reproducible reference implementations |
 | 18 | Operational acceptance and maintenance |
 
@@ -29,7 +29,7 @@ Start with [literature matrix](literature/matrix.md), [research roadmap](ROADMAP
 
 ## Graphical deployment schemas
 
-[Deployment schema atlas](diagrams/README.md) — 23 editable Mermaid diagrams, two analytical SVG figures and one additional analytical schedule spanning physical deployment, networking, orchestration, job lifecycle, AI parallelism and acceptance. All are synthetic planned architecture.
+[Deployment schema atlas](diagrams/README.md) — 25 editable Mermaid diagrams, two analytical SVG figures and one additional analytical schedule spanning physical deployment, networking, orchestration, job lifecycle, AI parallelism and acceptance. All are synthetic planned architecture.
 
 [Chapter-to-literature register](planning/chapter-register.md) — research gaps, figure mapping, pass ownership and acceptance criteria for all 18 chapters.
 
@@ -62,3 +62,5 @@ Start with [literature matrix](literature/matrix.md), [research roadmap](ROADMAP
 [Canonical access management register](security/README.md) | [Role and permission catalog](security/access-policy.json) | [Grant register template](security/grant-register-template.csv) | [Acceptance protocol](validation/access-control-acceptance.md).
 
 [Performance crosswalk](literature/performance-crosswalk.md) | [Benchmark harness](examples/benchmark/README.md) | [Performance acceptance](validation/performance-acceptance.md).
+
+[Recovery crosswalk](literature/recovery-crosswalk.md) | [Recovery fixture and runbook](examples/recovery/README.md) | [Recovery acceptance](validation/recovery-acceptance.md).

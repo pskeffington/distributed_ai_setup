@@ -1,0 +1,109 @@
+{
+  "checks": [
+    {
+      "name": "initial claim",
+      "status": "PASS"
+    },
+    {
+      "name": "concurrent claim denied",
+      "status": "PASS"
+    },
+    {
+      "name": "partitioned commit denied",
+      "status": "PASS"
+    },
+    {
+      "name": "premature requeue denied",
+      "status": "PASS"
+    },
+    {
+      "name": "expired claim requeued",
+      "status": "PASS"
+    },
+    {
+      "name": "new fence issued",
+      "status": "PASS"
+    },
+    {
+      "name": "late old worker denied",
+      "status": "PASS"
+    },
+    {
+      "name": "policy outage denies commit",
+      "status": "PASS"
+    },
+    {
+      "name": "current attempt commits",
+      "status": "PASS"
+    },
+    {
+      "name": "duplicate commit denied",
+      "status": "PASS"
+    },
+    {
+      "name": "one terminal commit in intact ledger",
+      "status": "PASS"
+    },
+    {
+      "name": "authority outage denies claim",
+      "status": "PASS"
+    },
+    {
+      "name": "authority outage denies commit",
+      "status": "PASS"
+    },
+    {
+      "name": "restore rejects missing oldWriterFenced",
+      "status": "PASS"
+    },
+    {
+      "name": "restore rejects missing cutVerified",
+      "status": "PASS"
+    },
+    {
+      "name": "restore rejects missing revocationsReconciled",
+      "status": "PASS"
+    },
+    {
+      "name": "restore rejects missing ambiguousEffectsResolved",
+      "status": "PASS"
+    },
+    {
+      "name": "restore rejects reused epoch",
+      "status": "PASS"
+    },
+    {
+      "name": "isolated restore permitted",
+      "status": "PASS"
+    },
+    {
+      "name": "admission closed during restore",
+      "status": "PASS"
+    },
+    {
+      "name": "unverified reopen denied",
+      "status": "PASS"
+    },
+    {
+      "name": "reviewed reopen",
+      "status": "PASS"
+    },
+    {
+      "name": "revoked worker cannot claim",
+      "status": "PASS"
+    },
+    {
+      "name": "fence number reused only in new epoch",
+      "status": "PASS"
+    },
+    {
+      "name": "pre-restore attempt rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "current recovery attempt accepted",
+      "status": "PASS"
+    }
+  ],
+  "scope": "Sequential in-memory state transitions; external fencing, epoch allocation, verified recovery cut and reconciliation are assumed inputs; no distributed runtime."
+}

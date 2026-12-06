@@ -51,3 +51,6 @@ See the [visual capture register](../walkthrough/README.md). Schematics are not 
 | 25 | [Access governance and enforcement](25.md) | 12,14,18 |
 
 | 26 | [Observed IPC baseline and benchmark stages](26.md) | 15,17 |
+
+| 27 | [Multi-site reference topology](27.md) | 16,17 |
+| 28 | [Recovery admission gates](28.md) | 16,18 |
