@@ -1,0 +1,114 @@
+{
+  "environment": "JavaScript evaluation, not Node CLI",
+  "passed": 18,
+  "results": [
+    {
+      "name": "valid scoped lookup",
+      "expected": true,
+      "actual": true,
+      "reason": "lookup_scoped"
+    },
+    {
+      "name": "valid approved submission",
+      "expected": true,
+      "actual": true,
+      "reason": "prepare_submission"
+    },
+    {
+      "name": "missing identity",
+      "expected": false,
+      "actual": false,
+      "reason": "identity"
+    },
+    {
+      "name": "expired identity",
+      "expected": false,
+      "actual": false,
+      "reason": "identity"
+    },
+    {
+      "name": "revoked identity",
+      "expected": false,
+      "actual": false,
+      "reason": "identity"
+    },
+    {
+      "name": "missing scope",
+      "expected": false,
+      "actual": false,
+      "reason": "scope"
+    },
+    {
+      "name": "unlisted tool",
+      "expected": false,
+      "actual": false,
+      "reason": "scope"
+    },
+    {
+      "name": "prototype tool name",
+      "expected": false,
+      "actual": false,
+      "reason": "scope"
+    },
+    {
+      "name": "unexpected tenant argument",
+      "expected": false,
+      "actual": false,
+      "reason": "arguments"
+    },
+    {
+      "name": "invalid job identifier",
+      "expected": false,
+      "actual": false,
+      "reason": "arguments"
+    },
+    {
+      "name": "missing approval",
+      "expected": false,
+      "actual": false,
+      "reason": "approval"
+    },
+    {
+      "name": "wrong tenant approval",
+      "expected": false,
+      "actual": false,
+      "reason": "approval"
+    },
+    {
+      "name": "changed input approval",
+      "expected": false,
+      "actual": false,
+      "reason": "approval"
+    },
+    {
+      "name": "expired approval",
+      "expected": false,
+      "actual": false,
+      "reason": "approval"
+    },
+    {
+      "name": "used approval",
+      "expected": false,
+      "actual": false,
+      "reason": "approval"
+    },
+    {
+      "name": "wrong principal approval",
+      "expected": false,
+      "actual": false,
+      "reason": "approval"
+    },
+    {
+      "name": "arbitrary operation",
+      "expected": false,
+      "actual": false,
+      "reason": "arguments"
+    },
+    {
+      "name": "caller supplied principal",
+      "expected": false,
+      "actual": false,
+      "reason": "shape"
+    }
+  ]
+}

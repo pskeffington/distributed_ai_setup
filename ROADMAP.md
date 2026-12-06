@@ -7,7 +7,7 @@
 | DAI-02 | Network and UniFi engineering chapters | Versioned official docs and standards, synthetic diagrams, no private site data | REVIEW |
 | DAI-03 | Cluster and scheduling chapters | Pinned dependencies and reproducible synthetic examples | IN PROGRESS |
 | DAI-04 | Inference, parallelism and federated learning | Primary-source methods and benchmark boundaries | IN PROGRESS |
-| DAI-05 | Storage, MCP, identity and security | Claim-to-source ledger, independent review | NOT STARTED |
+| DAI-05 | Storage, MCP, identity and security | Claim-to-source ledger, independent review | IN PROGRESS |
 | DAI-06 | Benchmark harness and reference implementations | Repeated comparable tests; observed logs and hashes | NOT STARTED |
 | DAI-07 | Cross-site and recovery guide | Disposable lab tests, explicit authorization before live deployment | DEFERRED |
 | DAI-08 | Editorial and citation audit | No unsupported claims, checked links, release approval | NOT STARTED |
@@ -64,3 +64,5 @@ DAI-04.01 REVIEW: Chapter 09, LIT-011 page-level upgrade (arXiv v1 pp.4–7), th
 DAI-04.02 REVIEW: Chapter 10, Megatron-LM page-level upgrade, GPipe original pages, Li et al. bibliographic/abstract evidence, five versioned implementation references, Figure 21 and seven mapped claims. 14 analytical assertions passed in JavaScript; actual two-rank CPU DDP test passed (PyTorch 2.10.0+cpu, Python 3.13.5, Gloo, unequal shards). No Docker/K3s/GPU or multi-host execution. Next DAI-04.03: Chapter 11, federated learning, FedAvg equations, non-IID evaluation and privacy limitations. Prior integration and screenshot gates remain open.
 
 DAI-04.03 REVIEW: Chapter 11, LIT-002 page upgrade, five new research/guidance/implementation records, seven claim mappings, Figure 22 with original SVG and CSV, updated Figure 09 and 15 numerical assertions passed. FedProx abstract/PDF accuracy discrepancy recorded without using either numerical claim. Twelve acceptance cases; three analytical groups passed, nine deployment/privacy groups untested. Next DAI-05.01: Chapter 12, MCP versioned protocol, tool boundaries and authorization, bounded synthetic request fixture. Existing deployment, integration, screenshot and independent-review gates remain open.
+
+DAI-05.01 REVIEW: Chapter 12, nine official source records, seven claim mappings, modern MCP revision 2026-07-28 and legacy 2025-11-25 comparison, Figure 23 and updated Figures 06/11. 18 offline policy checks passed, grouped into four acceptance cases; eight integration cases not run. Official Inspector visual reference added; no live SDK, OAuth, broker, database, tool effects or deployment screenshots. Next DAI-05.02: Chapter 13 storage, immutable artifacts, provenance, scoped access and backup/restore. Retain all deployment and independent security gates.

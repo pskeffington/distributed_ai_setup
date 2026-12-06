@@ -64,3 +64,7 @@ Follow [serving preparation](../examples/inference/README.md). Use [official vLL
 ## H. Federated training setup
 
 Use the [official Flower strategy tutorial](https://flower.ai/docs/framework/tutorial-series-use-a-federated-learning-strategy-pytorch.html) for version-sensitive procedure examples and the [federated fixture guide](../examples/federated/README.md). CAP-21: approved simulator/runtime, partition manifest and coordinator configuration; CAP-22: actual round and cohort logs, held-out metrics and communication observations; CAP-23: failed-round/dropout recovery. All pending. The original [Figure 22](../diagrams/22.md) is a numerical visualization, not an execution screenshot. Real runtime captures require a reviewed disposable environment and synthetic data only.
+
+## I. MCP Inspector and agent tool setup
+
+The [official MCP Inspector page](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector) includes an authentic upstream screenshot of a tool call and JSON-RPC monitoring sidebar. Follow the [fixture and setup guide](../examples/mcp/README.md) after package approval. CAP-24: actual approved Inspector connection and tool list; CAP-25: actual valid and denied calls with sanitized JSON-RPC results; CAP-26: authenticated network profile, durable job and audit evidence. All pending. [Offline policy output](../validation/evidence/mcp-policy.json) is observed numerical/boolean test evidence, not a screenshot or real MCP exchange. Never capture the per-launch Inspector token or protected resource credentials.

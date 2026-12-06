@@ -75,3 +75,7 @@ See [orchestration crosswalk](orchestration-crosswalk.md): LIT-014 (Borg abstrac
 ## DAI-04.03 federated sources
 
 [Federated crosswalk](federated-crosswalk.md) upgrades LIT-002 to inspected source pages, adds LIT-020–022, STD-005 and DOC-052. Records unresolved abstract/PDF discrepancy and distinctions between source algorithms and the guide's accepted-cohort fixture.
+
+## DAI-05.01 MCP sources
+
+[MCP evidence crosswalk](mcp-crosswalk.md) adds DOC-053–061, nine official protocol and tooling references. Modern revision 2026-07-28 is the design target, not a tested SDK pin. No new scientific papers.
