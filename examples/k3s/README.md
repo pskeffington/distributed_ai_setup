@@ -107,3 +107,7 @@ Expected output: fixture=42. A failed or timed-out job is a failed/blocked accep
 ## 5. Acceptance and recovery
 
 Follow [cluster acceptance](../../validation/cluster-acceptance.md). Stop admission, retain sanitized evidence, stop the foreground server and restore the disposable VM snapshot or discard the authorized test VM only after confirming no needed data. Do not run broad uninstall/iptables reset commands against existing hosts. Exact release boot, image import, resource constraints, DNS, policy, negative admission, restart and recovery remain untested.
+
+## Visual checkpoints
+
+Use the [illustrated setup walkthrough](../../walkthrough/README.md#c-k3s-linux-reference-path) and capture IDs CAP-08–12. The optional Docker Desktop Kubernetes UI is a separate development profile, not the pinned K3s procedure.

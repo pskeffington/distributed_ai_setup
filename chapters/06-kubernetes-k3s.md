@@ -31,3 +31,7 @@ Do not deploy NATS, PostgreSQL, storage, MCP or observability in this pass; late
 ## 6.5 Acceptance
 
 The [cluster acceptance protocol](../validation/cluster-acceptance.md) requires artifact hash verification, API and DNS readiness, negative admission, positive and negative policy tests, resource placement, fixture completion and recovery. Separate repository checks, server-side dry-run, lab execution and production acceptance. No tests in a cluster were run. Multi-node and dual-stack profiles, image selection, platform-specific validation, storage and recovery are follow-on gates.
+
+## 6.6 Visual setup walkthrough
+
+See the [Docker and Kubernetes visual walkthrough](../walkthrough/README.md). Publisher-hosted historical screenshots are identified by source and date. Actual K3s runtime captures remain pending; the optional Docker Desktop cluster is not equivalent to the pinned K3s profile.

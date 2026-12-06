@@ -55,3 +55,7 @@ See [network standards and implementation crosswalk](network-crosswalk.md) for L
 ## DAI-03.01 orchestration sources
 
 See [orchestration crosswalk](orchestration-crosswalk.md): LIT-014 (Borg abstract), DOC-013–021 (release, asset hashes and official implementation documentation). Source-level review only; no cluster deployment evidence.
+
+## DAI-03.02 implementation and visual sources
+
+[Messaging and setup crosswalk](messaging-crosswalk.md) adds DOC-022–038 and VIS-001–002. These are implementation/visual sources, not additional scientific research papers. Runtime evidence remains pending.

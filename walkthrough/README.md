@@ -1,0 +1,50 @@
+# Illustrated build walkthrough
+
+The guide distinguishes three visual evidence classes: publisher-hosted screenshots, original schematic illustrations, and project-owned runtime captures. Only the last category can support lab execution evidence. No live Docker/Kubernetes runtime was available during authoring. This walkthrough links authentic upstream visual references without copying their images into the repository. Older screenshots may differ from current controls; follow current official documentation for actions.
+
+## A. Docker installation and image inspection
+
+1. Select [Docker Engine for the supported Linux distribution](https://docs.docker.com/engine/install/) or [Docker Desktop](https://docs.docker.com/desktop/) for a supported development OS. Record installed versions. Use a dedicated authorized development environment, not an existing production context.
+2. Open Desktop, if used, and select Images to inspect the approved digest and platform. See [Images view](https://docs.docker.com/desktop/use-desktop/images/). Do not run an arbitrary image by tag.
+3. To learn the build interface, see Docker's [Builds view screenshots, Figures 2 and 3](https://www.docker.com/blog/docker-desktop-4-21/) (2023, historical UI). Figure 2 shows build listings and Figure 3 build logs. They are upstream examples, not captures of this project.
+4. Use the [Compose service procedure](../examples/compose/README.md) to validate, start, inspect and stop the broker and database. CLI works without Desktop. In Desktop select Containers, expand the dai-messaging-lab project, then select a service and open Logs or Inspect. See [Containers view reference](https://docs.docker.com/desktop/use-desktop/container/). Check health, intended digest, logs, and absence of host port mappings. Running status alone is not a pass.
+
+## B. Kubernetes development UI
+
+Docker Desktop Kubernetes is an optional development profile, distinct from the pinned K3s Linux server. Do not apply its setup to K3s or infer CNI/network policy equivalence.
+
+1. Open Dashboard → Kubernetes → Create cluster, according to [current Docker Desktop documentation](https://docs.docker.com/desktop/use-desktop/kubernetes/#enable-kubernetes). Select an approved provisioning mode. The kind mode supports version and node selection, while kubeadm has a Desktop-selected version. Confirm compatible image store, resources and versions before Create.
+2. For authentic historical screenshots, see [Docker's January 2025 tutorial, Figures 1 and 2](https://www.docker.com/blog/how-to-set-up-a-kubernetes-cluster-on-docker-desktop/). The tutorial shows the older Settings-based activation and status display. It is not the current Create cluster workflow and must not be used as a version pin.
+3. Confirm that the selected context and cluster are the intended disposable development environment. Run read-only commands with the explicit Docker Desktop context only if that context was verified:
+
+```sh
+kubectl config current-context
+kubectl --context docker-desktop version
+kubectl --context docker-desktop get nodes
+kubectl --context docker-desktop get pods -A
+```
+
+The Kubernetes view can display namespace-scoped resources. Verify version and Ready state, then inspect pods and services. Stop before applying any manifest if context, Kubernetes version or network enforcement differs from the selected test profile. Never reset an existing cluster to reproduce a screenshot.
+
+## C. K3s Linux reference path
+
+Follow the [pinned K3s runbook](../examples/k3s/README.md) instead of the Desktop cluster setup. Capture artifact hash verification, server startup, node and system pod readiness, scoped namespace creation, NetworkPolicy apply and synthetic job output. A command example or expected output is not a screenshot. Do not include kubeconfig contents, tokens, IP addresses identifying actual infrastructure or unredacted logs in published images.
+
+## D. Capture register
+
+| Capture ID | Required view | Evidence to retain | Status |
+|---|---|---|---|
+| CAP-01 | Docker version and context | Engine/Compose version and disposable context confirmation | Pending |
+| CAP-02 | Images/Inspect | Approved immutable image digest and platform | Pending |
+| CAP-03 | Compose validation and services | Config validation, service states, no published ports | Pending |
+| CAP-04 | Container Logs | Broker startup and PostgreSQL readiness, sanitized | Pending |
+| CAP-05 | DB smoke fixture | Actual SQL notice and exit status | Pending |
+| CAP-06 | Desktop Kubernetes Create screen | Provisioner, version and node selection | Pending, optional profile |
+| CAP-07 | Desktop Kubernetes dashboard | Verified context and Ready nodes/pods | Pending, optional profile |
+| CAP-08 | K3s asset verification | Hash check results and pinned version | Pending |
+| CAP-09 | K3s cluster readiness | Node and system pod state | Pending |
+| CAP-10 | Namespace and policy | Policy apply plus negative and positive enforcement evidence | Pending |
+| CAP-11 | Synthetic Job | Completed state, logs, digest and exit status | Pending |
+| CAP-12 | Recovery | Stop/restart/restore result and post-recovery check | Pending |
+
+Store future project-owned redacted PNGs under walkthrough/captures/ with a stable capture ID and metadata: UTC timestamp, software version, exact commit, profile, command/test ID, image hash, result and reviewer. Capture actual windows at readable scale; do not fabricate or cosmetically alter terminal output. Record missing or failed captures rather than substituting a mockup. Check redaction and redistribution permissions before committing. See [Figure 18](../diagrams/18.md) for the original build sequence, not a screenshot.

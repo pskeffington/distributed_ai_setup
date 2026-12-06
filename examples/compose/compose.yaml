@@ -1,0 +1,67 @@
+{
+  "services": {
+    "postgres": {
+      "image": "${POSTGRES_IMAGE:?approved immutable PostgreSQL image required}",
+      "pull_policy": "never",
+      "environment": {
+        "POSTGRES_DB": "dai_fixture",
+        "POSTGRES_USER": "fixture_admin",
+        "POSTGRES_PASSWORD_FILE": "/run/secrets/db_password"
+      },
+      "secrets": [
+        "db_password"
+      ],
+      "volumes": [
+        "pgdata:/var/lib/postgresql"
+      ],
+      "networks": [
+        "database"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "pg_isready",
+          "-U",
+          "fixture_admin",
+          "-d",
+          "dai_fixture"
+        ],
+        "interval": "5s",
+        "timeout": "3s",
+        "retries": 12
+      }
+    },
+    "nats": {
+      "image": "${NATS_IMAGE:?approved immutable NATS image required}",
+      "pull_policy": "never",
+      "command": [
+        "-js",
+        "-sd",
+        "/data"
+      ],
+      "volumes": [
+        "jetstream:/data"
+      ],
+      "networks": [
+        "broker"
+      ]
+    }
+  },
+  "networks": {
+    "database": {
+      "internal": true
+    },
+    "broker": {
+      "internal": true
+    }
+  },
+  "volumes": {
+    "pgdata": {},
+    "jetstream": {}
+  },
+  "secrets": {
+    "db_password": {
+      "file": "./.secrets/db-password"
+    }
+  }
+}

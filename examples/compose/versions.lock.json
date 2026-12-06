@@ -1,0 +1,21 @@
+{
+  "reviewed": "2026-12-06",
+  "status": "candidate version tags verified; OCI digest approval pending",
+  "postgres": {
+    "candidate": "docker.io/library/postgres:18.7",
+    "digest": null,
+    "source": "https://hub.docker.com/_/postgres"
+  },
+  "nats": {
+    "candidate": "docker.io/library/nats:2.15.3-alpine",
+    "digest": null,
+    "source": "https://hub.docker.com/_/nats"
+  },
+  "docker_engine": null,
+  "compose_plugin": null,
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "note": "Record installed engine/plugin versions, platform-specific manifest and image identity, security scan and provenance before running. No floating tags in Compose."
+}

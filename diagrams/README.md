@@ -30,3 +30,8 @@ Future figures: switch port/cable inventory, measured scaling plots, accelerator
 Figures 02–04 revised for DAI-02.01; see [network acceptance](../validation/network-acceptance.md). Rendering and actual flow enforcement remain unverified.
 
 Figure 05 distinguishes future platform service placement from the initial disposable reference profile in [Chapter 06](../chapters/06-kubernetes-k3s.md).
+
+| 17 | [Transactional outbox and failure window](17.md) | 07,16 |
+| 18 | [Build and visual verification sequence](18.md) | 06,07,17 |
+
+See the [visual capture register](../walkthrough/README.md). Schematics are not screenshots.

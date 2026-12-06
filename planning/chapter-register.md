@@ -10,7 +10,7 @@ IDs below abbreviate LIT-xxx. Existing and newly queued sources are not automati
 | 04 | UniFi infrastructure | 005; STD-001–002, DOC-001–003, DOC-011; release pins pending | 01,02,04,13 | DAI-02 | Version-specific network design; synthetic allow/deny verification |
 | 05 | Private overlays | 005,013; DOC-004–010, DOC-012; full paper and release pins pending | 03,04 | DAI-02 | Compare direct/relay, routes, identity and egress |
 | 06 | Kubernetes | 001,014; DOC-011,013–021; release pinned; runtime pending | 05,13 | DAI-03 | Pinned manifests, disposable cluster, DNS and policy evidence |
-| 07 | Task scheduling | 001,010,012; broker and database docs pending | 05,06,07 | DAI-03 | Durable job contract and failure injection |
+| 07 | Task scheduling | 001,010,012; DOC-022–032; runtime and integration pending | 05,06,07,17,18 | DAI-03 | Durable job contract and failure injection |
 | 08 | Heterogeneous compute | 001,004; runtime support docs pending | 01,06 | DAI-03/04 | Native Mac/Linux tests; capability registry and resource bounds |
 | 09 | Inference serving | 004,011; contemporary serving studies pending | 08 | DAI-04 | Latency, throughput, memory and model correctness baseline |
 | 10 | Model parallelism | 003,008,009 | 08 | DAI-04 | Communication equations, compatible hardware, measured synchronization |
@@ -32,3 +32,5 @@ For every chapter: verify publication identity and source type, exact claim loca
 [Network source crosswalk](../literature/network-crosswalk.md) and [acceptance protocol](../validation/network-acceptance.md) define DAI-02.01 scope.
 
 [Orchestration crosswalk](../literature/orchestration-crosswalk.md) and [cluster acceptance](../validation/cluster-acceptance.md) define DAI-03.01.
+
+[Messaging evidence](../literature/messaging-crosswalk.md), [visual walkthrough](../walkthrough/README.md) and [job acceptance](../validation/job-acceptance.md) define the next service gates.
