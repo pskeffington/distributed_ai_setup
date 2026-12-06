@@ -46,16 +46,16 @@ BEGIN
   END IF;
   RETURN j.job_id;
 END $$;
-CREATE FUNCTION claim_job(p_job uuid,p_worker uuid,p_seconds integer)
+CREATE FUNCTION claim_job(p_job uuid,p_worker uuid,p_generation bigint,p_seconds integer)
 RETURNS bigint LANGUAGE plpgsql AS $$
 DECLARE j jobs%ROWTYPE; t timestamptz;
 BEGIN
-  IF p_worker IS NULL OR p_seconds IS NULL OR p_seconds NOT BETWEEN 1 AND 3600 THEN
+  IF p_worker IS NULL OR p_generation IS NULL OR p_generation < 1 OR p_seconds IS NULL OR p_seconds NOT BETWEEN 1 AND 3600 THEN
     RAISE EXCEPTION 'invalid lease';
   END IF;
   SELECT * INTO STRICT j FROM jobs WHERE job_id=p_job FOR UPDATE;
   t := clock_timestamp();
-  IF j.state <> 'queued' OR j.attempt >= j.max_attempts THEN RETURN NULL; END IF;
+  IF j.state <> 'queued' OR j.generation IS DISTINCT FROM p_generation OR j.attempt >= j.max_attempts THEN RETURN NULL; END IF;
   UPDATE jobs SET state='running',attempt=attempt+1,fence=fence+1,owner_id=p_worker,
     lease_until=t+make_interval(secs=>p_seconds) WHERE job_id=p_job RETURNING fence INTO j.fence;
   RETURN j.fence;
@@ -91,7 +91,7 @@ BEGIN
 END $$;
 -- Only the schema owner can invoke functions initially. Provision restricted roles later.
 REVOKE ALL ON FUNCTION admit_job(uuid,uuid,text,text,integer) FROM PUBLIC;
-REVOKE ALL ON FUNCTION claim_job(uuid,uuid,integer) FROM PUBLIC;
+REVOKE ALL ON FUNCTION claim_job(uuid,uuid,bigint,integer) FROM PUBLIC;
 REVOKE ALL ON FUNCTION commit_job(uuid,uuid,bigint,uuid,text) FROM PUBLIC;
 REVOKE ALL ON FUNCTION expire_job(uuid) FROM PUBLIC;
 COMMIT;

@@ -48,3 +48,7 @@ Follow the [pinned K3s runbook](../examples/k3s/README.md) instead of the Deskto
 | CAP-12 | Recovery | Stop/restart/restore result and post-recovery check | Pending |
 
 Store future project-owned redacted PNGs under walkthrough/captures/ with a stable capture ID and metadata: UTC timestamp, software version, exact commit, profile, command/test ID, image hash, result and reviewer. Capture actual windows at readable scale; do not fabricate or cosmetically alter terminal output. Record missing or failed captures rather than substituting a mockup. Check redaction and redistribution permissions before committing. See [Figure 18](../diagrams/18.md) for the original build sequence, not a screenshot.
+
+## E. Worker verification checkpoint
+
+[Worker fixture procedure](../examples/worker/README.md): run `python3 examples/worker/worker_fixture.py` on the intended authorized development host. CAP-13 — actual TLS/notification/capability test transcript is [available](../validation/evidence/worker-fixture.txt) (seven passing offline tests). A project-owned terminal screenshot is not available. Capture the actual output window when a graphical test environment is available; retain source hash, toolchain and exit evidence. CAP-14 — authenticated broker/worker startup and durable synthetic result remains pending. No image mockup is substituted for runtime evidence.

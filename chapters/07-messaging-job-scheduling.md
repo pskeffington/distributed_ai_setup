@@ -12,7 +12,7 @@ Canonicalize the operation, tenant, immutable input identities and runtime param
 
 ## 7.3 Lease and fencing contract
 
-Lock the job row, read the authority's clock after the lock, verify queued state and remaining attempts, and increment a monotonic fencing token. Worker renewal and commit require the current owner, token, running state and unexpired lease. All fields must be checked within the same serialized row transition. Never use broker acknowledgment deadlines or worker wall time as authority time. PostgreSQL clock_timestamp is actual wall time, not monotonic; clock jumps affect lease timing and must trigger monitoring and controlled recovery. Fencing tokens, not timestamps, protect against a superseded attempt committing. A durable terminal transition accepts one immutable artifact reference only after scope and digest verification by the dispatcher.
+Lock the job row, read the authority's clock after the lock, verify queued state, current dispatch generation and remaining attempts, and increment a monotonic fencing token. Worker renewal and commit require the current owner, token, running state and unexpired lease. All fields must be checked within the same serialized row transition. Never use broker acknowledgment deadlines or worker wall time as authority time. PostgreSQL clock_timestamp is actual wall time, not monotonic; clock jumps affect lease timing and must trigger monitoring and controlled recovery. Fencing tokens, not timestamps, protect against a superseded attempt committing. A durable terminal transition accepts one immutable artifact reference only after scope and digest verification by the dispatcher.
 
 ## 7.4 Outbox publication and reconciliation
 
@@ -33,3 +33,5 @@ The target invariant is at most one accepted terminal result per job, not exactl
 5. Port approved services to the [K3s procedure](../examples/k3s/README.md) only after persistence, service identity, policy, image approval, resource sizing and restore are defined.
 
 See the [visual build walkthrough](../walkthrough/README.md) and [job acceptance protocol](../validation/job-acceptance.md).
+
+DAI-03.03 extends the design in [Chapter 08](08-heterogeneous-workers.md) and changes the disposable SQL claim signature to accept generation; the smoke fixture checks stale-generation denial. The example is a fresh database schema, not an in-place migration. SQL execution remains unverified.

@@ -16,12 +16,13 @@ BEGIN
   EXCEPTION WHEN SQLSTATE '22023' THEN conflict_seen := true;
   END;
   IF NOT conflict_seen THEN RAISE EXCEPTION 'missing conflict'; END IF;
-  x := claim_job(j,a,60);
-  IF x IS DISTINCT FROM 1 OR claim_job(j,b,60) IS NOT NULL THEN RAISE EXCEPTION 'claim'; END IF;
+  x := claim_job(j,a,1,60);
+  IF x IS DISTINCT FROM 1 OR claim_job(j,b,1,60) IS NOT NULL THEN RAISE EXCEPTION 'claim'; END IF;
   -- Privileged fixture deliberately simulates expiry without sleeping.
   UPDATE jobs SET lease_until=clock_timestamp()-interval '1 second' WHERE job_id=j;
   IF NOT expire_job(j) THEN RAISE EXCEPTION 'expiry'; END IF;
-  y := claim_job(j,b,60);
+  IF claim_job(j,a,1,60) IS NOT NULL THEN RAISE EXCEPTION 'stale generation'; END IF;
+  y := claim_job(j,b,2,60);
   IF y IS DISTINCT FROM 2 THEN RAISE EXCEPTION 'fence'; END IF;
   IF commit_job(j,a,x,r,repeat('c',64)) THEN RAISE EXCEPTION 'stale commit'; END IF;
   IF NOT commit_job(j,b,y,r,repeat('c',64)) THEN RAISE EXCEPTION 'valid commit'; END IF;

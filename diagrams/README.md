@@ -35,3 +35,5 @@ Figure 05 distinguishes future platform service placement from the initial dispo
 | 18 | [Build and visual verification sequence](18.md) | 06,07,17 |
 
 See the [visual capture register](../walkthrough/README.md). Schematics are not screenshots.
+
+| 19 | [Worker identity and heterogeneous execution](19.md) | 08,14,17 |

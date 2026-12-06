@@ -59,3 +59,7 @@ See [orchestration crosswalk](orchestration-crosswalk.md): LIT-014 (Borg abstrac
 ## DAI-03.02 implementation and visual sources
 
 [Messaging and setup crosswalk](messaging-crosswalk.md) adds DOC-022–038 and VIS-001–002. These are implementation/visual sources, not additional scientific research papers. Runtime evidence remains pending.
+
+## DAI-03.03 worker and identity sources
+
+[Worker crosswalk](worker-crosswalk.md): STD-003–004 and DOC-039–043. Two RFCs and five implementation references. Distinguish standards, candidate runtime documentation and observed offline fixture results.

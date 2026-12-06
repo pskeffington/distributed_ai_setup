@@ -13,7 +13,7 @@ A literature-backed engineering guide to designing and deploying heterogeneous d
 | 05 | [Private overlays: WireGuard, Tailscale, Headscale](chapters/05-private-overlays.md) |
 | 06 | [Kubernetes and K3s orchestration](chapters/06-kubernetes-k3s.md) |
 | 07 | [Messaging, task scheduling and durable job state](chapters/07-messaging-job-scheduling.md) |
-| 08 | Heterogeneous macOS/Linux/ARM execution |
+| 08 | [Heterogeneous macOS/Linux/ARM execution](chapters/08-heterogeneous-workers.md) |
 | 09 | Distributed inference and model serving |
 | 10 | Data, tensor and pipeline parallelism |
 | 11 | Federated learning |
@@ -29,7 +29,7 @@ Start with [literature matrix](literature/matrix.md), [research roadmap](ROADMAP
 
 ## Graphical deployment schemas
 
-[Deployment schema atlas](diagrams/README.md) — 17 editable Mermaid diagrams and one analytical SVG spanning physical deployment, networking, orchestration, job lifecycle, AI parallelism and acceptance. All are synthetic planned architecture.
+[Deployment schema atlas](diagrams/README.md) — 18 editable Mermaid diagrams and one analytical SVG spanning physical deployment, networking, orchestration, job lifecycle, AI parallelism and acceptance. All are synthetic planned architecture.
 
 [Chapter-to-literature register](planning/chapter-register.md) — research gaps, figure mapping, pass ownership and acceptance criteria for all 18 chapters.
 
@@ -44,3 +44,5 @@ Start with [literature matrix](literature/matrix.md), [research roadmap](ROADMAP
 [Orchestration crosswalk](literature/orchestration-crosswalk.md) | [Disposable K3s reference procedure](examples/k3s/README.md) | [Cluster acceptance](validation/cluster-acceptance.md).
 
 [Illustrated Docker and Kubernetes build walkthrough](walkthrough/README.md) | [Compose service setup](examples/compose/README.md) | [Messaging evidence register](literature/messaging-crosswalk.md).
+
+[Worker protocol fixture](examples/worker/README.md) | [Worker acceptance](validation/worker-acceptance.md) | [Worker evidence crosswalk](literature/worker-crosswalk.md).

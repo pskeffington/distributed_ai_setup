@@ -18,3 +18,5 @@ All runtime cases NOT RUN. Database, broker and Docker were unavailable in the a
 | J12 | Invalid artifact/tenant and external effect ambiguity | Deny or reconcile, never blind retry |
 
 J04–J12 need a full dispatcher, publisher, auth, worker, artifact and reconciliation implementation. Renew/cancel, broker provisioning, concurrent transactions and security grants are not supplied by the SQL smoke example. Capture failures and command exit codes. Independent review and integration execution are mandatory before acceptance.
+
+DAI-03.03: J05 additionally requires the current dispatch generation during claim. The SQL smoke fixture now checks rejection of an older notification after requeue; execution remains pending. Separate [worker acceptance](worker-acceptance.md) contains observed offline transport tests, not PostgreSQL/NATS integration results.

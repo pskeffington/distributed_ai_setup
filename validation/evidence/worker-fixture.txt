@@ -1,0 +1,22 @@
+DAI-03.03 | Offline worker fixture
+Command: python3 worker_fixture.py
+Python 3.13.5
+OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)
+Source SHA-256: 39e20b654347f6892e1b8a039aecc5c57f5316793ca1d112ac38deac9eff1e69
+Observed terminal transcript (text, not a screenshot):
+
+test_approved_identity (__main__.WorkerTests.test_approved_identity) ... ok
+test_eligibility (__main__.WorkerTests.test_eligibility) ... ok
+test_missing_client_cert (__main__.WorkerTests.test_missing_client_cert) ... ok
+test_notification (__main__.WorkerTests.test_notification) ... ok
+test_revoked_enrollment (__main__.WorkerTests.test_revoked_enrollment) ... ok
+test_trusted_but_unregistered (__main__.WorkerTests.test_trusted_but_unregistered) ... ok
+test_wrong_hostname (__main__.WorkerTests.test_wrong_hostname) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.419s
+
+OK
+
+Scope: isolated TLS socket pair and in-memory input checks. No network listener,
+NATS, PostgreSQL, Docker, Kubernetes, macOS or accelerator tests.
