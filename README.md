@@ -11,7 +11,7 @@ A literature-backed engineering guide to designing and deploying heterogeneous d
 | 03 | Distributed systems: scheduling, consistency, fault tolerance |
 | 04 | [Reference infrastructure and segmentation](chapters/04-network-infrastructure.md) |
 | 05 | [Private overlays: WireGuard, Tailscale, Headscale](chapters/05-private-overlays.md) |
-| 06 | Kubernetes and K3s |
+| 06 | [Kubernetes and K3s orchestration](chapters/06-kubernetes-k3s.md) |
 | 07 | Messaging, task scheduling and durable job state |
 | 08 | Heterogeneous macOS/Linux/ARM execution |
 | 09 | Distributed inference and model serving |
@@ -40,3 +40,5 @@ Start with [literature matrix](literature/matrix.md), [research roadmap](ROADMAP
 [Claim-to-source crosswalk — DAI-LIT-XW-01](literature/crosswalk.md): current evidence depth, chapter claims, equations and open validation gates.
 
 [Network standards and implementation crosswalk](literature/network-crosswalk.md) | [Network acceptance protocol](validation/network-acceptance.md).
+
+[Orchestration crosswalk](literature/orchestration-crosswalk.md) | [Disposable K3s reference procedure](examples/k3s/README.md) | [Cluster acceptance](validation/cluster-acceptance.md).

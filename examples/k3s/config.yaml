@@ -1,0 +1,12 @@
+# Disposable IPv4-only reference. Check all ranges before use.
+# A separate dual-stack profile requires its own acceptance.
+write-kubeconfig-mode: "0600"
+cluster-cidr: 10.244.0.0/16
+service-cidr: 10.245.0.0/16
+cluster-dns: 10.245.0.10
+flannel-backend: vxlan
+secrets-encryption: true
+disable:
+  - traefik
+  - servicelb
+  - local-storage

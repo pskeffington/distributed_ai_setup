@@ -28,3 +28,5 @@ Future figures: switch port/cable inventory, measured scaling plots, accelerator
 | 16 | [Logical clocks and causal edges](16.md) | 03 |
 
 Figures 02–04 revised for DAI-02.01; see [network acceptance](../validation/network-acceptance.md). Rendering and actual flow enforcement remain unverified.
+
+Figure 05 distinguishes future platform service placement from the initial disposable reference profile in [Chapter 06](../chapters/06-kubernetes-k3s.md).

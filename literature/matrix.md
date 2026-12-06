@@ -51,3 +51,7 @@ See [current claim-to-source crosswalk](crosswalk.md) for per-record verificatio
 ## DAI-02.01 network sources
 
 See [network standards and implementation crosswalk](network-crosswalk.md) for LIT-013, STD-001–002 and DOC-001–012. Research abstract, RFCs and implementation documentation are separately classified. Release-specific validation pending.
+
+## DAI-03.01 orchestration sources
+
+See [orchestration crosswalk](orchestration-crosswalk.md): LIT-014 (Borg abstract), DOC-013–021 (release, asset hashes and official implementation documentation). Source-level review only; no cluster deployment evidence.

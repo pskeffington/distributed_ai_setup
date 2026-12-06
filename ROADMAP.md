@@ -5,7 +5,7 @@
 | DAI-00 | Guide scaffold, initial matrix and scope | Repository paths and source identities recorded | REVIEW |
 | DAI-01 | Foundations and primary literature | Verify titles, authors, original versions, equations, exact locators and assumptions | IN PROGRESS |
 | DAI-02 | Network and UniFi engineering chapters | Versioned official docs and standards, synthetic diagrams, no private site data | REVIEW |
-| DAI-03 | Cluster and scheduling chapters | Pinned dependencies and reproducible synthetic examples | NOT STARTED |
+| DAI-03 | Cluster and scheduling chapters | Pinned dependencies and reproducible synthetic examples | IN PROGRESS |
 | DAI-04 | Inference, parallelism and federated learning | Primary-source methods and benchmark boundaries | NOT STARTED |
 | DAI-05 | Storage, MCP, identity and security | Claim-to-source ledger, independent review | NOT STARTED |
 | DAI-06 | Benchmark harness and reference implementations | Repeated comparable tests; observed logs and hashes | NOT STARTED |
@@ -40,7 +40,7 @@ Chapter mapping and evidence gates: [chapter register](planning/chapter-register
 - DAI-01.02 REVIEW: retrieve LogP and all-reduce original papers, verify definitions/equations and page locators, distinguish simple latency-bandwidth approximation from LogP; add communication illustration and numerical checks. Deliver chapters/02-network-communication.md and source crosswalk; independent mathematical review required before acceptance.
 - DAI-01.03 REVIEW: trace distributed ordering literature, distinguish causal ordering from physical timestamps; update job-state figure and failure semantics.
 - DAI-02.01 REVIEW: verify UniFi, WireGuard, Tailscale/Headscale and K3s versioned documentation, standards, network measurement assumptions; separate vendor statements from measured behavior.
-- DAI-03.01 NOT STARTED: review scheduling and orchestration primary research, then pin disposable manifest dependencies.
+- DAI-03.01 REVIEW: review scheduling and orchestration primary research, then pin disposable manifest dependencies.
 - DAI-04.01 NOT STARTED: review serving, parallelism and federation methods; add source-linked illustrations and workload-specific benchmark design.
 
 Rollback for each pass: preserve prior accepted content, revert scoped revision or record discrepancy; never mark a missing test passed. Evidence: exact source URI/version, claim ID and locator, commit, commands, exits, artifact hashes and independent reviewer decision. Review gates require identity, locator, mathematical/method validity, reproducibility and graphical accessibility. No fabricated graphs or unverified performance numbers.
@@ -52,3 +52,5 @@ DAI-01.03: Chapter 03, updated Figure 07, Figure 16, LIT-010 page-level crosswal
 DAI-LIT-XW-01 REVIEW: 12 source records reconciled to 22 claims; six page-inspected, six abstract-level. Corrected LogP stall qualification, all-reduce assumptions, logical-clock restart continuity, and Raft client semantics. ID/referential integrity and analytical arithmetic checked. Independent DOI/correction review and empirical testing remain pending. Proceed to DAI-02.01 without promoting M1 to accepted. [Crosswalk](literature/crosswalk.md).
 
 DAI-02.01: Chapters 04–05, 15 source records (one research abstract, two RFCs and twelve project/vendor documents), 12 mapped claims, updated Figures 02–04 and 14 specified network acceptance tests. Rolling docs reviewed 2026-12-06; exact release pins, independent review, rendering and runtime acceptance remain open. Next DAI-03.01: primary scheduling literature, release-specific K3s/Kubernetes compatibility and disposable cluster instructions. No live changes.
+
+DAI-03.01: Chapter 06, Borg abstract and nine implementation references, nine claims, pinned K3s v1.36.7+k3s1 and four publisher SHA-256 values, disposable single-server procedure, restricted namespace, NetworkPolicy examples and synthetic job template. Twelve acceptance tests specified, none executed in a cluster. Workload image digest, independent review, actual download verification and runtime tests remain pending. Next DAI-03.02: Chapter 07, NATS JetStream/PostgreSQL job authority, transactional outbox and retry/fencing semantics; pin dependencies and design failure tests before implementation.

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "reviewed": "2026-12-06",
+  "status": "publisher-hashes-recorded; downloads and execution not tested",
+  "release": "v1.36.7+k3s1",
+  "kubernetes": "v1.36.7",
+  "release_url": "https://github.com/k3s-io/k3s/releases/tag/v1.36.7%2Bk3s1",
+  "asset_index": "https://github.com/k3s-io/k3s/releases/expanded_assets/v1.36.7%2Bk3s1",
+  "components": {
+    "containerd": "v2.3.7-k3s1.36",
+    "runc": "v1.5.3",
+    "flannel": "v0.28.11",
+    "coredns": "v1.15.0",
+    "sqlite": "3.54.1",
+    "etcd": "v3.6.14-k3s3"
+  },
+  "platforms": {
+    "amd64": {
+      "binary": {
+        "name": "k3s",
+        "sha256": "4fb5ac92de0e3a374e84120d2b4b593aa70e2b48a15a5f75fe5b609bf056122f"
+      },
+      "images": {
+        "name": "k3s-airgap-images-amd64.tar",
+        "sha256": "07d2d12593cef6a619e92f6b146d8f38a75d8b957f40713f9607baa90589106e"
+      }
+    },
+    "arm64": {
+      "binary": {
+        "name": "k3s-arm64",
+        "sha256": "07c1f431b6fb6a809092a530fe3050215592b6a853f1918b8273dcfc9406b21b"
+      },
+      "images": {
+        "name": "k3s-airgap-images-arm64.tar",
+        "sha256": "a8143162efd075d32700d73f8ebd17f1d302b345ed5a616a7d47b7eb7c4d7bfc"
+      }
+    }
+  },
+  "download_base": "https://github.com/k3s-io/k3s/releases/download/v1.36.7%2Bk3s1/",
+  "workload_image": "UNSELECTED: approved architecture-compatible OCI digest required before workload test"
+}
