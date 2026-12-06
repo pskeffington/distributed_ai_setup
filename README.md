@@ -1,78 +1,53 @@
 # Distributed AI Setup
 
-A literature-backed engineering guide to designing and deploying heterogeneous distributed AI across segmented networks. Examples use synthetic topologies and workloads. Complete chapter draft, 2026-12-06. Editorial and deployment acceptance remain open.
+A literature-backed engineering guide to designing, building and validating heterogeneous distributed AI systems across segmented networks. The book covers mathematical foundations, UniFi infrastructure, private overlays, Docker, Kubernetes/K3s, macOS/Linux/ARM workers, AI workloads and operational security.
 
-## Reading sequence
+**Edition status:** 18 chapter drafts and 30 indexed figures. Editorial review and integrated deployment acceptance remain open. Reference topologies and workloads are synthetic unless explicitly identified as measured evidence.
 
-| Chapter | Subject |
+## Contents
+
+| Part | Chapters |
 |---|---|
-| 01 | [Mathematical foundations: speedup, scaling, communication cost](chapters/01-foundations.md) |
-| 02 | [Graphs, topology, latency, bandwidth and network measurement](chapters/02-network-communication.md) |
-| 03 | [Distributed systems: scheduling, consistency, fault tolerance](chapters/03-distributed-systems.md) |
-| 04 | [Reference infrastructure and segmentation](chapters/04-network-infrastructure.md) |
-| 05 | [Private overlays: WireGuard, Tailscale, Headscale](chapters/05-private-overlays.md) |
-| 06 | [Kubernetes and K3s orchestration](chapters/06-kubernetes-k3s.md) |
-| 07 | [Messaging, task scheduling and durable job state](chapters/07-messaging-job-scheduling.md) |
-| 08 | [Heterogeneous macOS/Linux/ARM execution](chapters/08-heterogeneous-workers.md) |
-| 09 | [Distributed inference and model serving](chapters/09-distributed-inference.md) |
-| 10 | [Data, tensor and pipeline parallelism](chapters/10-parallelism.md) |
-| 11 | [Federated learning](chapters/11-federated-learning.md) |
-| 12 | [AI agents and MCP](chapters/12-mcp-agents.md) |
-| 13 | [Storage, provenance and data locality](chapters/13-distributed-storage.md) |
-| 14 | [Identity, authorization and zero trust](chapters/14-zero-trust-access.md) |
-| 15 | [Performance and communication optimization](chapters/15-performance.md) |
-| 16 | [Multi-site deployment and recovery](chapters/16-multisite-recovery.md) |
-| 17 | [Reproducible reference implementations](chapters/17-reference-implementations.md) |
-| 18 | [Operational acceptance and maintenance](chapters/18-operations-maintenance.md) |
+| I. Foundations | [01 — Mathematical foundations](chapters/01-foundations.md)<br>[02 — Network communication](chapters/02-network-communication.md)<br>[03 — Distributed systems](chapters/03-distributed-systems.md) |
+| II. Infrastructure and execution | [04 — Network infrastructure](chapters/04-network-infrastructure.md)<br>[05 — Private overlays](chapters/05-private-overlays.md)<br>[06 — Kubernetes and K3s](chapters/06-kubernetes-k3s.md)<br>[07 — Messaging and job scheduling](chapters/07-messaging-job-scheduling.md)<br>[08 — Heterogeneous workers](chapters/08-heterogeneous-workers.md) |
+| III. Distributed AI | [09 — Inference and model serving](chapters/09-distributed-inference.md)<br>[10 — Data, tensor and pipeline parallelism](chapters/10-parallelism.md)<br>[11 — Federated learning](chapters/11-federated-learning.md)<br>[12 — AI agents and MCP](chapters/12-mcp-agents.md) |
+| IV. Data, security and performance | [13 — Distributed storage and provenance](chapters/13-distributed-storage.md)<br>[14 — Identity, authorization and zero trust](chapters/14-zero-trust-access.md)<br>[15 — Performance optimization](chapters/15-performance.md) |
+| V. Deployment and operations | [16 — Multi-site deployment and recovery](chapters/16-multisite-recovery.md)<br>[17 — Reference implementations](chapters/17-reference-implementations.md)<br>[18 — Operations and maintenance](chapters/18-operations-maintenance.md) |
 
-Start with [literature matrix](literature/matrix.md), [research roadmap](ROADMAP.md), and [chapter 1 draft](chapters/01-foundations.md).
+## Engineering resources
 
-## Graphical deployment schemas
+| Resource | Purpose |
+|---|---|
+| [Deployment schema atlas](diagrams/README.md) | Physical and logical architectures, trust boundaries, job flows, AI parallelism and acceptance diagrams |
+| [Illustrated build walkthrough](walkthrough/README.md) | Docker and Kubernetes procedures, upstream screenshot references and project capture register |
+| [Staged reference build](examples/reference/README.md) | Entry point for offline fixtures, Compose, K3s and integration prerequisites |
+| [Literature matrix](literature/matrix.md) | Scientific publications, standards and technical documentation |
+| [Chapter and evidence register](planning/chapter-register.md) | Chapter-level sources, figures, specialist crosswalks and acceptance protocols |
+| [Foundational claim-to-source crosswalk](literature/crosswalk.md) | Source inspection depth, equation and claim provenance, validation gaps |
+| [Operations and maintenance](operations/README.md) | Operational controls, recovery and maintenance procedures |
 
-[Deployment schema atlas](diagrams/README.md) — 30 indexed figures spanning physical deployment, networking, orchestration, job lifecycle, AI parallelism and acceptance. Figures distinguish conceptual designs, analytical illustrations and observed same-host IPC measurements. No as-built deployment is claimed.
+The atlas distinguishes conceptual diagrams, analytical illustrations and observed same-host measurements. Upstream screenshots illustrate documented interfaces; they are not evidence of a project deployment.
 
-[Chapter-to-literature register](planning/chapter-register.md) — research gaps, figure mapping, pass ownership and acceptance criteria for all 18 chapters.
+## Access control
 
-[Chapter 2 — Network communication mathematics](chapters/02-network-communication.md) | [Figure 15 — Logical ring](diagrams/15.md).
+The [access management register](security/README.md) defines the grant lifecycle, separation of duties, least privilege, revocation, audit and emergency access. Consult the [role and permission catalog](security/access-policy.json), [grant register template](security/grant-register-template.csv) and [access-control acceptance protocol](validation/access-control-acceptance.md) before provisioning. Real identities, credentials and grants belong in a restricted administrative system.
 
-[Chapter 3 — Distributed ordering and failure semantics](chapters/03-distributed-systems.md) | [Figure 16 — Logical clocks](diagrams/16.md).
+## Build and validation
 
-[Claim-to-source crosswalk — DAI-LIT-XW-01](literature/crosswalk.md): current evidence depth, chapter claims, equations and open validation gates.
+Use the staged reference build only in an authorized disposable environment. Review the [dependency register](planning/dependency-register.md) and [dependency acquisition procedure](planning/dependency-acquisition.md) before installing or starting services. Unresolved immutable dependencies must not be substituted with arbitrary versions or image tags.
 
-[Network standards and implementation crosswalk](literature/network-crosswalk.md) | [Network acceptance protocol](validation/network-acceptance.md).
+| Area | Recorded status |
+|---|---|
+| Book and figures | Drafts complete; independent source review, complete link and render checks, and authentic runtime captures remain open. [Editorial audit](validation/evidence/editorial-audit.json) |
+| Offline fixtures | 11 programs exited successfully in the recorded IMP-01 regression; a full clean checkout was not available. [Regression record](validation/imp-01-regression.md) |
+| Preflight | 13 self-test checks passed in explicit tree-inventory mode; ordinary clean-checkout validation remains open. [IMP-01b record](validation/imp-01b-preflight.md) |
+| Integrated reference build | 0 of 13 deployment gates accepted; dependency, runtime, security and recovery acceptance remain open. [Readiness register](planning/build-readiness.json) |
+| Edition and live deployment | Formal release and live deployment approval remain separate, unaccepted gates. [Release acceptance](validation/release-acceptance.md) |
 
-[Orchestration crosswalk](literature/orchestration-crosswalk.md) | [Disposable K3s reference procedure](examples/k3s/README.md) | [Cluster acceptance](validation/cluster-acceptance.md).
+## Development roadmap
 
-[Illustrated Docker and Kubernetes build walkthrough](walkthrough/README.md) | [Compose service setup](examples/compose/README.md) | [Messaging evidence register](literature/messaging-crosswalk.md).
+- [Research and authoring roadmap](ROADMAP.md) — literature validation, chapter development and editorial milestones.
+- [Implementation backlog](planning/implementation-backlog.md) — reproducibility, dependency locks, integration and operational acceptance.
+- [Reference acceptance protocol](validation/reference-acceptance.md) — staged tests and evidence required before deployment.
 
-[Worker protocol fixture](examples/worker/README.md) | [Worker acceptance](validation/worker-acceptance.md) | [Worker evidence crosswalk](literature/worker-crosswalk.md).
-
-[Inference crosswalk](literature/inference-crosswalk.md) | [Analytical fixture and serving preparation](examples/inference/README.md) | [Inference acceptance](validation/inference-acceptance.md).
-
-[Parallelism crosswalk](literature/parallelism-crosswalk.md) | [CPU and analytical fixtures](examples/parallelism/README.md) | [Parallelism acceptance](validation/parallelism-acceptance.md).
-
-[Federated crosswalk](literature/federated-crosswalk.md) | [Numerical fixture](examples/federated/README.md) | [Federated acceptance](validation/federated-acceptance.md).
-
-[MCP crosswalk](literature/mcp-crosswalk.md) | [Tool policy fixture and Inspector setup](examples/mcp/README.md) | [MCP acceptance](validation/mcp-acceptance.md).
-
-[Storage crosswalk](literature/storage-crosswalk.md) | [Integrity and recovery fixture](examples/storage/README.md) | [Storage acceptance](validation/storage-acceptance.md).
-
-## Access control management
-
-[Canonical access management register](security/README.md) | [Role and permission catalog](security/access-policy.json) | [Grant register template](security/grant-register-template.csv) | [Acceptance protocol](validation/access-control-acceptance.md).
-
-[Performance crosswalk](literature/performance-crosswalk.md) | [Benchmark harness](examples/benchmark/README.md) | [Performance acceptance](validation/performance-acceptance.md).
-
-[Recovery crosswalk](literature/recovery-crosswalk.md) | [Recovery fixture and runbook](examples/recovery/README.md) | [Recovery acceptance](validation/recovery-acceptance.md).
-
-## Start the reference build
-
-[Staged reference runbook](examples/reference/README.md) | [Dependency register](planning/dependency-register.md) | [Build readiness and blockers](planning/build-readiness.json) | [Integration acceptance](validation/reference-acceptance.md). Deployment remains blocked.
-
-## Maintenance and release
-
-[Operational register](operations/README.md) | [Release acceptance](validation/release-acceptance.md) | [Scoped editorial audit](validation/evidence/editorial-audit.json) | [Implementation backlog](planning/implementation-backlog.md). All eighteen chapters drafted; independent review, integrated runtime and release approval remain open.
-
-[IMP-01 offline regression](validation/imp-01-regression.md): 11 of 12 programs passed with verified Git source hashes; full clean checkout and preflight CLI remain blocked.
-
-[IMP-01b preflight follow-up](validation/imp-01b-preflight.md) | [Dependency acquisition procedure](planning/dependency-acquisition.md). Tree-backed static validation passed; clean checkout and immutable locks remain open.
+The next implementation gate is IMP-01 clean-checkout reproduction, with IMP-02 dependency acquisition preparation proceeding in parallel. Draft completion and fixture execution do not authorize live deployment.
