@@ -51,3 +51,7 @@ Use a separate approved clean Linux VM. Follow [pinned K3s runbook](../k3s/READM
 Implement the unresolved interfaces in [Chapter 17](../../chapters/17-reference-implementations.md). Do not expose the isolated Compose smoke broker or combine manifests to improvise a production stack. Verify service identity, grants, current recovery incarnation, durable dispatch, artifact scope, model output and bounded resources. CAP-41: authenticated submission through MCP, worker execution, verified result and redacted audit. CAP-42: isolated restore and rejection of pre-restore attempts. No such screenshots exist yet.
 
 [Acceptance](../../validation/reference-acceptance.md) and [visual walkthrough](../../walkthrough/README.md). No deployment or dependency installation performed.
+
+## IMP-01 regression follow-up
+
+[Regression report](../../validation/imp-01-regression.md): actual Python and Node CLI runs for eleven programs, six matching historical JSON outputs. The full preflight wrapper is still unrun because complete checkout is unavailable. No deployment authorization.

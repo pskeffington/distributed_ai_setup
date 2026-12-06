@@ -17,3 +17,5 @@ Design work is not runtime acceptance. Dependencies below refer to [build readin
 | IMP-11 Edition and deployment review | Applicable evidence gates | Independent reviewers and release authority | Separate editorial approval and explicit deployment approval |
 
 All items remain open; IMP-01 is the next executable pass. Resolve editorial findings in parallel where feasible. No formal release or live pilot without explicit authorization.
+
+IMP-01 status: PARTIAL, [regression evidence](../validation/imp-01-regression.md). Eleven programs passed with exact baseline source hashes. Complete clean-checkout/preflight and independent environment review before accepting G00.

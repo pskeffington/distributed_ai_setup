@@ -14,7 +14,7 @@
       "requires": [],
       "state": "PARTIAL",
       "evidence": "validation/evidence/worker-fixture.txt",
-      "blocker": "Independent clean-environment rerun and source/hash reconciliation outstanding"
+      "blocker": "IMP-01: 11/12 hash-verified fixture programs passed, six historical outputs matched. Fresh complete checkout, preflight CLI and independent clean-environment review outstanding"
     },
     {
       "id": "G01",

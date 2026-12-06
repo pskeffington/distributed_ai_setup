@@ -14,3 +14,5 @@
 | ED10 | Live deployment approval | NOT AUTHORIZED |
 
 [Scoped editorial audit](evidence/editorial-audit.json). The 13-stage [build readiness register](../planning/build-readiness.json) remains unaccepted. Draft completion does not imply publication readiness. Do not mark independent acceptance from this author-side audit. A formal guide edition may describe untested work only if reviewers explicitly approve the scope and labels. Live deployment has separate technical and authorization gates.
+
+IMP-01 follow-up: ED07 remains open. [Actual regression evidence](imp-01-regression.md) does not close the clean-environment or integrated acceptance gates.
