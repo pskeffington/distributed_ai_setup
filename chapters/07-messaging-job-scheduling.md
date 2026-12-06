@@ -35,3 +35,7 @@ The target invariant is at most one accepted terminal result per job, not exactl
 See the [visual build walkthrough](../walkthrough/README.md) and [job acceptance protocol](../validation/job-acceptance.md).
 
 DAI-03.03 extends the design in [Chapter 08](08-heterogeneous-workers.md) and changes the disposable SQL claim signature to accept generation; the smoke fixture checks stale-generation denial. The example is a fresh database schema, not an in-place migration. SQL execution remains unverified.
+
+---
+
+[Previous: 06](./06-kubernetes-k3s.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 08](./08-heterogeneous-workers.md)

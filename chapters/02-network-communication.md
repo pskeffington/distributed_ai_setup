@@ -31,3 +31,7 @@ Authorized disposable endpoints only: measure application RTT (do not assume RTT
 LIT-008: Cornell-hosted report copy section 3 p.5, visually inspected; proceedings pagination not assumed. LIT-009: publisher identity and original journal PDF pp.118,120 visually inspected. Correction status and independent mathematical review pending. No PDFs redistributed.
 
 [Claim-level crosswalk CW-009–012 and CW-022](../literature/crosswalk.md).
+
+---
+
+[Previous: 01](./01-foundations.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 03](./03-distributed-systems.md)

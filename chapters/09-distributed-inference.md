@@ -43,3 +43,7 @@ Use fixed model/tokenizer/decoding parameters and input corpus, stratify prompt 
 ## 9.5 Build sequence and validation
 
 Follow [serving preparation](../examples/inference/README.md) and [acceptance protocol](../validation/inference-acceptance.md). Select approved immutable runtime/model identities, verify licenses and hashes, test one bounded request in an isolated environment, record runtime and quality, then run a declared load sweep. Use private authenticated access and scoped artifacts. Compare Docker and native profiles independently. Do not expose unauthenticated model endpoints, use floating container tags, mount arbitrary directories or pass secrets on command lines. Hardware-specific device access, image privileges and Kubernetes resource admission are separate gates. The [visual walkthrough](../walkthrough/README.md) records future serving captures and upstream reference links.
+
+---
+
+[Previous: 08](./08-heterogeneous-workers.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 10](./10-parallelism.md)

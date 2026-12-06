@@ -59,3 +59,7 @@ Use authenticated coordinator and separate data-owner worker boundaries; distrib
 ## 11.7 Build and acceptance
 
 Run the dependency-free [numerical fixture](../examples/federated/README.md). Flower is a candidate implementation; its official tutorial explains strategy and evaluation callbacks (DOC-052), but no release is selected or installed. Review and pin the runtime, images, training code, model and partition manifest before running an isolated simulation. See [visual walkthrough](../walkthrough/README.md), [acceptance](../validation/federated-acceptance.md) and prior network/worker/cluster gates. No actual federation, runtime UI capture, secure aggregation or DP tests completed.
+
+---
+
+[Previous: 10](./10-parallelism.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 12](./12-mcp-agents.md)

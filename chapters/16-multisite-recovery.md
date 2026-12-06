@@ -45,3 +45,7 @@ Set workload-specific RPO and RTO before rehearsal (Chapter 13). Record disrupti
 ## 16.6 Executable finite scenario
 
 The dependency-free [fixture](../examples/recovery/recovery-fixture.mjs) checks 26 sequential transitions, including stale leases, disconnected workers, revoked assignments and a restored fence number under a new incarnation. Fencing, policy validation, recovery-cut verification and reconciliation are simulated inputs, not implemented services. No concurrent execution, network, consensus, database, actual failover or RPO/RTO measurement. [Observed results](../validation/evidence/recovery-fixture.json). [Figure 28](../diagrams/28.md) shows the recovery gate sequence.
+
+---
+
+[Previous: 15](./15-performance.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 17](./17-reference-implementations.md)

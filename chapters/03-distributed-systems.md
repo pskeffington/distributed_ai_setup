@@ -52,3 +52,7 @@ All tests below are specified, NOT RUN. Use disposable synthetic jobs, no real p
 See [Figure 07](../diagrams/07.md) and [Figure 16](../diagrams/16.md). No cross-site pilot until network egress, identity, authority recovery and independent security acceptance are complete. A compatible macOS or Linux host may serve as a pilot coordinator after architecture, memory, OS, storage, service persistence and recovery are verified; single-host coordination does not provide high availability. Chapter 07 must select and pin broker/database implementations and implement these tests before acceptance.
 
 [Claim-level crosswalk CW-013–017, CW-021 and CW-022](../literature/crosswalk.md). Eleven specified fault-injection cases (ORD-01 and JOB-01–10), none executed.
+
+---
+
+[Previous: 02](./02-network-communication.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 04](./04-network-infrastructure.md)

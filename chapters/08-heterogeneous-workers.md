@@ -47,3 +47,7 @@ Sequence: pull notification, validate, request claim, receive current generation
 Run the [offline fixture](../examples/worker/README.md) first on each intended OS/architecture. Next select and approve exact worker image or binary, runtime/model artifact, dependency hashes and least-privilege configuration. Native services should run as a dedicated unprivileged identity, using the OS service manager only after foreground acceptance. Linux containers require nonroot execution, bounded resources and reviewed device access. No Docker socket mount, broad host paths or privileged GPU workaround. Never assume native acceleration is available inside a Docker Desktop Linux VM.
 
 Proceed to service enrollment, authenticated broker/authority, synthetic job, stale generation and revocation tests, then one model correctness fixture and measured throughput comparison. Compare outputs using a predeclared tolerance appropriate to the model and backend, not a promise of identical floating-point results. [Figure 19](../diagrams/19.md), [worker acceptance](../validation/worker-acceptance.md) and the [visual walkthrough](../walkthrough/README.md) document these gates.
+
+---
+
+[Previous: 07](./07-messaging-job-scheduling.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 09](./09-distributed-inference.md)

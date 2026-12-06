@@ -43,3 +43,7 @@ From Chapter 1, a fixed-workload parallel configuration must save more compute t
 ## 15.6 Build progression
 
 Follow [benchmark runbook](../examples/benchmark/README.md): offline microbenchmark, then controlled approved path tests, authenticated synthetic service, one model replica, replicated and partitioned workloads, and recovery. Capture actual metrics and logs using [visual walkthrough](../walkthrough/README.md). Record runtime/image/model pins and authorization before execution. [Acceptance](../validation/performance-acceptance.md) distinguishes the verified fixture from network, Docker, Kubernetes and AI workload tests that remain unrun.
+
+---
+
+[Previous: 14](./14-zero-trust-access.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 16](./16-multisite-recovery.md)

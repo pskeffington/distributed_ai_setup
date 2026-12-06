@@ -45,3 +45,7 @@ For simple orthogonal groups with data degree D, tensor degree P and pipeline de
 Run the observed CPU fixture first, then the analytical model. The [parallelism preparation guide](../examples/parallelism/README.md) records versions, build order and proposed distributed validation. For actual Docker/K3s training require approved images, compatible accelerator drivers, device allocation, rank/rendezvous authentication, network policy and measured connectivity before starting. Do not expose rendezvous or collective ports to untrusted peers. Select the framework version before tensor/pipeline API usage. DOC-051 is alpha documentation, not an implementation pin.
 
 [Acceptance](../validation/parallelism-acceptance.md) separates executed DDP and mathematical checks from unrun multi-node, GPU, tensor and pipeline tests. [Visual walkthrough](../walkthrough/README.md) links original paper figures and capture gates; source figures are not deployment screenshots.
+
+---
+
+[Previous: 09](./09-distributed-inference.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 11](./11-federated-learning.md)

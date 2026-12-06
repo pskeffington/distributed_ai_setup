@@ -1,6 +1,6 @@
 # 14. Identity, authorization and zero trust
 
-Status: DESIGNED / offline policy predicate checked. DAI-05.03. [Access control management register](../security/README.md) is the canonical operational contract; [policy catalog](../security/access-policy.json) is the machine-readable synthetic reference. No live access changes or production security claim.
+Status: DESIGNED / offline policy predicate checked. DAI-05.03. [Access control management register](../security/README.md) is the canonical operational contract; [policy catalog](../security/access-policy.json) is the machine-readable synthetic reference. No live access changes or production security claim. See the [access-control source crosswalk](../literature/access-control-crosswalk.md).
 
 ## 14.1 Central governance, distributed enforcement
 
@@ -53,3 +53,7 @@ Kubernetes RBAC is additive; avoid wildcard grants and review escalation via wor
 Follow [access management runbook](../security/README.md) for request, approval, provisioning, review, revocation and emergency recovery. Maintain the restricted real grant register outside the public guide; templates contain no personal information. Log decision ID, principal ID, tenant, action, object reference, grant/policy version, outcome, reason and correlation ID without secrets or raw data. Protect audit and backups independently. During policy or audit failure stop protected admissions; define bounded handling for in-flight work and safe read exceptions only after explicit review.
 
 The [offline fixture](../examples/access-control/README.md) evaluates 27 finite cases using prevalidated synthetic attributes; it does not authenticate credentials, enforce actual network or cluster policies, issue grants, consume approvals, write audit records or query real objects. The [acceptance protocol](../validation/access-control-acceptance.md) gates any implementation. Prior network, worker, MCP and storage gates remain mandatory.
+
+---
+
+[Previous: 13](./13-distributed-storage.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 15](./15-performance.md)

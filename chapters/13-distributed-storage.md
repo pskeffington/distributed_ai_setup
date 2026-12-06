@@ -61,3 +61,7 @@ RPO is the tolerated data-loss interval; measure achieved recoverable cut relati
 Run the [filesystem integrity fixture](../examples/storage/README.md) before storage integration. Seven actual Python tests verify a known digest, exclusive file creation, manifest mismatch, same-length corruption, missing/extra files, static symlink and invalid-key denial, and restoration to a new directory. The fixture assumes private, trusted, quiescent directories and small synthetic bytes. It does not implement a secure multi-user service, streaming, crash-atomic writes, fsync durability, protection from races, authentication or a real backup system.
 
 See the [storage acceptance protocol](../validation/storage-acceptance.md) and [visual walkthrough](../walkthrough/README.md). Actual backend, database PITR, CSI, network, access policy and failure-domain tests remain open.
+
+---
+
+[Previous: 12](./12-mcp-agents.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 14](./14-zero-trust-access.md)

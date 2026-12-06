@@ -1,0 +1,45 @@
+{
+  "pass": "ED-PASS-02",
+  "baseline": "04dcef64241a4750aebf0925243919a9fa8e05b4fc2c066590492f582eef3ef7",
+  "date": "2026-12-06",
+  "scope": "Static author-side chapter and literature audit",
+  "baseline_checks": {
+    "chapters": 18,
+    "literature_files": 16,
+    "chapter_relative_links": 103,
+    "literature_relative_links": 26,
+    "broken_relative_file_targets": 0,
+    "distinct_source_ids": 122,
+    "source_id_counts": {
+      "LIT": 23,
+      "DOC": 83,
+      "STD": 14,
+      "VIS": 2
+    },
+    "repeated_ids": 11,
+    "unregistered_literal_chapter_source_ids": 0,
+    "chapter_external_markdown_links": 1,
+    "literature_external_markdown_links": 32,
+    "chapter_figure_links": 26,
+    "doubled_latex_escapes": [
+      "frac",
+      "ge",
+      "in"
+    ]
+  },
+  "changes": [
+    "Numbered and reordered Chapter 1 sections; corrected doubled LaTeX escapes and serial-fraction notation.",
+    "Added sequential chapter navigation and two missing specialist crosswalk links.",
+    "Added a literature navigation index without changing source records."
+  ],
+  "post_edit_chapter_relative_links": 175,
+  "post_edit_broken_chapter_file_targets": 0,
+  "open": [
+    "Anchor and external URL checks",
+    "Primary-source identity, correction and equation locator review",
+    "Rendered typography and graphical accessibility",
+    "Independent editorial review",
+    "Clean checkout and integrated runtime validation"
+  ],
+  "gate_effect": "No additional release or deployment gate accepted."
+}

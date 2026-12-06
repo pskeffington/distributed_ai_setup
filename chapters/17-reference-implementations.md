@@ -1,6 +1,6 @@
 # 17. Consolidated reference implementations
 
-Status: DESIGNED / static preflight tested, DAI-06.02. This is the unified build sequence for the guide, not an integrated production application. The [reference build runbook](../examples/reference/README.md), [readiness register](../planning/build-readiness.json), [dependency register](../planning/dependency-register.md) and [integration acceptance](../validation/reference-acceptance.md) are the entry points. The [access management register](../security/README.md) remains mandatory.
+Status: DESIGNED / static preflight tested, DAI-06.02. This is the unified build sequence for the guide, not an integrated production application. The [reference build runbook](../examples/reference/README.md), [readiness register](../planning/build-readiness.json), [dependency register](../planning/dependency-register.md) and [integration acceptance](../validation/reference-acceptance.md) are the entry points. See the [reference-build source crosswalk](../literature/reference-build-crosswalk.md). The [access management register](../security/README.md) remains mandatory.
 
 ## 17.1 Select a reference profile
 
@@ -37,3 +37,7 @@ The earlier SQL schema and worker contract do not implement the recovery incarna
 ## 17.5 Visual setup and acceptance
 
 Follow the [walkthrough](../walkthrough/README.md) for upstream visual references and actual capture requirements. Docker Compose config --quiet validates resolved configuration but not runtime security (DOC-081). Kubernetes auth can-i checks API authorization but not admission, application or network policy (DOC-082). The build register separates each gate; [Figure 29](../diagrams/29.md) summarizes the dependency order. No Docker/K3s deployment or screenshots executed in this pass.
+
+---
+
+[Previous: 16](./16-multisite-recovery.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 18](./18-operations-maintenance.md)

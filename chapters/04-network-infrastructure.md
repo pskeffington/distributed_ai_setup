@@ -58,3 +58,7 @@ Specify policy separately for IPv4 and IPv6, including approved overlay underlay
 5. Rollback: stop job admission, detach pilot endpoints, revoke temporary access, restore the reviewed prior configuration using independent management, and retest unaffected traffic. Preserve state and logs. Do not restore a known unsafe egress policy while protected workloads remain connected.
 
 Acceptance cases are defined in [network acceptance](../validation/network-acceptance.md). No equipment configuration or laboratory test is represented as executed.
+
+---
+
+[Previous: 03](./03-distributed-systems.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 05](./05-private-overlays.md)

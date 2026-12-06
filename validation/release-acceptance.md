@@ -18,3 +18,5 @@
 IMP-01 follow-up: ED07 remains open. [Actual regression evidence](imp-01-regression.md) does not close the clean-environment or integrated acceptance gates.
 
 IMP-01b: [preflight follow-up](imp-01b-preflight.md) does not close ED07. No clean checkout, dependency approval, independent review or deployment authorization.
+
+ED-PASS-02: [chapter and literature navigation audit](evidence/editorial-pass-02.json) extends the static relative-file and identifier checks to all 18 chapters and 16 baseline literature files. Chapter 1 notation and navigation were corrected. ED04–ED06 remain open; no external-source or rendering acceptance is claimed.

@@ -21,7 +21,7 @@ A literature-backed engineering guide to designing, building and validating hete
 | [Deployment schema atlas](diagrams/README.md) | Physical and logical architectures, trust boundaries, job flows, AI parallelism and acceptance diagrams |
 | [Illustrated build walkthrough](walkthrough/README.md) | Docker and Kubernetes procedures, upstream screenshot references and project capture register |
 | [Staged reference build](examples/reference/README.md) | Entry point for offline fixtures, Compose, K3s and integration prerequisites |
-| [Literature matrix](literature/matrix.md) | Scientific publications, standards and technical documentation |
+| [Literature and evidence index](literature/README.md) | Chapter-specific source crosswalks, historical matrix and evidence boundaries |
 | [Chapter and evidence register](planning/chapter-register.md) | Chapter-level sources, figures, specialist crosswalks and acceptance protocols |
 | [Foundational claim-to-source crosswalk](literature/crosswalk.md) | Source inspection depth, equation and claim provenance, validation gaps |
 | [Operations and maintenance](operations/README.md) | Operational controls, recovery and maintenance procedures |

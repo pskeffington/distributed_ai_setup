@@ -54,3 +54,7 @@ Record direct, peer-relay or DERP relay status, successful authenticated applica
 Test WAN interruption, coordination-service interruption, credential revocation, relay fallback, DNS unavailability and VPN loss separately. Existing direct connections and new enrollment may have different behavior during control service failure; record actual results. A worker losing the job authority may stage authorized results but must not commit a stale attempt (Chapter 3). Stop accepting new jobs if authorization cannot be verified. Maintain an independent administrative path and documented backup/restore plan for any self-hosted control service. Rollback removes only the pilot route/policy/enrollment, preserves prior verified restrictions, and retests reachability and denied flows.
 
 See [network acceptance](../validation/network-acceptance.md). No overlay has been installed or benchmarked.
+
+---
+
+[Previous: 04](./04-network-infrastructure.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 06](./06-kubernetes-k3s.md)

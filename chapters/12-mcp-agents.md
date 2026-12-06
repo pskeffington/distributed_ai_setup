@@ -41,3 +41,7 @@ The fixture permits only arithmetic_fixture submissions and 32-hex synthetic job
 Run the [offline tool policy fixture](../examples/mcp/README.md) before selecting a reviewed SDK. Use modern revision documentation and version-specific SDK examples. Establish a restricted stdio demonstration or an isolated authenticated HTTP profile with explicit scope and route policy. No network service or MCP SDK is supplied in this pass. Use the official Inspector for visual tool discovery, inputs, responses and errors only after selecting an approved package version, verifying its dependencies and constraining access. Its [upstream screenshot](https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector) is a visual reference, not an actual project capture.
 
 See [MCP acceptance](../validation/mcp-acceptance.md) and [visual walkthrough](../walkthrough/README.md). The 18 executed JavaScript checks validate only the guide's finite policy predicate. No OAuth, protocol interoperability, actual tool effect, durable database, Docker/K3s or model inference was exercised.
+
+---
+
+[Previous: 11](./11-federated-learning.md) · [Contents](../README.md) · [Source index](../literature/README.md) · [Next: 13](./13-distributed-storage.md)

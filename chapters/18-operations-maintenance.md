@@ -33,3 +33,7 @@ At this revision all thirteen deployment stage gates remain unaccepted and five 
 ## 18.6 Next engineering work
 
 Close the [implementation backlog](../planning/implementation-backlog.md) in dependency order. First reproduce the offline fixtures in a clean approved environment, reconcile exact hashes and toolchains, then resolve dependency and isolated network gates. Implement the authenticated job/approval authority and recovery incarnation before integrating MCP, artifacts and models. Independently verify real service boundaries before any multi-site pilot.
+
+---
+
+[Previous: 17](./17-reference-implementations.md) · [Contents](../README.md) · [Source index](../literature/README.md)
