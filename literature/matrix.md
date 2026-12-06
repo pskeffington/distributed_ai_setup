@@ -83,3 +83,7 @@ See [orchestration crosswalk](orchestration-crosswalk.md): LIT-014 (Borg abstrac
 ## DAI-05.02 storage sources
 
 [Storage crosswalk](storage-crosswalk.md) adds STD-006–007 and DOC-062–069, ten official standards/implementation records. No new research papers; no actual backend performance or PITR claim.
+
+## DAI-05.03 access control
+
+[Access control crosswalk](access-control-crosswalk.md) retains LIT-005 at abstract level and adds STD-008,DOC-070–074. Guide-derived role and grant policy is separately identified.

@@ -72,3 +72,7 @@ The [official MCP Inspector page](https://modelcontextprotocol.io/docs/2026-07-2
 ## J. Storage, volumes and recovery
 
 Follow the [storage preparation guide](../examples/storage/README.md). Use [Docker Desktop Volumes view documentation](https://docs.docker.com/desktop/use-desktop/volumes/) for the upstream UI reference and [Kubernetes volume snapshot documentation](https://kubernetes.io/docs/concepts/storage/volume-snapshots/) for CSI setup. CAP-27: actual approved volume/StorageClass/PVC inspection; CAP-28: storage gateway digest and authorization checks; CAP-29: isolated restored database and artifact verification, with recovery cut and duration. All pending. [Actual filesystem test transcript](../validation/evidence/storage-fixture.txt) records seven passing tests, not screenshots. Never capture credentials, presigned URLs or confidential lineage.
+
+## K. Access management
+
+Use the [canonical management register](../security/README.md) and [access acceptance protocol](../validation/access-control-acceptance.md). CAP-30: actual identity and approved grant screen (redacted); CAP-31: effective Kubernetes RBAC and service-level allow/deny; CAP-32: revoked active identity and audited recovery. All pending. Do not capture real identities, credentials or private network details. [Offline predicate evidence](../validation/evidence/access-policy.json) is not an IAM screen.

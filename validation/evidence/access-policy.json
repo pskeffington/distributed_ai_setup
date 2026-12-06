@@ -1,0 +1,168 @@
+{
+  "environment": "JavaScript evaluation; Node CLI not executed",
+  "passed": 27,
+  "results": [
+    {
+      "name": "own job read",
+      "expected": true,
+      "allow": true,
+      "reason": "scoped_intent"
+    },
+    {
+      "name": "other owner",
+      "expected": false,
+      "allow": false,
+      "reason": "owner"
+    },
+    {
+      "name": "cross tenant",
+      "expected": false,
+      "allow": false,
+      "reason": "tenant"
+    },
+    {
+      "name": "unknown role",
+      "expected": false,
+      "allow": false,
+      "reason": "role"
+    },
+    {
+      "name": "unverified",
+      "expected": false,
+      "allow": false,
+      "reason": "identity_or_grant"
+    },
+    {
+      "name": "revoked",
+      "expected": false,
+      "allow": false,
+      "reason": "identity_or_grant"
+    },
+    {
+      "name": "revoked grant",
+      "expected": false,
+      "allow": false,
+      "reason": "identity_or_grant"
+    },
+    {
+      "name": "expired",
+      "expected": false,
+      "allow": false,
+      "reason": "identity_or_grant"
+    },
+    {
+      "name": "old policy",
+      "expected": false,
+      "allow": false,
+      "reason": "identity_or_grant"
+    },
+    {
+      "name": "policy outage",
+      "expected": false,
+      "allow": false,
+      "reason": "enforcement_unavailable"
+    },
+    {
+      "name": "audit outage",
+      "expected": false,
+      "allow": false,
+      "reason": "enforcement_unavailable"
+    },
+    {
+      "name": "network denied",
+      "expected": false,
+      "allow": false,
+      "reason": "enforcement_unavailable"
+    },
+    {
+      "name": "submit without approval",
+      "expected": false,
+      "allow": false,
+      "reason": "approval"
+    },
+    {
+      "name": "submit approved",
+      "expected": true,
+      "allow": true,
+      "reason": "scoped_intent"
+    },
+    {
+      "name": "worker commit",
+      "expected": true,
+      "allow": true,
+      "reason": "scoped_intent"
+    },
+    {
+      "name": "worker stale fence",
+      "expected": false,
+      "allow": false,
+      "reason": "lease"
+    },
+    {
+      "name": "worker expired lease",
+      "expected": false,
+      "allow": false,
+      "reason": "lease"
+    },
+    {
+      "name": "worker wrong assignment",
+      "expected": false,
+      "allow": false,
+      "reason": "assignment"
+    },
+    {
+      "name": "worker revoked assignment",
+      "expected": false,
+      "allow": false,
+      "reason": "assignment"
+    },
+    {
+      "name": "worker direct storage",
+      "expected": false,
+      "allow": false,
+      "reason": "action"
+    },
+    {
+      "name": "worker grant escalation",
+      "expected": false,
+      "allow": false,
+      "reason": "action"
+    },
+    {
+      "name": "agent platform access",
+      "expected": false,
+      "allow": false,
+      "reason": "action"
+    },
+    {
+      "name": "admin strong auth missing",
+      "expected": false,
+      "allow": false,
+      "reason": "strong_auth"
+    },
+    {
+      "name": "independent approval",
+      "expected": true,
+      "allow": true,
+      "reason": "scoped_intent"
+    },
+    {
+      "name": "self approval",
+      "expected": false,
+      "allow": false,
+      "reason": "separation"
+    },
+    {
+      "name": "self grant",
+      "expected": false,
+      "allow": false,
+      "reason": "separation"
+    },
+    {
+      "name": "kind mismatch",
+      "expected": false,
+      "allow": false,
+      "reason": "action"
+    }
+  ]
+}

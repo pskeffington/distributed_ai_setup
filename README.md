@@ -18,8 +18,8 @@ A literature-backed engineering guide to designing and deploying heterogeneous d
 | 10 | [Data, tensor and pipeline parallelism](chapters/10-parallelism.md) |
 | 11 | [Federated learning](chapters/11-federated-learning.md) |
 | 12 | [AI agents and MCP](chapters/12-mcp-agents.md) |
-| 13 | Storage, provenance and data locality |
-| 14 | Identity, authorization and zero trust |
+| 13 | [Storage, provenance and data locality](chapters/13-distributed-storage.md) |
+| 14 | [Identity, authorization and zero trust](chapters/14-zero-trust-access.md) |
 | 15 | Performance and communication optimization |
 | 16 | Multi-site deployment and recovery |
 | 17 | Reproducible reference implementations |
@@ -29,7 +29,7 @@ Start with [literature matrix](literature/matrix.md), [research roadmap](ROADMAP
 
 ## Graphical deployment schemas
 
-[Deployment schema atlas](diagrams/README.md) — 21 editable Mermaid diagrams, two analytical SVG figures and one additional analytical schedule spanning physical deployment, networking, orchestration, job lifecycle, AI parallelism and acceptance. All are synthetic planned architecture.
+[Deployment schema atlas](diagrams/README.md) — 22 editable Mermaid diagrams, two analytical SVG figures and one additional analytical schedule spanning physical deployment, networking, orchestration, job lifecycle, AI parallelism and acceptance. All are synthetic planned architecture.
 
 [Chapter-to-literature register](planning/chapter-register.md) — research gaps, figure mapping, pass ownership and acceptance criteria for all 18 chapters.
 
@@ -56,3 +56,7 @@ Start with [literature matrix](literature/matrix.md), [research roadmap](ROADMAP
 [MCP crosswalk](literature/mcp-crosswalk.md) | [Tool policy fixture and Inspector setup](examples/mcp/README.md) | [MCP acceptance](validation/mcp-acceptance.md).
 
 [Storage crosswalk](literature/storage-crosswalk.md) | [Integrity and recovery fixture](examples/storage/README.md) | [Storage acceptance](validation/storage-acceptance.md).
+
+## Access control management
+
+[Canonical access management register](security/README.md) | [Role and permission catalog](security/access-policy.json) | [Grant register template](security/grant-register-template.csv) | [Acceptance protocol](validation/access-control-acceptance.md).

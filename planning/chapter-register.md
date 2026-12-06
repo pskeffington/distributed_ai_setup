@@ -17,7 +17,7 @@ IDs below abbreviate LIT-xxx. Existing and newly queued sources are not automati
 | 11 | Federated learning | 002 (PDF pp.3,5),020–022; STD-005,DOC-052 | 09,22 | DAI-04 | Aggregation method, threat boundaries and controlled data partitions |
 | 12 | Agents and MCP | 005; DOC-053–061; protocol pinned, SDK pending | 06,11,23 | DAI-05 | Protocol negotiation, identity and bounded tool calls |
 | 13 | Storage and provenance | 010; STD-006–007, DOC-062–069; backend pins pending | 10,24 | DAI-05 | Hash verification, scoped artifact API and restore |
-| 14 | Zero trust | 005; relevant current standards pending | 02,04,11 | DAI-05 | Independent access-control and egress review |
+| 14 | Zero trust and access management | 005; STD-008,DOC-070–074 | 02,04,11,25 | DAI-05 | Independent access-control and egress review |
 | 15 | Performance | 006,007,008,009,011 | 14; measured figures pending | DAI-06 | Repeatable benchmark harness, uncertainty and baseline |
 | 16 | Multi-site recovery | 004,005,010,012; partition literature pending | 03,07,12 | DAI-07 | Disposable site partition and revocation tests |
 | 17 | Reference implementations | All applicable verified sources and pinned docs | 01,05,06,12 | DAI-06 | Reproduce from clean environment; no live apply |
@@ -46,3 +46,5 @@ For every chapter: verify publication identity and source type, exact claim loca
 [MCP crosswalk](../literature/mcp-crosswalk.md) and [MCP acceptance](../validation/mcp-acceptance.md) define DAI-05.01.
 
 [Storage crosswalk](../literature/storage-crosswalk.md) and [storage acceptance](../validation/storage-acceptance.md) define DAI-05.02.
+
+[Access management register](../security/README.md), [access control crosswalk](../literature/access-control-crosswalk.md) and [acceptance protocol](../validation/access-control-acceptance.md) define DAI-05.03.

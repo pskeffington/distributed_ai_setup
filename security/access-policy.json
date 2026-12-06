@@ -1,0 +1,116 @@
+{
+  "version": "1.0.0",
+  "status": "DESIGNED",
+  "default": "deny",
+  "roles": {
+    "requester": {
+      "kind": "human",
+      "actions": [
+        "job.read",
+        "job.submit",
+        "job.cancel"
+      ],
+      "scope": "own"
+    },
+    "tenant_reviewer": {
+      "kind": "human",
+      "actions": [
+        "job.read",
+        "artifact.read",
+        "approval.review"
+      ],
+      "scope": "tenant"
+    },
+    "access_admin": {
+      "kind": "human",
+      "actions": [
+        "grant.propose",
+        "grant.revoke"
+      ],
+      "scope": "tenant"
+    },
+    "security_reviewer": {
+      "kind": "human",
+      "actions": [
+        "grant.approve",
+        "audit.read"
+      ],
+      "scope": "tenant"
+    },
+    "platform_operator": {
+      "kind": "human",
+      "actions": [
+        "platform.inspect",
+        "platform.change"
+      ],
+      "scope": "platform"
+    },
+    "auditor": {
+      "kind": "human",
+      "actions": [
+        "audit.read"
+      ],
+      "scope": "tenant"
+    },
+    "agent": {
+      "kind": "workload",
+      "actions": [
+        "job.read",
+        "job.submit"
+      ],
+      "scope": "own"
+    },
+    "worker": {
+      "kind": "workload",
+      "actions": [
+        "job.claim",
+        "job.renew",
+        "artifact.fetch",
+        "artifact.stage",
+        "job.commit"
+      ],
+      "scope": "assignment"
+    },
+    "publisher": {
+      "kind": "workload",
+      "actions": [
+        "dispatch.publish"
+      ],
+      "scope": "assignment"
+    },
+    "dispatcher": {
+      "kind": "workload",
+      "actions": [
+        "ledger.transition"
+      ],
+      "scope": "assignment"
+    },
+    "artifact_service": {
+      "kind": "workload",
+      "actions": [
+        "object.create",
+        "object.read"
+      ],
+      "scope": "assignment"
+    },
+    "backup_service": {
+      "kind": "workload",
+      "actions": [
+        "backup.write"
+      ],
+      "scope": "assignment"
+    }
+  },
+  "approval_required": [
+    "job.submit",
+    "platform.change",
+    "grant.approve",
+    "approval.review"
+  ],
+  "privileged_roles": [
+    "access_admin",
+    "security_reviewer",
+    "platform_operator"
+  ],
+  "notes": "Synthetic policy contract. No real identities, bindings or credentials. One effective role per grant; no implicit role inheritance. Explicit separate identities for conflicting roles."
+}
