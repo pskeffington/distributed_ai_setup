@@ -54,3 +54,5 @@ See the [visual capture register](../walkthrough/README.md). Schematics are not 
 
 | 27 | [Multi-site reference topology](27.md) | 16,17 |
 | 28 | [Recovery admission gates](28.md) | 16,18 |
+
+| 29 | [Reference implementation gates](29.md) | 17,18 |

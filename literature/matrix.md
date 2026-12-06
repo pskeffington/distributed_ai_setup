@@ -95,3 +95,7 @@ See [orchestration crosswalk](orchestration-crosswalk.md): LIT-014 (Borg abstrac
 ## DAI-07.01 recovery sources
 
 [Recovery crosswalk](recovery-crosswalk.md): LIT-023, STD-011 and DOC-078–080. Publisher access and correction audit limits documented.
+
+## DAI-06.02 reference build sources
+
+[Reference integration crosswalk](reference-build-crosswalk.md) adds DOC-081–082 and rechecks DOC-016. No new scientific papers or runtime conformance claims.

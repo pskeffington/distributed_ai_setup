@@ -84,3 +84,7 @@ Use the [canonical management register](../security/README.md) and [access accep
 ## M. Multi-site recovery
 
 [Recovery preparation](../examples/recovery/README.md). CAP-36: actual approved site-path interruption and denied remote operations; CAP-37: verified isolated restore, current identity policy and fencing evidence; CAP-38: reviewed reopening, recovery timing and restored resources. All pending. [K3s backup reference](https://docs.k3s.io/datastore/backup-restore) and [etcd disaster recovery](https://etcd.io/docs/v3.6/op-guide/recovery/) are version-sensitive procedural references, not project captures. No personal infrastructure records.
+
+## N. Consolidated reference build
+
+Start with [staged reference runbook](../examples/reference/README.md), [dependency register](../planning/dependency-register.md) and [build readiness](../planning/build-readiness.json). CAP-39: actual Compose configuration/service/SQL screens; CAP-40: actual K3s readiness/policy/job screens; CAP-41: integrated authenticated job/result/audit; CAP-42: isolated recovery and stale-attempt denial. All pending. Use the existing publisher-hosted visual references in sections A–M; no fabricated screenshots. The static [preflight evidence](../validation/evidence/reference-preflight.json) is not a deployed system capture.

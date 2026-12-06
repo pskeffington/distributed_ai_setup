@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "profile": "synthetic reference build",
+  "snapshot_parent": "d8a36d85abe06f1984022d59c5cd9b49896d251f459dc9ca191a4d97488b32cd",
+  "gate_states": [
+    "PARTIAL",
+    "NOT_RUN",
+    "ACCEPTED"
+  ],
+  "gates": [
+    {
+      "id": "G00",
+      "name": "offline fixtures and source reconciliation",
+      "requires": [],
+      "state": "PARTIAL",
+      "evidence": "validation/evidence/worker-fixture.txt",
+      "blocker": "Independent clean-environment rerun and source/hash reconciliation outstanding"
+    },
+    {
+      "id": "G01",
+      "name": "disposable network and egress",
+      "requires": [
+        "G00"
+      ],
+      "state": "NOT_RUN",
+      "evidence": "validation/network-acceptance.md",
+      "blocker": "Authorized test network and real dual-stack controls not validated"
+    },
+    {
+      "id": "G02",
+      "name": "immutable dependencies and provenance",
+      "requires": [
+        "G00"
+      ],
+      "state": "PARTIAL",
+      "evidence": "examples/k3s/versions.lock.json",
+      "blocker": "Actual downloads, OCI digests, OS and complete dependency/license/advisory locks missing"
+    },
+    {
+      "id": "G03",
+      "name": "isolated Compose database and broker smoke",
+      "requires": [
+        "G01",
+        "G02"
+      ],
+      "state": "NOT_RUN",
+      "evidence": "validation/job-acceptance.md",
+      "blocker": "Engine/Compose pins, approved image digests and SQL execution pending"
+    },
+    {
+      "id": "G04",
+      "name": "isolated K3s workload smoke",
+      "requires": [
+        "G01",
+        "G02"
+      ],
+      "state": "NOT_RUN",
+      "evidence": "validation/cluster-acceptance.md",
+      "blocker": "Verified binary/archive, compatible Linux VM, workload digest and actual policy tests pending"
+    },
+    {
+      "id": "G05",
+      "name": "identity and access enforcement",
+      "requires": [
+        "G01",
+        "G02"
+      ],
+      "state": "PARTIAL",
+      "evidence": "validation/access-control-acceptance.md",
+      "blocker": "Issuer, grant authority, real RBAC, revocation and audit controls not implemented"
+    },
+    {
+      "id": "G06",
+      "name": "durable job and authenticated worker integration",
+      "requires": [
+        "G03",
+        "G05"
+      ],
+      "state": "NOT_RUN",
+      "evidence": "validation/worker-acceptance.md",
+      "blocker": "Publisher leases, reconciliation, authenticated API, concurrent admission and epoch-aware transitions not implemented"
+    },
+    {
+      "id": "G07",
+      "name": "artifact service and backup recovery",
+      "requires": [
+        "G05",
+        "G06"
+      ],
+      "state": "PARTIAL",
+      "evidence": "validation/storage-acceptance.md",
+      "blocker": "Scoped backend, durability, real DB/artifact restore and recovery epoch unverified"
+    },
+    {
+      "id": "G08",
+      "name": "MCP tool gateway",
+      "requires": [
+        "G05",
+        "G06",
+        "G07"
+      ],
+      "state": "PARTIAL",
+      "evidence": "validation/mcp-acceptance.md",
+      "blocker": "SDK/OAuth, atomic approval consumption, object authorization and transport interoperability absent"
+    },
+    {
+      "id": "G09",
+      "name": "model runtime and correctness",
+      "requires": [
+        "G02",
+        "G06",
+        "G07"
+      ],
+      "state": "NOT_RUN",
+      "evidence": "validation/inference-acceptance.md",
+      "blocker": "Runtime/model digests, quality and target accelerator tests pending"
+    },
+    {
+      "id": "G10",
+      "name": "integrated container and cluster profile",
+      "requires": [
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09"
+      ],
+      "state": "NOT_RUN",
+      "evidence": "validation/cluster-acceptance.md",
+      "blocker": "Integrated manifests, RBAC, storage, device allocation and end-to-end job test absent"
+    },
+    {
+      "id": "G11",
+      "name": "performance and failure recovery",
+      "requires": [
+        "G10"
+      ],
+      "state": "PARTIAL",
+      "evidence": "validation/recovery-acceptance.md",
+      "blocker": "Measured network/model performance, real former-writer fencing, RPO/RTO and failback absent"
+    },
+    {
+      "id": "G12",
+      "name": "independent acceptance and deployment approval",
+      "requires": [
+        "G11"
+      ],
+      "state": "NOT_RUN",
+      "evidence": "ROADMAP.md",
+      "blocker": "Independent review, target environment and explicit deployment authorization outstanding"
+    }
+  ],
+  "warning": "Informational design register; never an execution authorization. No gate is accepted at this revision."
+}
