@@ -45,3 +45,5 @@ See the [visual capture register](../walkthrough/README.md). Schematics are not 
 | 22 | [Synthetic federated objective trajectories](22.md) | 11,15 |
 
 | 23 | [MCP trust and execution boundaries](23.md) | 12,14,17 |
+
+| 24 | [Artifact lifecycle and recovery boundary](24.md) | 13,14,16,17 |

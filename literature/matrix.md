@@ -79,3 +79,7 @@ See [orchestration crosswalk](orchestration-crosswalk.md): LIT-014 (Borg abstrac
 ## DAI-05.01 MCP sources
 
 [MCP evidence crosswalk](mcp-crosswalk.md) adds DOC-053–061, nine official protocol and tooling references. Modern revision 2026-07-28 is the design target, not a tested SDK pin. No new scientific papers.
+
+## DAI-05.02 storage sources
+
+[Storage crosswalk](storage-crosswalk.md) adds STD-006–007 and DOC-062–069, ten official standards/implementation records. No new research papers; no actual backend performance or PITR claim.

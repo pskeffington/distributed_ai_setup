@@ -29,7 +29,7 @@ Start with [literature matrix](literature/matrix.md), [research roadmap](ROADMAP
 
 ## Graphical deployment schemas
 
-[Deployment schema atlas](diagrams/README.md) — 20 editable Mermaid diagrams, two analytical SVG figures and one additional analytical schedule spanning physical deployment, networking, orchestration, job lifecycle, AI parallelism and acceptance. All are synthetic planned architecture.
+[Deployment schema atlas](diagrams/README.md) — 21 editable Mermaid diagrams, two analytical SVG figures and one additional analytical schedule spanning physical deployment, networking, orchestration, job lifecycle, AI parallelism and acceptance. All are synthetic planned architecture.
 
 [Chapter-to-literature register](planning/chapter-register.md) — research gaps, figure mapping, pass ownership and acceptance criteria for all 18 chapters.
 
@@ -54,3 +54,5 @@ Start with [literature matrix](literature/matrix.md), [research roadmap](ROADMAP
 [Federated crosswalk](literature/federated-crosswalk.md) | [Numerical fixture](examples/federated/README.md) | [Federated acceptance](validation/federated-acceptance.md).
 
 [MCP crosswalk](literature/mcp-crosswalk.md) | [Tool policy fixture and Inspector setup](examples/mcp/README.md) | [MCP acceptance](validation/mcp-acceptance.md).
+
+[Storage crosswalk](literature/storage-crosswalk.md) | [Integrity and recovery fixture](examples/storage/README.md) | [Storage acceptance](validation/storage-acceptance.md).

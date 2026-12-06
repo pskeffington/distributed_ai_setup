@@ -1,0 +1,20 @@
+DAI-05.02 | Actual filesystem fixture
+Python 3.13.5
+Command: python3 storage_fixture.py (fixture directory)
+Source SHA-256: 8e8c8035e39c2ecb1d3750f5ca9b9db54c68430b46671d631dab3a333b85a9c1
+Source size: 4677 bytes
+
+test_corrupt_backup (__main__.StorageTests.test_corrupt_backup) ... ok
+test_invalid_key_and_symlink (__main__.StorageTests.test_invalid_key_and_symlink) ... ok
+test_known_sha256 (__main__.StorageTests.test_known_sha256) ... ok
+test_manifest_tampering (__main__.StorageTests.test_manifest_tampering) ... ok
+test_missing_and_extra (__main__.StorageTests.test_missing_and_extra) ... ok
+test_no_overwrite (__main__.StorageTests.test_no_overwrite) ... ok
+test_restore_after_source_corruption (__main__.StorageTests.test_restore_after_source_corruption) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.008s
+
+OK
+Exit: 0
+Scope: temporary filesystem, single process, synthetic bytes. No distributed storage or service deployment.
