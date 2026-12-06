@@ -76,3 +76,7 @@ Follow the [storage preparation guide](../examples/storage/README.md). Use [Dock
 ## K. Access management
 
 Use the [canonical management register](../security/README.md) and [access acceptance protocol](../validation/access-control-acceptance.md). CAP-30: actual identity and approved grant screen (redacted); CAP-31: effective Kubernetes RBAC and service-level allow/deny; CAP-32: revoked active identity and audited recovery. All pending. Do not capture real identities, credentials or private network details. [Offline predicate evidence](../validation/evidence/access-policy.json) is not an IAM screen.
+
+## L. Performance measurement
+
+[Benchmark harness](../examples/benchmark/README.md) records actual same-host raw timings. CAP-33: authorized network path test output and route profile; CAP-34: approved Docker/K3s resource view and authenticated job trace; CAP-35: fixed-quality model and multi-worker benchmark with raw results. All screenshot captures pending. [Figure 26](../diagrams/26.md) is measured IPC data plus a planned sequence, not a deployed dashboard. No sensitive addresses, credentials or real data in published evidence.

@@ -49,3 +49,5 @@ See the [visual capture register](../walkthrough/README.md). Schematics are not 
 | 24 | [Artifact lifecycle and recovery boundary](24.md) | 13,14,16,17 |
 
 | 25 | [Access governance and enforcement](25.md) | 12,14,18 |
+
+| 26 | [Observed IPC baseline and benchmark stages](26.md) | 15,17 |

@@ -8,7 +8,7 @@
 | DAI-03 | Cluster and scheduling chapters | Pinned dependencies and reproducible synthetic examples | IN PROGRESS |
 | DAI-04 | Inference, parallelism and federated learning | Primary-source methods and benchmark boundaries | IN PROGRESS |
 | DAI-05 | Storage, MCP, identity and security | Claim-to-source ledger, independent review | IN PROGRESS |
-| DAI-06 | Benchmark harness and reference implementations | Repeated comparable tests; observed logs and hashes | NOT STARTED |
+| DAI-06 | Benchmark harness and reference implementations | Repeated comparable tests; observed logs and hashes | IN PROGRESS |
 | DAI-07 | Cross-site and recovery guide | Disposable lab tests, explicit authorization before live deployment | DEFERRED |
 | DAI-08 | Editorial and citation audit | No unsupported claims, checked links, release approval | NOT STARTED |
 
@@ -70,3 +70,5 @@ DAI-05.01 REVIEW: Chapter 12, nine official source records, seven claim mappings
 DAI-05.02 REVIEW: Chapter 13, ten official standards/implementation sources, seven mapped claims, Figures 10/24, scoped immutable artifact and provenance design, fourteen acceptance cases. Seven actual Python 3.13.5 filesystem tests passed; seven integration cases remain unrun. Source SHA-256 and transcript recorded. Docker/CSI, object backend, database PITR, authenticated artifact API, independent restore and screenshots pending. Next DAI-05.03: Chapter 14 zero trust, identity lifecycle, least privilege, egress policy, threat model and bounded security tests. Keep prior independent review and deployment gates open.
 
 DAI-05.03 REVIEW: Chapter 14, canonical access management register, versioned role policy and grant template, Figure 25, six new authoritative records plus LIT-005 abstract verification. 27 finite predicate checks passed; nine integration gates not run. No live authorization changes. Next DAI-06.01: Chapter 15 performance measurement, reproducible benchmark design and acceptance. All access control integration gates remain mandatory.
+
+DAI-06.01 REVIEW: Chapter 15, five authoritative records, six claim groups, Figure 26 and raw CSV, actual Python 3.13.5 socketpair echo fixture (nine trials, 288 timed observations, 72 warmup exchanges, exit 0). Summaries independently recalculated from raw data. No Ethernet, VPN, GPU, AI workload, Docker/K3s or runtime screenshots. Seven further acceptance gates remain open. Next DAI-07.01: Chapter 16, multi-site deployment, partition handling and recovery design using synthetic topology; live pilot deferred. Chapter 17 will consolidate reproducible reference implementations after design gates.

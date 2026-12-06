@@ -87,3 +87,7 @@ See [orchestration crosswalk](orchestration-crosswalk.md): LIT-014 (Borg abstrac
 ## DAI-05.03 access control
 
 [Access control crosswalk](access-control-crosswalk.md) retains LIT-005 at abstract level and adds STD-008,DOC-070–074. Guide-derived role and grant policy is separately identified.
+
+## DAI-06.01 benchmark sources
+
+[Performance crosswalk](performance-crosswalk.md) adds STD-009–010 and DOC-075–077. Same-host measurements are distinct from network and model benchmarks.
