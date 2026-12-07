@@ -102,7 +102,7 @@ Follow the [canonical Compose operator runbook](../compose/README.md) after G01 
 
 ## Step 4: K3s smoke
 
-Use a separate approved clean Linux VM. Follow [pinned K3s runbook](../k3s/README.md), verify artifacts, start foreground server, inspect nodes and system pods, then apply the restricted namespace and network policies and run the approved digest-pinned arithmetic job. Check actual denied and allowed traffic. Before later RBAC tests, use the exact authorized fixture identity and explicit cluster context; kubectl auth can-i is only an API authorization check. Validate admission and data plane separately. CAP-40: actual node/pod readiness, policy denial and job completion. Keep the approved Desktop Kubernetes profile separate.
+After G01 and G02 acceptance, use the [canonical K3s operator runbook](../k3s/README.md) on a separate approved clean Linux VM. Follow K01–K12, including actual restricted admission, positive/negative DNS and TCP policy tests, resource-fit Pending observation, arithmetic result, controlled restart and clean rebuild/snapshot recovery. Complete the G04-assigned N03 cluster paths. Keep the optional Desktop Kubernetes profile separate. CAP-40 remains pending. No runtime deployment has been performed.
 
 ## Step 5: integrated build (blocked)
 

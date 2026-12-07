@@ -124,16 +124,7 @@ Follow the [canonical Docker Compose operator runbook](../examples/compose/READM
 
 ## 7. R2 — Kubernetes/K3s, separate clean Linux VM
 
-Use [Chapter 6](../chapters/06-kubernetes-k3s.md) and the [pinned K3s runbook](../examples/k3s/README.md). Kubernetes schedules workloads; K3s is the chosen site-local Kubernetes distribution. Docker Desktop Kubernetes is a separate optional development exercise, not the R2 reference environment. Do not add native macOS hosts as K3s nodes.
-
-1. Create a separate authorized disposable Linux VM, establish a console recovery path and review kernel, architecture, cgroups, resources and networking.
-2. In the K3s example directory, download the release-specific binary and air-gap archive using the existing staging procedure. Verify both hashes against the recorded lock and review provenance.
-3. Follow the foreground startup procedure. Preserve existing installations, do not overwrite kubeconfig or expose the API. Inspect actual node/pod readiness and the readyz response in a second console.
-4. Apply the restricted namespace, default-deny policies and approved DNS exception in the documented order. Verify admission, then actual allowed and denied traffic using the [cluster acceptance protocol](../validation/cluster-acceptance.md).
-5. After selecting the approved nonroot workload digest, run the arithmetic Job. Its expected output is fixture=42; retain actual completion, logs, digest and exit evidence. It is not an AI inference result.
-6. Stop and recover using the documented disposable-VM procedure. The single foreground server is not HA or a persistent service deployment.
-
-See [walkthrough C](README.md#c-k3s-linux-reference-path) for CAP-08–12 and CAP-40. Keep R1 and R2 isolated; do not copy the unauthenticated smoke broker into Kubernetes.
+Follow the [canonical pinned K3s operator runbook](../examples/k3s/README.md) for Linux VM preparation, release asset verification, foreground startup, explicit kubeconfig, restricted namespace, immutable workload image, admission rejection, resource-fit probe, actual DNS/network tests and restart/rebuild. See [Chapter 6](../chapters/06-kubernetes-k3s.md) for scheduling foundations. Keep R1 and R2 isolated and native macOS outside K3s membership. CAP-08–12 and CAP-40 remain pending.
 
 **Checkpoint:** G04 requires runtime and policy evidence, not merely manifest validation or a Ready node.
 
