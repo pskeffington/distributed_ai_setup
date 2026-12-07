@@ -2,6 +2,8 @@
 
 The guide distinguishes three visual evidence classes: publisher-hosted screenshots, original schematic illustrations, and project-owned runtime captures. Only the last category can support lab execution evidence. No live Docker/Kubernetes runtime was available during authoring. This walkthrough links authentic upstream visual references without copying their images into the repository. Older screenshots may differ from current controls; follow current official documentation for actions.
 
+For a first small home lab, start with the [foundations-to-deployment walkthrough](home-lab.md), then use the existing visual checkpoints below. It follows the same reference stack and acceptance gates.
+
 ## A. Docker installation and image inspection
 
 1. Select [Docker Engine for the supported Linux distribution](https://docs.docker.com/engine/install/) or [Docker Desktop](https://docs.docker.com/desktop/) for a supported development OS. Record installed versions. Use a dedicated authorized development environment, not an existing production context.
