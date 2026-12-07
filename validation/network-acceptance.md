@@ -22,3 +22,7 @@ Status: specified, NOT RUN. Scope: authorized disposable endpoints and synthetic
 Evidence per case: test ID, exact commit, software versions, synthetic topology and endpoint roles, UTC start/end, operator authorization, expected observation, command, exit status, sanitized output/log hashes, measured values, pass/fail/blocked and reviewer. Use a listener known to be reachable from an authorized control path for negative connection tests; a dead service alone is not proof of denial. Distinguish packet-path evidence from application authentication. No actual addresses, credentials or site records in distributable artifacts.
 
 Residual risks: same-segment bypass, route overlap, relay degradation, DNS escape, missing IPv6 policy, stale identities, unavailable coordination, management lockout and untested restore. All remain open until demonstrated otherwise.
+
+## Operator walkthrough and execution timing
+
+Use the [home lab network build](../walkthrough/home-lab-network.md) for pre-change inventory, controlled endpoint procedures, rule and port review, and rollback evidence. The TCP probe is transport-only. N03–N05 require reachable positive controls and corroborating evidence. Record N12 and any actual service-dependent checks as BLOCKED until the required implementation exists. Optional overlay/VPN case applicability must be reviewed. No acceptance criteria or gate states are changed by this navigation aid. Resolve any prerequisite timing conflict through the build and security reviewers before acceptance.

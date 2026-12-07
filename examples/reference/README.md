@@ -94,7 +94,7 @@ Use one distinct row per fixture. PASS describes the individual observed case on
 
 ## Step 2: dependencies, network and access
 
-Complete [dependency register](../../planning/dependency-register.md), [network acceptance](../../validation/network-acceptance.md), and the applicable [access-control gates](../../validation/access-control-acceptance.md). Resolve image digests and verify exact platform; preserve approved artifacts. Configure no live network or credentials from this guide.
+Follow the [home lab network build](../../walkthrough/home-lab-network.md) for the ordered UniFi configuration and verification procedure. Complete [dependency register](../../planning/dependency-register.md), [network acceptance](../../validation/network-acceptance.md), and the applicable [access-control gates](../../validation/access-control-acceptance.md). Resolve image digests and verify exact platform; preserve approved artifacts. Configure no live network or credentials from this guide.
 
 ## Step 3: Docker Compose smoke
 

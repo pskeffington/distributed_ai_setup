@@ -102,13 +102,9 @@ Start with the causal-order example to connect the mathematical foundations to a
 
 ## 4. G01 — build the isolated network
 
-Use the existing [Chapter 4 topology and flow contract](../chapters/04-network-infrastructure.md). No public port forwarding is needed. Keep household devices outside the test environment. A small lab still requires separation of management, client, services, workers, storage and guest access according to the applicable role boundaries.
+Follow the [step-by-step UniFi network build](home-lab-network.md) for the existing Chapter 4 topology: physical port map, backup, VLAN creation, access/trunk assignment, scoped firewall rules, endpoint tests and rollback. Use only authorized disposable endpoints. Keep unused service paths closed and defer overlays until the single-site network is accepted.
 
-1. Back up the gateway configuration and confirm independent console or management access before changing rules.
-2. Check the installed UniFi release against the chapter's version-specific source references. Create the isolated lab networks one at a time, assign switch access ports, and restrict tagged uplinks. Verify DHCP, approved DNS and routing before connecting a workload. The chapter's VLAN IDs and addresses are synthetic examples, not settings to apply blindly.
-3. Apply the reviewed F01–F11 flow contract only to required endpoints. Keep unused flows closed. Do not give the worker direct database, storage backend or administrative access. Preserve host firewall and same-segment protections.
-4. From an approved test client, verify both permitted and denied paths using controlled reachable endpoints. Test IPv4 and IPv6, DNS, lateral access and management recovery under [N01–N14](../validation/network-acceptance.md). Mark inapplicable optional overlay/VPN cases with rationale and reviewer disposition; do not silently skip required controls.
-5. For an initial single-site build, defer remote access. Follow [Chapter 5](../chapters/05-private-overlays.md) before adding private overlays. An overlay is not application authorization.
+[GUIDE-03 evidence and limitations](../validation/guide-03-network-readiness.md).
 
 **Checkpoint:** permitted paths work, denied paths fail against a known reachable service, no unintended egress, and recovery is demonstrated. If the operator cannot independently verify an access restriction, keep the protected service offline.
 

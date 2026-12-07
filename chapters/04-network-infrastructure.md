@@ -2,6 +2,8 @@
 
 Status: DESIGNED / DAI-02.01. [Evidence register](../literature/network-crosswalk.md). All examples are synthetic and vendor-neutral at the policy level, with UniFi as one implementation.
 
+For the sequential operator procedure, see [home lab network build](../walkthrough/home-lab-network.md). The zone and flow contract below remains canonical.
+
 ## 4.1 Architecture and prerequisites
 
 Build a wired switched underlay with a routed security boundary. A Wi-Fi mesh provides access connectivity, not a shared accelerator fabric. Prefer wired links for throughput-sensitive compute and storage. Record gateway/controller version, switch capabilities, port speed, uplink capacity, VLAN support, OS/CPU architecture, power and recovery method before choosing products or versions.
