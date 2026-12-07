@@ -20,3 +20,7 @@ All runtime cases NOT RUN. Database, broker and Docker were unavailable in the a
 J04–J12 need a full dispatcher, publisher, auth, worker, artifact and reconciliation implementation. Renew/cancel, broker provisioning, concurrent transactions and security grants are not supplied by the SQL smoke example. Capture failures and command exit codes. Independent review and integration execution are mandatory before acceptance.
 
 DAI-03.03: J05 additionally requires the current dispatch generation during claim. The SQL smoke fixture now checks rejection of an older notification after requeue; execution remains pending. Separate [worker acceptance](worker-acceptance.md) contains observed offline transport tests, not PostgreSQL/NATS integration results.
+
+## GUIDE-04 smoke execution boundary
+
+Use the [canonical Compose runbook](../examples/compose/README.md) for J01–J03. J02 evidence includes actual image identities, empty host port bindings, distinct internal networks and exact member/volume inspection, not only resolved configuration. J03 requires the actual fixture notice, exit zero and both jobs/outbox counts zero after rollback. Optional smoke restart repeats readiness and the existing schema fixture without reapplying schema.sql. It is not J11 integrated restore acceptance. All runtime cases remain NOT RUN; G03 requires G01 and G02 acceptance.

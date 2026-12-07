@@ -98,7 +98,7 @@ Follow the [home lab network build](../../walkthrough/home-lab-network.md) for t
 
 ## Step 3: Docker Compose smoke
 
-Follow [Compose procedure](../compose/README.md) in the approved engine context. Confirm exact context with docker context show; verify Docker and Compose versions. Resolve candidate tags to approved digests, stage those images and generate the disposable secret according to that procedure. In examples/compose, run docker compose -p dai-messaging-lab config --quiet before startup. Do not print interpolated secret-bearing configuration. Then use the documented up, ps, logs, version and SQL smoke commands. Verify no host ports, separate internal networks and actual database result. Stop using the documented stop command, preserve volumes. Do not connect this unauthenticated broker to other containers or remote clients. CAP-39: actual config check, service list and SQL fixture evidence.
+Follow the [canonical Compose operator runbook](../compose/README.md) after G01 and G02 acceptance. It specifies version-compatible installation, explicit engine context, approved immutable images, private secret, configuration validation, actual service/network/volume inspection, sequential SQL smoke and non-destructive stop/restart. Do not expose or integrate the unauthenticated broker. CAP-39 remains pending. J01–J03 apply to G03; later integrated cases remain mandatory.
 
 ## Step 4: K3s smoke
 

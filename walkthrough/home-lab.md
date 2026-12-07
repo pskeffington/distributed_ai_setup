@@ -118,27 +118,7 @@ A tag is a name that may move; an immutable digest identifies specific bytes. Re
 
 ## 6. R1 — Docker Compose, one isolated service exercise
 
-Use the exact [Compose runbook](../examples/compose/README.md). Docker Engine/Compose on supported Linux or Docker Desktop on a supported development OS are existing choices. On a Mac, the Docker engine runs Linux containers in its managed VM; do not infer native accelerator support from it.
-
-From the repository root, enter the existing example:
-
-```sh
-cd examples/compose
-docker context show
-docker version
-docker compose version
-```
-
-Confirm the intended disposable context. Stage the approved digest-pinned images and create the disposable password file using the runbook. Keep credentials outside Git. Follow its configuration check, startup, readiness, version and SQL commands in order. Do not connect the unauthenticated NATS smoke service to another container or publish any port. The two service networks are intentionally separate.
-
-| What the learner should see | What it establishes |
-|---|---|
-| Compose configuration check exits 0 | Configuration resolves, not runtime security |
-| Both intended containers running, verified versions, no published ports | Isolated service startup |
-| PostgreSQL readiness and actual sequential ledger fixture notice | Bounded sequential database invariant, not concurrency or integration |
-| NATS startup log includes JetStream | Broker capability startup, not authenticated delivery |
-
-Use Docker Desktop Images/Containers views or CLI equivalents in [walkthrough A](README.md#a-docker-installation-and-image-inspection). Record CAP-01–05 and CAP-39. Stop using the runbook's stop command, preserving volumes and evidence. A failed startup requires investigation, not privileged mode, broad ports or deletion of state.
+Follow the [canonical Docker Compose operator runbook](../examples/compose/README.md) for compatible installation, explicit context and image verification, secret preparation, startup, actual network/volume inspection, SQL checks and recovery. It contains the complete command sequence. Keep R1 in a disposable engine, with no published ports, shared broker network or real data. CAP-01–05 and CAP-39 remain pending.
 
 **Checkpoint:** G03 and applicable [job acceptance](../validation/job-acceptance.md) smoke cases. Integrated job gates remain open.
 
