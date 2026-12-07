@@ -140,19 +140,11 @@ Use the approved resolver and controlled query name to verify DNS (N08). Record 
 
 ## 7. Complete G01 and preserve later checks
 
-Use the existing [N01–N14 register](../validation/network-acceptance.md). The following execution groups are navigation aids, not replacement tests.
+Use the [authoritative staged N01–N14 schedule](../validation/network-acceptance.md#staged-acceptance-and-execution-timing). G01 requires all network-stage scopes, including actual controlled dual-stack, resolver, segmentation, interruption and rollback evidence. If optional VPN/overlay is absent and not required, document the reviewed nonapplicability of only its conditional subcases. Do not mark untested required controls PASS.
 
-| Cases | Execution point and evidence |
-|---|---|
-| N01–N02 | Inventory, route review, port membership and VLAN Viewer plus actual endpoint checks |
-| N03–N05 | Controlled reachable listeners, directional allow/deny and intra-segment checks. Repeat against actual services when provisioned. |
-| N06–N09 | Egress, required VPN failure, resolver enforcement and MTU; test IPv4 and IPv6 separately |
-| N10–N11 | Overlay path and interruption if selected; WAN behavior still applies at the local site |
-| N12 | Real enrolled worker revocation and job-claim denial requires later identity/worker implementation |
-| N13 | Authorized isolated rollback rehearsal and positive/negative retest |
-| N14 | Overlay peer negative access if an overlay is selected |
+N12 does not block G01: at G05 test actual issuer/authority revocation; at G06 test enrolled-worker reconnect and job-claim denial, outstanding assignment fencing and audit; at G11 repeat under applicable failure/partition conditions. Keep future service flows closed until their stage. Test actual F01–F09 paths and N03–N05 denials at G10 and verify all applicable interruption/recovery scopes at G11. Use the [access-control schedule](../validation/access-control-acceptance.md#stage-allocation) for actual component authorization.
 
-At initial network staging, mark checks that depend on unavailable integrated services BLOCKED. At the single site, explicitly document absent optional overlay or VPN features and obtain reviewer disposition for affected cases; do not convert an untested required case into PASS. If the existing G01 acceptance dependency prevents later service acceptance, the build/QA and security reviewers must reconcile the network-versus-service test timing before any gate change. G01 remains NOT RUN in the canonical register. Do not promote it based on this walkthrough or bypass prerequisites.
+Each case/gate scope requires its own evidence and review. A failed early scope cannot be deferred; an unexecuted later scope remains pending without blocking earlier acceptance. G12 requires independent reconciliation of the full schedule. The current G01 state is still NOT RUN.
 
 ## 8. Recovery and troubleshooting
 

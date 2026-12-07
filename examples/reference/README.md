@@ -94,7 +94,7 @@ Use one distinct row per fixture. PASS describes the individual observed case on
 
 ## Step 2: dependencies, network and access
 
-Follow the [home lab network build](../../walkthrough/home-lab-network.md) for the ordered UniFi configuration and verification procedure. Complete [dependency register](../../planning/dependency-register.md), [network acceptance](../../validation/network-acceptance.md), and the applicable [access-control gates](../../validation/access-control-acceptance.md). Resolve image digests and verify exact platform; preserve approved artifacts. Configure no live network or credentials from this guide.
+Follow the [home lab network build](../../walkthrough/home-lab-network.md) for the ordered UniFi configuration and verification procedure. Complete the [dependency register](../../planning/dependency-register.md) and G01-assigned [network acceptance scopes](../../validation/network-acceptance.md#staged-acceptance-and-execution-timing). Complete actual G05 authority controls separately before worker integration; later service checks follow the [access-control schedule](../../validation/access-control-acceptance.md#stage-allocation). R1/R2 smoke runs do not require yet-unimplemented worker job-claim revocation, which is mandatory at G06 and repeated at G11. Resolve image digests and verify exact platform; preserve approved artifacts. Configure no live network or credentials from this guide.
 
 ## Step 3: Docker Compose smoke
 

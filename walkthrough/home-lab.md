@@ -106,7 +106,7 @@ Follow the [step-by-step UniFi network build](home-lab-network.md) for the exist
 
 [GUIDE-03 evidence and limitations](../validation/guide-03-network-readiness.md).
 
-**Checkpoint:** permitted paths work, denied paths fail against a known reachable service, no unintended egress, and recovery is demonstrated. If the operator cannot independently verify an access restriction, keep the protected service offline.
+**Checkpoint:** all G01-assigned network scopes pass with controlled positive/negative endpoints, no unintended egress and demonstrated recovery. The [staged acceptance schedule](../validation/network-acceptance.md#staged-acceptance-and-execution-timing) places actual worker revocation at G05/G06/G11 and actual integrated path checks at their later gates. Keep future paths closed; no required test is waived.
 
 ## 5. G02 — resolve dependency locks before startup
 
@@ -163,13 +163,13 @@ The integrated implementation is blocked. The learner must not combine the smoke
 
 | Gate | Existing component and required acceptance |
 |---|---|
-| G05 | [Identity and grant authority](../security/README.md): scoped credentials, no self-grants, deny tests, revocation and audit. A sole operator cannot provide independent acceptance alone. |
-| G06 | [Jobs and scheduling](../chapters/07-messaging-job-scheduling.md) and [worker protocol](../examples/worker/protocol.md): implement authenticated dispatch, canonical job IDs, generation/fence checks, durable outbox and recovery incarnation. |
+| G05 | [Identity and grant authority](../security/README.md): scoped credentials, no self-grants, deny tests, issuer revocation and audit. A sole operator cannot provide independent acceptance alone. |
+| G06 | [Jobs and scheduling](../chapters/07-messaging-job-scheduling.md) and [worker protocol](../examples/worker/protocol.md): implement authenticated dispatch, canonical job IDs, generation/fence checks, durable outbox and recovery incarnation, N12 actual worker reconnect/claim denial and outstanding assignment fencing. |
 | G07 | [Storage](../chapters/13-distributed-storage.md): scoped immutable artifacts, backup/restore, former-writer rejection. |
 | G08 | [MCP](../chapters/12-mcp-agents.md): approved SDK and gateway, authorization, exact approval consumption and denied tool calls. |
 | G09 | [Inference](../examples/inference/README.md): approve runtime/model/tokenizer/backend, bounded synthetic request, correctness and resource measurements. |
-| G10 | [Reference integration](../chapters/17-reference-implementations.md): actual site-local manifests, identity/RBAC, network policy, storage, device allocation, authenticated job/result/audit. |
-| G11 | [Recovery](../validation/recovery-acceptance.md) and [performance](../validation/performance-acceptance.md): controlled failures, restore, measured RPO/RTO, repeated comparable results. |
+| G10 | [Reference integration](../chapters/17-reference-implementations.md): actual site-local manifests, identity/RBAC, network policy, storage, device allocation, authenticated job/result/audit, repeated actual network and access denial tests. |
+| G11 | [Recovery](../validation/recovery-acceptance.md) and [performance](../validation/performance-acceptance.md): controlled failures, restore, measured RPO/RTO, repeated comparable results and active revocation/partition retests. |
 | G12 | [Release acceptance](../validation/release-acceptance.md): independent evidence and explicit deployment authorization. |
 
 The operator should learn service identity, least privilege and failure recovery before enabling agent tools. For multi-worker validation, submit equivalent bounded synthetic jobs through the actual authenticated interface once implemented, record worker identities and model hashes, verify output quality, compare repeated single-worker and multiple-worker throughput, and exercise worker loss. Never count an arithmetic smoke job as model correctness, or a successful model response as durable dispatch.
