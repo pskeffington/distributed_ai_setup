@@ -14,6 +14,10 @@ A literature-backed engineering guide to designing, building and validating hete
 | IV. Data, security and performance | [13 — Distributed storage and provenance](chapters/13-distributed-storage.md)<br>[14 — Identity, authorization and zero trust](chapters/14-zero-trust-access.md)<br>[15 — Performance optimization](chapters/15-performance.md) |
 | V. Deployment and operations | [16 — Multi-site deployment and recovery](chapters/16-multisite-recovery.md)<br>[17 — Reference implementations](chapters/17-reference-implementations.md)<br>[18 — Operations and maintenance](chapters/18-operations-maintenance.md) |
 
+## Small home lab: start here
+
+Follow the [home lab deployment walkthrough](walkthrough/home-lab.md) from hardware and networking foundations through the existing R0 offline, R1 Compose, R2 K3s and R3 site-local integration stages. Each step links to its canonical procedure and acceptance gate. Multi-site R4 is optional and separately gated. The integrated deployment remains blocked until all applicable gates are accepted.
+
 ## Engineering resources
 
 | Resource | Purpose |

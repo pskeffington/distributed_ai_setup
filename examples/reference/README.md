@@ -2,6 +2,8 @@
 
 Use only an approved disposable environment. The profiles are independent smoke demonstrations until integration gates close. Never run all example commands blindly.
 
+New to deployment? Follow the [small home lab walkthrough](../../walkthrough/home-lab.md) for the equipment inventory, staged learning order and gate-by-gate navigation. The procedures and acceptance rules below remain canonical.
+
 ## Step 0: checkout and inspect
 
 From an authorized checkout at a reviewed commit:
