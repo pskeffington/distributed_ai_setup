@@ -4,37 +4,93 @@ Use only an approved disposable environment. The profiles are independent smoke 
 
 New to deployment? Follow the [small home lab walkthrough](../../walkthrough/home-lab.md) for the equipment inventory, staged learning order and gate-by-gate navigation. The procedures and acceptance rules below remain canonical.
 
-## Step 0: checkout and inspect
+## Step 0: exact revision and toolchain
 
-From an authorized checkout at a reviewed commit:
+Read the [home lab inventory](../../walkthrough/home-lab.md#2-record-the-starting-environment) first. Work in an authorized, isolated development environment. Install only approved compatible Git, Python, Node.js and OpenSSL releases using the [dependency acquisition procedure](../../planning/dependency-acquisition.md). The CPU DDP exercise additionally requires an approved CPU PyTorch environment. The recorded reference versions are Python 3.13.5, Node.js 22.16.0, OpenSSL 3.5.5 and PyTorch 2.10.0+cpu on Linux x86-64. They are observed versions, not complete approved dependency locks. Do not assume identical compatibility on macOS or ARM.
+
+Start a fresh checkout from a parent directory that does not contain an existing distributed_ai_setup checkout. Set REVIEWED_COMMIT to the full commit ID approved for this run, not a branch name. The repository currently uses SHA-256 Git object identities; the Git client must support that object format. Stop on clone or checkout error; do not initialize a substitute repository.
+
+```sh
+git clone --no-checkout https://github.com/pskeffington/distributed_ai_setup.git &&
+cd distributed_ai_setup &&
+git switch --detach "${REVIEWED_COMMIT:?set approved full commit ID}" &&
+test "$(git rev-parse HEAD)" = "$REVIEWED_COMMIT" &&
+test -z "$(git status --porcelain)"
+```
+
+From the repository root, confirm the checkout and toolchain. Activate the approved Python environment first if applicable. Keep the same interpreter for Python and PyTorch.
 
 ```sh
 git rev-parse HEAD
+git rev-parse --show-object-format
 git status --short
+git --version
 python3 --version
 node --version
+openssl version
+```
+
+Run both preflight modes separately. The self-test must exit 0. The normal run currently must exit 2 with 13 unaccepted gates and five unresolved lock items. Exit 2 is a structurally valid static report, never a deploy-ready decision. Exit 1 or another unexpected exit requires investigation. If locks or gates legitimately change, reconcile the expected blocker count with the exact revision rather than treating 18 as an invariant.
+
+```sh
 node examples/reference/preflight.mjs --self-test
 node examples/reference/preflight.mjs
 ```
 
-Preflight exit 2 means structurally valid but deployment blocked (the expected state); exit 1 means invalid structure or an execution error. Self-test exits 0 on its baseline checks. It never emits a deploy-ready decision. The exact functions were executed in JavaScript evaluation using the repository lock contents and tree membership; the Node CLI wrapper has not been run. [Observed output](../../validation/evidence/reference-preflight.json). No credential inspection, host probing, network calls or installation by this script.
+Use ordinary local-filesystem mode for clean-checkout reproduction. The historical [tree-inventory mode](../../validation/imp-01b-preflight.md) is not a substitute. The scripts do not authorize or perform installation or deployment.
 
-## Step 1: offline fixtures
+## Step 1: complete offline fixture sequence
 
-| Fixture | Command from root | Prerequisite |
+Read the linked fixture procedures before execution. Run from the repository root using the approved interpreter and an isolated environment. The CPU DDP exercise starts two local processes and requires isolated rendezvous traffic. No public listeners, live data or cluster are needed.
+
+| Fixture | Command from repository root | Historical reference observation |
 |---|---|---|
-| Worker TLS | python3 examples/worker/worker_fixture.py | Python and approved OpenSSL CLI |
-| Storage | python3 examples/storage/storage_fixture.py | Python, private temp directory |
-| Access | node examples/access-control/policy-fixture.mjs | Node with ES modules |
-| MCP intent | node examples/mcp/tool-policy.mjs | Node with ES modules |
-| Recovery | node examples/recovery/recovery-fixture.mjs | Node with ES modules |
-| Memory | node examples/inference/memory-model.mjs | Node with ES modules |
-| Parallel model | node examples/parallelism/parallel-model.mjs | Node with ES modules |
-| Federation | node examples/federated/fedavg-fixture.mjs | Node with ES modules |
-| CPU DDP | python -m torch.distributed.run --standalone --nproc-per-node=2 examples/parallelism/ddp_fixture.py | Approved compatible CPU PyTorch; isolated rendezvous |
-| IPC benchmark | python3 examples/benchmark/bench.py | Python, bounded test environment |
+| Causal order | `node examples/check-causal-order.mjs` | 14 causal pairs and converse counterexample |
+| [Worker TLS](../worker/README.md) | `python3 examples/worker/worker_fixture.py` | 7 tests |
+| [Storage](../storage/README.md) | `python3 examples/storage/storage_fixture.py` | 7 tests |
+| [Access](../access-control/README.md) | `node examples/access-control/policy-fixture.mjs` | 27 checks |
+| [MCP intent](../mcp/README.md) | `node examples/mcp/tool-policy.mjs` | 18 checks |
+| [Recovery](../recovery/README.md) | `node examples/recovery/recovery-fixture.mjs` | 26 checks |
+| [Memory](../inference/README.md) | `node examples/inference/memory-model.mjs` | 14 assertions |
+| [Parallel model](../parallelism/README.md) | `node examples/parallelism/parallel-model.mjs` | 14 assertions |
+| [Federation](../federated/README.md) | `node examples/federated/fedavg-fixture.mjs` | 15 assertions |
+| [CPU DDP](../parallelism/README.md) | `OMP_NUM_THREADS=1 python3 -m torch.distributed.run --standalone --nproc-per-node=2 examples/parallelism/ddp_fixture.py` | Two CPU ranks; sample-weighted gradient 15.333333333333 matches reference |
+| [IPC benchmark](../benchmark/README.md) | `python3 examples/benchmark/bench.py` | 9 trials, 288 timed and 72 warmup exchanges, no mismatches |
 
-Read each fixture README first. These are not all freshly rerun by this pass; preserve actual command, exit and evidence. Timing varies.
+Expected exit 0 for each fixture. These observations are from [IMP-01](../../validation/imp-01-regression.md), not a new execution. Compare the actual invariants and counts. Do not require identical timing or log ordering. A missing dependency is BLOCKED, not a passing test. If PyTorch is unavailable, record the other results but leave G00 incomplete.
+
+### Preserve the run evidence
+
+Before running commands, create a private directory outside the checkout with access limited to the operator. Keep actual stdout and stderr, not screenshots alone. For each command, record UTC time, exact command, actual exit and expected result. For example, with a new approved private directory assigned to EVIDENCE:
+
+```sh
+umask 077
+test -d "${EVIDENCE:?set private evidence directory outside checkout}"
+date -u '+%Y-%m-%dT%H:%M:%SZ' > "$EVIDENCE/preflight-self-test.started"
+if node examples/reference/preflight.mjs --self-test \
+  > "$EVIDENCE/preflight-self-test.stdout" \
+  2> "$EVIDENCE/preflight-self-test.stderr"; then
+  status=0
+else
+  status=$?
+fi
+printf '%s\n' "$status" > "$EVIDENCE/preflight-self-test.exit"
+date -u '+%Y-%m-%dT%H:%M:%SZ' > "$EVIDENCE/preflight-self-test.ended"
+```
+
+Inspect the files and check status before proceeding. Use distinct filenames for every case and every run. For normal preflight, exit 2 is expected while blockers remain. The other commands expect 0. Keep the repository clean by redirecting all generated output outside it.
+
+Record the commit and tracked source inventory using `git rev-parse HEAD` and `git ls-tree -r HEAD`. Compare fixture source byte identities to the checkout with `git hash-object --no-filters <path>` and `git rev-parse HEAD:<path>`. These Git object IDs differ from raw file SHA-256. For raw log or source byte hashes, use the approved platform hashing utility: `sha256sum <file>` on Linux or `shasum -a 256 <file>` on macOS. Store the environment and dependency verification separately. Repeat `git status --porcelain` after execution and investigate any unexpected changes without deleting evidence.
+
+Use the following row format in the restricted evidence record:
+
+| Case ID | Exact commit | Command / source hash | Expected exit and observation | Actual exit and observation | Raw log hashes | Status | Reviewer |
+|---|---|---|---|---|---|---|---|
+| R0-PREFLIGHT-SELF | Record | Record | 0, all self-tests pass | Not run | Pending | NOT RUN | Unassigned |
+| R0-PREFLIGHT-NORMAL | Record | Record | 2, current blockers reported | Not run | Pending | NOT RUN | Unassigned |
+| R0-FIXTURE-* | Record | Record | 0, expected invariant | Not run | Pending | NOT RUN | Unassigned |
+
+Use one distinct row per fixture. PASS describes the individual observed case only. FAIL is an executed discrepancy, BLOCKED a prerequisite or execution restriction, and NOT RUN an unattempted case. These row labels do not replace the canonical G00 gate states. Review the [acceptance protocol](../../validation/reference-acceptance.md). Independent reproduction, toolchain provenance and complete checkout are still required before accepting G00.
 
 ## Step 2: dependencies, network and access
 
@@ -55,6 +111,8 @@ Implement the unresolved interfaces in [Chapter 17](../../chapters/17-reference-
 [Acceptance](../../validation/reference-acceptance.md) and [visual walkthrough](../../walkthrough/README.md). No deployment or dependency installation performed.
 
 ## IMP-01 regression follow-up
+
+[GUIDE-02 source reconciliation](../../validation/guide-02-offline-readiness.md) confirms all eleven historical program blob identities and the access-policy input still match the merged home lab baseline. No new fixture execution was performed.
 
 [Regression report](../../validation/imp-01-regression.md): actual Python and Node CLI runs for eleven programs, six matching historical JSON outputs. The full preflight wrapper is still unrun because complete checkout is unavailable. No deployment authorization.
 

@@ -54,4 +54,6 @@ Use the staged reference build only in an authorized disposable environment. Rev
 - [Implementation backlog](planning/implementation-backlog.md) — reproducibility, dependency locks, integration and operational acceptance.
 - [Reference acceptance protocol](validation/reference-acceptance.md) — staged tests and evidence required before deployment.
 
+For the next executable reader step, use the [complete offline fixture procedure](examples/reference/README.md#step-1-complete-offline-fixture-sequence). The [GUIDE-02 source reconciliation](validation/guide-02-offline-readiness.md) records the command coverage and baseline source identity checks.
+
 The next implementation gate is IMP-01 clean-checkout reproduction, with IMP-02 dependency acquisition preparation proceeding in parallel. Draft completion and fixture execution do not authorize live deployment.

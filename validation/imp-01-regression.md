@@ -41,3 +41,6 @@ Worker: 7 tests in 0.431 s, OK. Storage: 7 tests in 0.007 s, OK. CPU DDP: two Gl
 [Reference acceptance](reference-acceptance.md) | [Implementation backlog](../planning/implementation-backlog.md).
 
 Follow-up: [IMP-01b](imp-01b-preflight.md) verifies retained log hashes and runs revised preflight in explicit tree-inventory mode; local clean-checkout gate remains open.
+
+
+GUIDE-02 follow-up: [source reconciliation and complete operator command sequence](guide-02-offline-readiness.md). All eleven program Git blob identities and the access-policy input match the reviewed merged baseline. Fresh checkout and independent execution remain blocked.

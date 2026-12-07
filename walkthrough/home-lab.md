@@ -94,25 +94,9 @@ Do not publish raw hardware serial numbers, routes or interface identifiers. If 
 
 ## 3. R0 — checkout and offline learning
 
-On the administrative computer, use a new directory. Inspect the repository at a reviewed commit, not an unknown moving branch tip.
+On the administrative computer, follow [reference Step 0](../examples/reference/README.md#step-0-exact-revision-and-toolchain) for the reviewed commit, fresh checkout and approved toolchain. The self-test expects exit 0 and the current normal preflight expects exit 2. Neither result authorizes deployment.
 
-```sh
-git clone https://github.com/pskeffington/distributed_ai_setup.git
-cd distributed_ai_setup
-git rev-parse HEAD
-git status --short
-```
-
-Compare the returned commit against the reviewed revision and stop if different. Follow [reference Step 0](../examples/reference/README.md) for the two preflight commands and their exit meanings. Exit 2 for normal preflight is an expected deployment blocker, not permission to deploy. An unexpected exit 1 requires investigation.
-
-After approving the fixture toolchains, use the existing reference Step 1 table. For a first exercise, run the worker fixture and analytical inference fixture separately:
-
-```sh
-python3 examples/worker/worker_fixture.py
-node examples/inference/memory-model.mjs
-```
-
-Record actual exits and sanitized output. Continue with storage, access, MCP policy, recovery, parallelism, federation and benchmark fixtures in the reference table. The CPU DDP fixture has an additional approved PyTorch dependency. Run every required fixture for G00; the first two are not a substitute. Compare against [IMP-01 evidence](../validation/imp-01-regression.md) and [IMP-01b evidence](../validation/imp-01b-preflight.md). The ordinary clean-checkout reproduction remains unaccepted.
+Start with the causal-order example to connect the mathematical foundations to a reproducible computation. Then use the [complete eleven-fixture sequence](../examples/reference/README.md#step-1-complete-offline-fixture-sequence), including worker TLS, storage, access, MCP, recovery, inference memory, parallelism, federation, CPU DDP and IPC benchmarks. The reference build gives exact commands, historical observations, private log capture and a case-record format. It is the single canonical command list; do not maintain a second copy here.
 
 **Checkpoint:** G00 requires actual clean-checkout execution, source reconciliation and independent reproduction. Do not promote a prior transcript or expected output to a new test result.
 
