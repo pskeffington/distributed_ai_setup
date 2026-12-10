@@ -16,7 +16,7 @@ A literature-backed engineering guide to designing, building and validating hete
 
 ## Small home lab: start here
 
-Follow the [home lab deployment walkthrough](walkthrough/home-lab.md) from hardware and networking foundations through the existing R0 offline, R1 Compose, R2 K3s and R3 site-local integration stages. Each step links to its canonical procedure and acceptance gate. Multi-site R4 is optional and separately gated. The integrated deployment remains blocked until all applicable gates are accepted.
+Follow the [home lab deployment walkthrough](walkthrough/home-lab.md) from hardware and networking foundations through the existing R0 offline, R1 Compose, R2 K3s and R3 site-local integration stages. Each step links to its canonical procedure and acceptance gate. The [UniFi network-build walkthrough](walkthrough/home-lab-network.md) adds the physical port/VLAN and staged network checks; it is designed, not executed. Multi-site R4 is optional and separately gated. The integrated deployment remains blocked until all applicable gates are accepted.
 
 ## Engineering resources
 
