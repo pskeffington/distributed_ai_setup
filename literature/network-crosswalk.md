@@ -38,3 +38,16 @@ Reviewed 2026-12-06. Sources below are official HTML passages and one proceeding
 | NET-012 | 04 §4.5 / 05 §5.5 | NONE | Staged deployment, fail-closed policy and rollback | Guide design; operational tests not run |
 
 Existing LIT-005 remains abstract-level. Prior [mathematical crosswalk](crosswalk.md) remains intact. Independent correction/errata checks, full WireGuard paper review and release-specific documentation snapshots remain pending. No local or external infrastructure was tested. Version selection is required before executing installation or policy changes.
+
+## GUIDE-03 vendor procedure supplement
+
+Inspected 2026-12-07. The existing DOC-001–003 identifiers remain authoritative. Additional publisher references for the [operator walkthrough](../walkthrough/home-lab-network.md):
+
+| Source | Locator | Supported operator instruction | Boundary |
+|---|---|---|---|
+| [UniFi Switch Port VLAN Assignment](https://help.ui.com/hc/en-us/articles/26136855808919-Switch-Port-VLAN-Assignment-Trunk-Access-Ports) | Key Terminology; Configuring UniFi Switch Ports | Native access membership and restricted tagged trunk selection | Hardware and exact version unverified |
+| [UniFi Switch Settings](https://help.ui.com/hc/en-us/articles/33402927617047-UniFi-Switch-Settings) | Port Settings; Device Settings | Port Manager navigation, port behavior and model-dependent availability | No actual switch inspected |
+| [UniFi VLAN Troubleshooting](https://help.ui.com/hc/en-us/articles/9592924981911-Virtual-Network-VLAN-Troubleshooting) | VLAN Viewer; Wireless Clients Unable to Join WiFi | Trace allowed tags across uplinks; upstream illustrative examples | No lab screenshot or network test |
+| [UniFi Backups and Migration](https://help.ui.com/hc/en-us/articles/360008976393-Backups-and-Migration-in-UniFi) | Offline Backups; Restoring From a Backup | Supported console backup/export and restore navigation | No backup or restore executed |
+
+Rolling vendor references checked for the described controls, not selected firmware or immutable version snapshots. No new equipment, service or network dependency selected.

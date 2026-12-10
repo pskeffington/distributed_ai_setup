@@ -102,15 +102,11 @@ Start with the causal-order example to connect the mathematical foundations to a
 
 ## 4. G01 — build the isolated network
 
-Use the existing [Chapter 4 topology and flow contract](../chapters/04-network-infrastructure.md). No public port forwarding is needed. Keep household devices outside the test environment. A small lab still requires separation of management, client, services, workers, storage and guest access according to the applicable role boundaries.
+Follow the [step-by-step UniFi network build](home-lab-network.md) for the existing Chapter 4 topology: physical port map, backup, VLAN creation, access/trunk assignment, scoped firewall rules, endpoint tests and rollback. Use only authorized disposable endpoints. Keep unused service paths closed and defer overlays until the single-site network is accepted.
 
-1. Back up the gateway configuration and confirm independent console or management access before changing rules.
-2. Check the installed UniFi release against the chapter's version-specific source references. Create the isolated lab networks one at a time, assign switch access ports, and restrict tagged uplinks. Verify DHCP, approved DNS and routing before connecting a workload. The chapter's VLAN IDs and addresses are synthetic examples, not settings to apply blindly.
-3. Apply the reviewed F01–F11 flow contract only to required endpoints. Keep unused flows closed. Do not give the worker direct database, storage backend or administrative access. Preserve host firewall and same-segment protections.
-4. From an approved test client, verify both permitted and denied paths using controlled reachable endpoints. Test IPv4 and IPv6, DNS, lateral access and management recovery under [N01–N14](../validation/network-acceptance.md). Mark inapplicable optional overlay/VPN cases with rationale and reviewer disposition; do not silently skip required controls.
-5. For an initial single-site build, defer remote access. Follow [Chapter 5](../chapters/05-private-overlays.md) before adding private overlays. An overlay is not application authorization.
+[GUIDE-03 evidence and limitations](../validation/guide-03-network-readiness.md).
 
-**Checkpoint:** permitted paths work, denied paths fail against a known reachable service, no unintended egress, and recovery is demonstrated. If the operator cannot independently verify an access restriction, keep the protected service offline.
+**Checkpoint:** all G01-assigned network scopes pass with controlled positive/negative endpoints, no unintended egress and demonstrated recovery. The [staged acceptance schedule](../validation/network-acceptance.md#staged-acceptance-and-execution-timing) places actual worker revocation at G05/G06/G11 and actual integrated path checks at their later gates. Keep future paths closed; no required test is waived.
 
 ## 5. G02 — resolve dependency locks before startup
 
@@ -122,42 +118,13 @@ A tag is a name that may move; an immutable digest identifies specific bytes. Re
 
 ## 6. R1 — Docker Compose, one isolated service exercise
 
-Use the exact [Compose runbook](../examples/compose/README.md). Docker Engine/Compose on supported Linux or Docker Desktop on a supported development OS are existing choices. On a Mac, the Docker engine runs Linux containers in its managed VM; do not infer native accelerator support from it.
-
-From the repository root, enter the existing example:
-
-```sh
-cd examples/compose
-docker context show
-docker version
-docker compose version
-```
-
-Confirm the intended disposable context. Stage the approved digest-pinned images and create the disposable password file using the runbook. Keep credentials outside Git. Follow its configuration check, startup, readiness, version and SQL commands in order. Do not connect the unauthenticated NATS smoke service to another container or publish any port. The two service networks are intentionally separate.
-
-| What the learner should see | What it establishes |
-|---|---|
-| Compose configuration check exits 0 | Configuration resolves, not runtime security |
-| Both intended containers running, verified versions, no published ports | Isolated service startup |
-| PostgreSQL readiness and actual sequential ledger fixture notice | Bounded sequential database invariant, not concurrency or integration |
-| NATS startup log includes JetStream | Broker capability startup, not authenticated delivery |
-
-Use Docker Desktop Images/Containers views or CLI equivalents in [walkthrough A](README.md#a-docker-installation-and-image-inspection). Record CAP-01–05 and CAP-39. Stop using the runbook's stop command, preserving volumes and evidence. A failed startup requires investigation, not privileged mode, broad ports or deletion of state.
+Follow the [canonical Docker Compose operator runbook](../examples/compose/README.md) for compatible installation, explicit context and image verification, secret preparation, startup, actual network/volume inspection, SQL checks and recovery. It contains the complete command sequence. Keep R1 in a disposable engine, with no published ports, shared broker network or real data. CAP-01–05 and CAP-39 remain pending.
 
 **Checkpoint:** G03 and applicable [job acceptance](../validation/job-acceptance.md) smoke cases. Integrated job gates remain open.
 
 ## 7. R2 — Kubernetes/K3s, separate clean Linux VM
 
-Use [Chapter 6](../chapters/06-kubernetes-k3s.md) and the [pinned K3s runbook](../examples/k3s/README.md). Kubernetes schedules workloads; K3s is the chosen site-local Kubernetes distribution. Docker Desktop Kubernetes is a separate optional development exercise, not the R2 reference environment. Do not add native macOS hosts as K3s nodes.
-
-1. Create a separate authorized disposable Linux VM, establish a console recovery path and review kernel, architecture, cgroups, resources and networking.
-2. In the K3s example directory, download the release-specific binary and air-gap archive using the existing staging procedure. Verify both hashes against the recorded lock and review provenance.
-3. Follow the foreground startup procedure. Preserve existing installations, do not overwrite kubeconfig or expose the API. Inspect actual node/pod readiness and the readyz response in a second console.
-4. Apply the restricted namespace, default-deny policies and approved DNS exception in the documented order. Verify admission, then actual allowed and denied traffic using the [cluster acceptance protocol](../validation/cluster-acceptance.md).
-5. After selecting the approved nonroot workload digest, run the arithmetic Job. Its expected output is fixture=42; retain actual completion, logs, digest and exit evidence. It is not an AI inference result.
-6. Stop and recover using the documented disposable-VM procedure. The single foreground server is not HA or a persistent service deployment.
-
-See [walkthrough C](README.md#c-k3s-linux-reference-path) for CAP-08–12 and CAP-40. Keep R1 and R2 isolated; do not copy the unauthenticated smoke broker into Kubernetes.
+Follow the [canonical pinned K3s operator runbook](../examples/k3s/README.md) for Linux VM preparation, release asset verification, foreground startup, explicit kubeconfig, restricted namespace, immutable workload image, admission rejection, resource-fit probe, actual DNS/network tests and restart/rebuild. See [Chapter 6](../chapters/06-kubernetes-k3s.md) for scheduling foundations. Keep R1 and R2 isolated and native macOS outside K3s membership. CAP-08–12 and CAP-40 remain pending.
 
 **Checkpoint:** G04 requires runtime and policy evidence, not merely manifest validation or a Ready node.
 
@@ -167,13 +134,13 @@ The integrated implementation is blocked. The learner must not combine the smoke
 
 | Gate | Existing component and required acceptance |
 |---|---|
-| G05 | [Identity and grant authority](../security/README.md): scoped credentials, no self-grants, deny tests, revocation and audit. A sole operator cannot provide independent acceptance alone. |
-| G06 | [Jobs and scheduling](../chapters/07-messaging-job-scheduling.md) and [worker protocol](../examples/worker/protocol.md): implement authenticated dispatch, canonical job IDs, generation/fence checks, durable outbox and recovery incarnation. |
+| G05 | [Identity and grant authority](../security/README.md): scoped credentials, no self-grants, deny tests, issuer revocation and audit. A sole operator cannot provide independent acceptance alone. |
+| G06 | [Jobs and scheduling](../chapters/07-messaging-job-scheduling.md) and [worker protocol](../examples/worker/protocol.md): implement authenticated dispatch, canonical job IDs, generation/fence checks, durable outbox and recovery incarnation, N12 actual worker reconnect/claim denial and outstanding assignment fencing. |
 | G07 | [Storage](../chapters/13-distributed-storage.md): scoped immutable artifacts, backup/restore, former-writer rejection. |
 | G08 | [MCP](../chapters/12-mcp-agents.md): approved SDK and gateway, authorization, exact approval consumption and denied tool calls. |
 | G09 | [Inference](../examples/inference/README.md): approve runtime/model/tokenizer/backend, bounded synthetic request, correctness and resource measurements. |
-| G10 | [Reference integration](../chapters/17-reference-implementations.md): actual site-local manifests, identity/RBAC, network policy, storage, device allocation, authenticated job/result/audit. |
-| G11 | [Recovery](../validation/recovery-acceptance.md) and [performance](../validation/performance-acceptance.md): controlled failures, restore, measured RPO/RTO, repeated comparable results. |
+| G10 | [Reference integration](../chapters/17-reference-implementations.md): actual site-local manifests, identity/RBAC, network policy, storage, device allocation, authenticated job/result/audit, repeated actual network and access denial tests. |
+| G11 | [Recovery](../validation/recovery-acceptance.md) and [performance](../validation/performance-acceptance.md): controlled failures, restore, measured RPO/RTO, repeated comparable results and active revocation/partition retests. |
 | G12 | [Release acceptance](../validation/release-acceptance.md): independent evidence and explicit deployment authorization. |
 
 The operator should learn service identity, least privilege and failure recovery before enabling agent tools. For multi-worker validation, submit equivalent bounded synthetic jobs through the actual authenticated interface once implemented, record worker identities and model hashes, verify output quality, compare repeated single-worker and multiple-worker throughput, and exercise worker loss. Never count an arithmetic smoke job as model correctness, or a successful model response as durable dispatch.

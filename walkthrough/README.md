@@ -4,6 +4,8 @@ The guide distinguishes three visual evidence classes: publisher-hosted screensh
 
 For a first small home lab, start with the [foundations-to-deployment walkthrough](home-lab.md), then use the existing visual checkpoints below. It follows the same reference stack and acceptance gates.
 
+For physical cabling, VLAN configuration and policy verification, see [home lab network build](home-lab-network.md). Its visual checkpoints link upstream UniFi references and require actual private captures under N01–N14. None have been captured yet.
+
 ## A. Docker installation and image inspection
 
 1. Select [Docker Engine for the supported Linux distribution](https://docs.docker.com/engine/install/) or [Docker Desktop](https://docs.docker.com/desktop/) for a supported development OS. Record installed versions. Use a dedicated authorized development environment, not an existing production context.

@@ -23,7 +23,7 @@ Run the static preflight before planning each next stage. It validates gate stru
 ## 17.3 Build order
 
 1. Reproduce offline fixtures, record exact command, exit, source hash and scope. Do not treat expected output as observed evidence.
-2. Approve disposable network and target dependencies. Establish network, identity and recovery boundaries before exposing any service.
+2. Approve disposable network and target dependencies. Complete G01-assigned transport/segmentation/recovery checks before smoke startup; keep later service paths closed. Complete G05 issuer/grant authority before authenticated worker integration. The [network](../validation/network-acceptance.md) and [access-control](../validation/access-control-acceptance.md) schedules assign actual component and integrated retests to their existing gates.
 3. Execute the isolated Compose and K3s smoke procedures separately. Validate configuration, approved images, readiness, restricted policy and synthetic results. Preserve logs and actual captures.
 4. Implement real grant authority, service identities, broker permissions, dispatcher/outbox, worker and immutable artifact interfaces. Verify concurrency, revocation, approval and durable state transitions.
 5. Implement MCP and selected model runtime with bounded synthetic workload and quality gates. Native workers use the authenticated job protocol.

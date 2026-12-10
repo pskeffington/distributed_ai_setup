@@ -37,3 +37,21 @@ Reviewed 2026-12-06. Implementation documentation and visual references, not new
 | JOB-C07 | walkthrough | DOC-033–038,VIS-001–002 | UI and CLI procedures, historical screenshots labeled separately |
 
 All state-transition code is a guide-derived design and requires independent PostgreSQL and NATS failure tests. Visual sources remain hosted by their publishers; no third-party screenshot redistribution rights are asserted.
+
+## GUIDE-04 operator procedure references
+
+Reviewed 2026-12-07. Rolling documentation is not a release pin. The existing source register remains intact. The [Compose operator runbook](../examples/compose/README.md) uses these official references:
+
+| Reference | Locator / application |
+|---|---|
+| [Engine Ubuntu install](https://docs.docker.com/engine/install/ubuntu/) | Specific-version installation and repository procedure |
+| [Desktop macOS install](https://docs.docker.com/desktop/setup/install/mac-install/) | Architecture-specific installers and system requirements |
+| [Linux post-install](https://docs.docker.com/engine/install/linux-postinstall/) | Docker group privilege warning |
+| [Buildx imagetools inspect](https://docs.docker.com/reference/cli/docker/buildx/imagetools/inspect/) | Registry manifest and platform descriptors |
+| [Image pull](https://docs.docker.com/reference/cli/docker/image/pull/) and [inspect](https://docs.docker.com/reference/cli/docker/image/inspect/) | Digest-based pull, platform and local image metadata |
+| [Compose config](https://docs.docker.com/reference/cli/docker/compose/config/) and [up](https://docs.docker.com/reference/cli/docker/compose/up/) | Quiet validation, resolved identities and no automatic pulls |
+| [Compose networks](https://docs.docker.com/reference/compose-file/networks/) | Internal network isolation; privileged host access excluded from claim |
+| [PostgreSQL image documentation](https://github.com/docker-library/docs/blob/master/postgres/content.md) | PostgreSQL 18+ parent volume location |
+| [Compose stop](https://docs.docker.com/reference/cli/docker/compose/stop/) | Stop without removing containers |
+
+No installer or image bytes acquired, no exact version approved and no runtime observations made.

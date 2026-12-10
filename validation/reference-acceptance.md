@@ -17,3 +17,7 @@ Use [machine-readable register](../planning/build-readiness.json) for dependenci
 IMP-01 follow-up: REF02 remains incomplete. See [actual eleven-program regression](imp-01-regression.md). No clean checkout or independent acceptance.
 
 IMP-01b: 13 tree-mode self-tests passed; unresolved lock and malformed/missing inventory controls tested. REF02 remains incomplete. [Evidence](imp-01b-preflight.md).
+
+## Staged network and access closure
+
+REF03 covers G01 network-stage transport, G05 issuer/grant authority and R1/R2 smoke checks, not later unavailable application paths. REF04–REF05 include actual service controls at G06–G08. REF06–REF07 require actual integrated and failure-time retests at G10–G11 and independent reconciliation at G12. See the [network schedule](network-acceptance.md) and [access schedule](access-control-acceptance.md). Each case/gate scope must pass before its assigned gate is accepted; only genuinely absent optional VPN/overlay subcases may receive an independently reviewed nonapplicability disposition. No live case has been accepted.
